@@ -13,7 +13,109 @@
   const MAX_CHALLENGES = 60; // horní mez počtu splněných týdnů výzev při importu zálohy
   const MAX_BADGES = 200; // horní mez počtu odznaků při importu zálohy
   const HISTORY_DAYS = 60; // kolik dní se pamatují body pro graf
-  const PRACTICE_KINDS = ['mistakes', 'falseFriends', 'pairs', 'sentences', 'matching', 'sounds', 'dialogs', 'listening', 'tenses', 'prepositions', 'timePrepositions'];
+  const PRACTICE_KINDS = ['mistakes', 'falseFriends', 'pairs', 'sentences', 'matching', 'sounds', 'dialogs', 'listening', 'tenses', 'presentTenses', 'pastTenses', 'prepositions', 'timePrepositions', 'movePrepositions', 'modalVerbs', 'articles', 'sentenceBuild', 'beThere', 'quantity'];
+  // Kvízy gramatiky: možnosti (answer = hodnota v datech věty, sceneId = scéna se schématem);
+  // step = krok scény, který ukáže mini diagram (jen scény skládání vět; jinak se ukáže poslední krok / celá scéna);
+  // pick = kolik možností se ukáže (správná + náhodné ostatní), blank = věta má mezeru ___ (čte se až po odpovědi, ukáže se doplněná)
+  const GRAMMAR_QUIZ = {
+    tenses: {
+      prompt: 'Který čas patří k této větě?',
+      options: [
+        { answer: 'PS', text: 'Past Simple', sceneId: 'g2' },
+        { answer: 'PP', text: 'Present Perfect', sceneId: 'g3' },
+      ],
+    },
+    presentTenses: {
+      prompt: 'Který čas patří k této větě?',
+      options: [
+        { answer: 'PS', text: 'Present Simple', sceneId: 'h2' },
+        { answer: 'PC', text: 'Present Continuous', sceneId: 'h3' },
+      ],
+    },
+    pastTenses: {
+      prompt: 'Který čas patří k této větě?',
+      options: [
+        { answer: 'PS', text: 'Past Simple', sceneId: 'pt2' },
+        { answer: 'PC', text: 'Past Continuous', sceneId: 'pt3' },
+      ],
+    },
+    movePrepositions: {
+      prompt: 'Která předložka patří do věty?',
+      pick: 3,
+      blank: true,
+      options: [
+        { answer: 'to', text: 'to', sceneId: 'pm2' },
+        { answer: 'into', text: 'into', sceneId: 'pm3' },
+        { answer: 'out of', text: 'out of', sceneId: 'pm4' },
+        { answer: 'onto', text: 'onto', sceneId: 'pm5' },
+        { answer: 'through', text: 'through', sceneId: 'pm6' },
+        { answer: 'across', text: 'across', sceneId: 'pm7' },
+      ],
+    },
+    modalVerbs: {
+      prompt: 'Které sloveso patří do věty?',
+      pick: 3,
+      blank: true,
+      options: [
+        { answer: 'can', text: 'can', sceneId: 'md2' },
+        { answer: 'must', text: 'must', sceneId: 'md3' },
+        { answer: "mustn't", text: "mustn't", sceneId: 'md4' },
+        { answer: "don't have to", text: "don't have to", sceneId: 'md5' },
+        { answer: 'should', text: 'should', sceneId: 'md6' },
+        { answer: "shouldn't", text: "shouldn't", sceneId: 'md7' },
+      ],
+    },
+    // Členy: odpověď none se zobrazí jako „bez členu“; a × an se rozlišují přesnou shodou odpovědi.
+    articles: {
+      prompt: 'Který člen patří do věty?',
+      pick: 3,
+      blank: true,
+      options: [
+        { answer: 'a', text: 'a', sceneId: 'ar2' },
+        { answer: 'an', text: 'an', sceneId: 'ar3' },
+        { answer: 'the', text: 'the', sceneId: 'ar4' },
+        { answer: 'none', text: 'bez členu', sceneId: 'ar5' },
+      ],
+    },
+    // Skládání vět: do × don't a does × doesn't se v testech vybírá přesnou shodou textu (ne startsWith).
+    sentenceBuild: {
+      prompt: 'Které pomocné sloveso patří do věty?',
+      pick: 3,
+      blank: true,
+      options: [
+        { answer: 'do', text: 'do', sceneId: 'dd2', step: 1 },
+        { answer: 'does', text: 'does', sceneId: 'dd2', step: 3 },
+        { answer: "don't", text: "don't", sceneId: 'dd3', step: 1 },
+        { answer: "doesn't", text: "doesn't", sceneId: 'dd3', step: 3 },
+        { answer: 'did', text: 'did', sceneId: 'dd4', step: 1 },
+        { answer: "didn't", text: "didn't", sceneId: 'dd4', step: 3 },
+      ],
+    },
+    // Být + there is/are: is × isn't a are × aren't se v testech vybírá přesnou shodou textu (ne startsWith).
+    beThere: {
+      prompt: 'Který tvar slovesa být patří do věty?',
+      pick: 3,
+      blank: true,
+      options: [
+        { answer: 'am', text: 'am', sceneId: 'bt2', step: 0 },
+        { answer: 'is', text: 'is', sceneId: 'bt2', step: 1 },
+        { answer: 'are', text: 'are', sceneId: 'bt2', step: 2 },
+        { answer: "isn't", text: "isn't", sceneId: 'bt4', step: 1 },
+        { answer: "aren't", text: "aren't", sceneId: 'bt4', step: 3 },
+      ],
+    },
+    // Množství: pair = nabídnou se jen možnosti ze stejné dvojice jako správná odpověď (jinak by sedělo víc slov).
+    quantity: {
+      prompt: 'Které slovo patří do věty?',
+      blank: true,
+      options: [
+        { answer: 'some', text: 'some', sceneId: 'mn2', pair: 'a' },
+        { answer: 'any', text: 'any', sceneId: 'mn3', pair: 'a' },
+        { answer: 'much', text: 'much', sceneId: 'mn6', pair: 'b' },
+        { answer: 'many', text: 'many', sceneId: 'mn5', pair: 'b' },
+      ],
+    },
+  };
   const SENTENCE_COUNT = 8;
   const SENTENCE_MIN_TOKENS = 3;
   const MATCHING_ROUNDS = 3;
@@ -164,20 +266,27 @@
         speakAfter: item.sentenceEn,
       });
     }
-    if (kind === 'tenses') {
-      // sceneId = scéna gramatiky, jejíž osa se ukáže jako schéma u možnosti (2 = Past Simple, 3 = Present Perfect)
-      return Object.assign(base, {
-        prompt: 'Který čas patří k této větě?',
+    if (GRAMMAR_QUIZ[kind]) {
+      // možnosti podle tabulky GRAMMAR_QUIZ; sceneId = scéna gramatiky, jejíž osa se ukáže jako schéma u možnosti
+      const cfg = GRAMMAR_QUIZ[kind];
+      const pair = cfg.options.find((o) => o.answer === item.answer)?.pair;
+      let options = pair ? cfg.options.filter((o) => o.pair === pair) : cfg.options;
+      if (cfg.pick && cfg.pick < options.length) {
+        // správná + (pick − 1) náhodných ostatních; pořadí se zamíchá níže
+        const others = shuffle(options.filter((o) => o.answer !== item.answer), rng).slice(0, cfg.pick - 1);
+        options = [...options.filter((o) => o.answer === item.answer), ...others];
+      }
+      const exercise = Object.assign(base, {
+        prompt: cfg.prompt,
         big: item.en,
-        audioNow: item.id,
-        speakNow: item.en,
-        options: shuffle([
-          { text: 'Past Simple', correct: item.answer === 'PS', sceneId: 'g2' },
-          { text: 'Present Perfect', correct: item.answer === 'PP', sceneId: 'g3' },
-        ], rng),
+        options: shuffle(options.map((o) => ({ text: o.text, correct: item.answer === o.answer, sceneId: o.sceneId, step: o.step })), rng),
         explanation: item.why,
-        afterText: `${item.en} – ${item.cs}`,
       });
+      if (cfg.blank) {
+        // věta s mezerou se čte až po odpovědi, v doplněné podobě
+        return Object.assign(exercise, { afterText: `${item.full} – ${item.cs}`, audioAfter: item.id, speakAfter: item.full });
+      }
+      return Object.assign(exercise, { audioNow: item.id, speakNow: item.en, afterText: `${item.en} – ${item.cs}` });
     }
     if (kind === 'prepositions' || kind === 'timePrepositions') {
       // sceneId = scéna předložek, jejíž diagram se ukáže u možnosti (p2 / t2 = at, p3 / t3 = on, p4 / t4 = in); věta se čte až po odpovědi
@@ -301,7 +410,7 @@
   function defaultProgress() {
     return {
       version: 1, unlockedTo: 0, xp: 0, streak: { count: 0, lastDay: '' }, lessons: {}, words: {}, practice: {}, dialogs: {}, history: {}, badges: {}, challenges: {},
-      daily: { day: '', xp: 0 }, settings: { dailyGoal: DEFAULT_DAILY_GOAL, showPron: true, partnerVoice: 'male', reviewReminder: true, theme: 'system' },
+      daily: { day: '', xp: 0 }, settings: { dailyGoal: DEFAULT_DAILY_GOAL, showPron: true, partnerVoice: 'male', reviewReminder: true, theme: 'system', audioAuto: true, audioPick: {} },
     };
   }
 
@@ -562,6 +671,10 @@
     if (raw.settings && typeof raw.settings.showPron === 'boolean') clean.settings.showPron = raw.settings.showPron;
     if (raw.settings && typeof raw.settings.reviewReminder === 'boolean') clean.settings.reviewReminder = raw.settings.reviewReminder;
     if (raw.settings && THEMES.includes(raw.settings.theme)) clean.settings.theme = raw.settings.theme;
+    // Offline zvuk po úrovních: automatika a ruční volby jen pro platná id úrovní
+    if (raw.settings && typeof raw.settings.audioAuto === 'boolean') clean.settings.audioAuto = raw.settings.audioAuto;
+    const pick = raw.settings && raw.settings.audioPick && typeof raw.settings.audioPick === 'object' && !Array.isArray(raw.settings.audioPick) ? raw.settings.audioPick : {};
+    for (const id of AUDIO_LEVEL_IDS) if (typeof pick[id] === 'boolean') clean.settings.audioPick[id] = pick[id];
     if (raw.settings && ['male', 'female'].includes(raw.settings.partnerVoice)) clean.settings.partnerVoice = raw.settings.partnerVoice;
     for (const kind of PRACTICE_KINDS) {
       const pr = raw.practice && typeof raw.practice === 'object' ? raw.practice[kind] : null;
@@ -620,6 +733,43 @@
     }
   }
 
+  // ---------- offline zvuk po úrovních ----------
+
+  const AUDIO_LEVEL_IDS = ['A1', 'A2', 'B1', 'B2'];
+
+  function setAudioAuto(progress, value) {
+    progress.settings.audioAuto = Boolean(value);
+    return progress;
+  }
+
+  // true = mít offline, false = nemít (smazáno), null = řídit se automatikou.
+  function setAudioPick(progress, levelId, value) {
+    if (!AUDIO_LEVEL_IDS.includes(levelId)) return progress;
+    if (!progress.settings.audioPick) progress.settings.audioPick = {};
+    if (value === null) delete progress.settings.audioPick[levelId];
+    else progress.settings.audioPick[levelId] = Boolean(value);
+    return progress;
+  }
+
+  // Úrovně, jejichž slovíčka mají být offline. Automatika: úroveň aktuální lekce, všechny předchozí a jedna další
+  // (index -1 = všechno hotovo). Ruční volba úrovně vždy vyhrává; vypnutá automatika bere jen ručně zapnuté.
+  function selectedAudioLevels(progress, levels, currentIndex) {
+    const lastEnd = levels.length ? levels[levels.length - 1].end : 0;
+    const index = currentIndex < 0 ? lastEnd - 1 : currentIndex;
+    const currentPos = Math.max(0, levels.findIndex((l) => index >= l.start && index < l.end));
+    const pick = progress.settings.audioPick || {};
+    return levels.filter((l, pos) => {
+      if (typeof pick[l.id] === 'boolean') return pick[l.id];
+      return progress.settings.audioAuto !== false && pos <= currentPos + 1;
+    }).map((l) => l.id);
+  }
+
+  function formatBytes(bytes) {
+    const gb = bytes / (1024 * 1024 * 1024);
+    if (gb >= 1) return gb.toFixed(1).replace('.', ',') + ' GB';
+    return Math.round(bytes / (1024 * 1024)) + ' MB';
+  }
+
   const Engine = {
     STORAGE_KEY, XP_PER_CORRECT, XP_LESSON_BONUS, DAILY_GOALS, dailyStatus, setDailyGoal, setShowPron, resetProgress,
     shuffle, normalize, levenshtein, checkTyped, checkDictation, checkWordAnswer,
@@ -629,6 +779,7 @@
     tokenize, buildSentences, checkSentence, buildMatching,
     isLessonUnlocked, unlockTo, knownWords, isDue, dueWords, buildReview, stats,
     sanitizeProgress, exportProgress, importProgress, loadProgress, saveProgress,
+    AUDIO_LEVEL_IDS, setAudioAuto, setAudioPick, selectedAudioLevels, formatBytes,
   };
 
   if (typeof module !== 'undefined' && module.exports) module.exports = Engine;

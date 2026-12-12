@@ -21,6 +21,21 @@
     t56: ['🚨', 5], t57: ['🕵️', 235], t58: ['🏛️', 215], t59: ['🔬', 175], t60: ['🏰', 40],
     t61: ['🍳', 20], t62: ['👗', 325], t63: ['🔧', 200], t64: ['🌴', 150], t65: ['🗣️', 355],
     t66: ['🎯', 10], t67: ['🏪', 95], t68: ['🔋', 135], t69: ['🎮', 295], t70: ['💭', 255],
+    t71: ['🍓', 11], t72: ['🥩', 48], t73: ['🍴', 85], t74: ['🚿', 122], t75: ['🛌', 159],
+    t76: ['🌻', 196], t77: ['🛒', 233], t78: ['📚', 270], t79: ['🏀', 307], t80: ['🎹', 344],
+    t81: ['🎂', 21], t82: ['⏰', 58], t83: ['💇', 95], t84: ['🤒', 132], t85: ['🔄', 169],
+    t86: ['🛫', 206], t87: ['🚗', 243], t88: ['🎫', 280], t89: ['🏬', 317], t90: ['🔌', 354],
+    t91: ['📲', 31], t92: ['🤧', 68], t93: ['🏊', 105], t94: ['📝', 142], t95: ['🧹', 179],
+    t96: ['🍿', 216], t97: ['🚪', 253], t98: ['🧳', 290], t99: ['🥾', 327], t100: ['📎', 4],
+    t101: ['🙈', 41], t102: ['🧘', 78], t103: ['👥', 115], t104: ['💳', 152], t105: ['🌆', 189],
+    t106: ['🌍', 226], t107: ['🙏', 263], t108: ['📖', 300], t109: ['🎥', 337], t110: ['📢', 14],
+    t111: ['🤲', 51], t112: ['🛂', 88], t113: ['🪜', 125], t114: ['🏥', 162], t115: ['🚀', 199],
+    t116: ['💔', 236], t117: ['👶', 273], t118: ['🥂', 310], t119: ['😤', 347], t120: ['🧩', 24],
+    t121: ['📦', 61], t122: ['🏡', 98], t123: ['🛎️', 135], t124: ['🥘', 172], t125: ['🍏', 209],
+    t126: ['😴', 246], t127: ['🏋️', 283], t128: ['🗺️', 320], t129: ['🚉', 357], t130: ['🌦️', 34],
+    t131: ['🗂️', 71], t132: ['🪙', 108], t133: ['🏢', 145], t134: ['🎒', 182], t135: ['🖥️', 219],
+    t136: ['🗨️', 256], t137: ['🎤', 293], t138: ['🧶', 330], t139: ['🎵', 7], t140: ['🎄', 44],
+    t141: ['🦋', 81], t142: ['🔀', 118], t143: ['🍰', 155], t144: ['🔤', 192], t145: ['🔗', 229],
   };
 
   function lessonStyle(lesson, index) {
@@ -39,6 +54,14 @@
     tenses: { hue: 250, title: 'Gramatika: Present Perfect', icon: '⏳', hint: 'Časové osy a kvíz Past Simple × Present Perfect', start: () => showGrammar('tenses') },
     prepositions: { hue: 25, title: 'Gramatika: předložky místa', icon: '📍', hint: 'Schémata at / on / in a kvíz', start: () => showGrammar('prepositions') },
     timePrepositions: { hue: 80, title: 'Gramatika: předložky času', icon: '🕒', hint: 'Hodiny, kalendář a kvíz at / on / in', start: () => showGrammar('timePrepositions') },
+    presentTenses: { hue: 310, title: 'Gramatika: Present Simple × Continuous', icon: '🔁', hint: 'Časové osy a kvíz Present Simple × Continuous', start: () => showGrammar('presentTenses') },
+    pastTenses: { hue: 225, title: 'Gramatika: Past Simple × Continuous', icon: '🎬', hint: 'Časové osy a kvíz Past Simple × Continuous', start: () => showGrammar('pastTenses') },
+    movePrepositions: { hue: 0, title: 'Gramatika: předložky pohybu', icon: '🚶', hint: 'Schémata pohybu a kvíz to / into / onto…', start: () => showGrammar('movePrepositions') },
+    modalVerbs: { hue: 60, title: 'Gramatika: modální slovesa', icon: '🚦', hint: 'Stupnice povinnosti a kvíz can / must / should…', start: () => showGrammar('modalVerbs') },
+    articles: { hue: 195, title: 'Gramatika: členy', icon: '🔤', hint: 'Schémata členů a kvíz a / an / the', start: () => showGrammar('articles') },
+    sentenceBuild: { hue: 140, title: 'Gramatika: do / does / did', icon: '🧱', hint: 'Bloky věty a kvíz do / does / did', start: () => showGrammar('sentenceBuild') },
+    beThere: { hue: 100, title: 'Gramatika: být a there is / are', icon: '🪑', hint: 'Bloky věty a kvíz am / is / are', start: () => showGrammar('beThere') },
+    quantity: { hue: 20, title: 'Gramatika: some / any, much / many', icon: '🍎', hint: 'Obrázky množství a kvíz some / any, much / many', start: () => showGrammar('quantity') },
     dialogs: { hue: 160, title: 'Dialogy ze situací', icon: '💬', hint: 'Restaurace, letiště, lékař… poslech a odpovědi', start: () => showDialogs() },
     sentences: { hue: 120, title: 'Skládání vět', icon: '🧩', hint: 'Seřaď slova do správné věty', start: () => startSentences() },
     matching: { hue: 20, title: 'Přiřazování dvojic', icon: '🔗', hint: 'Spoj anglické slovo s českým', start: () => startMatching() },
@@ -423,7 +446,7 @@
     }, MESSAGE_REANNOUNCE_DELAY);
   }
 
-  const SECTION_HUES = [210, 25, 160, 280, 340, 90]; // odstín pruhu podle pořadí úseku (B1 má 6 úseků)
+  const SECTION_HUES = [210, 25, 160, 280, 340, 90, 50, 190, 310]; // odstín pruhu podle pořadí úseku (nejvíc úseků má B1, 9)
 
   // Aktuálně vybraná úroveň: ruční výběr, jinak úroveň aktuální lekce (nebo poslední, když je vše hotové).
   function activeLevel(levels) {
@@ -623,6 +646,7 @@
   const swEnabled = 'serviceWorker' in navigator && /^https?:$/.test(location.protocol);
   const FILL_THROTTLE_MS = 30000;
   let audioStatus = null; // { cached, total }; null = zatím neznámé
+  let audioGroups = null; // { A1: { cached, total, bytes }, … }; null = zatím neznámé
   let lastVisibleFill = null; // čas posledního doplnění spuštěného návratem na stránku
   let audioStatusTimedOut = false; // odpověď na audio-status nepřišla (starý worker)
   const STATUS_TIMEOUT_MS = 5000;
@@ -647,6 +671,61 @@
     if (live && audioStatus && audioStatus.cached >= audioStatus.total) live.textContent = audioStatusText();
   }
 
+  // Úrovně, jejichž slovíčka mají být offline (automatika podle postupu + ruční volby).
+  function audioLevelIds() {
+    return Engine.selectedAudioLevels(progress, PathMap.LEVELS, lessons.length ? currentLessonIndex() : 0);
+  }
+
+  const fillMessage = () => ({ type: 'fill-audio', levels: audioLevelIds() });
+
+  // Zeptá se workeru na stav vybraných úrovní i všech skupin (do Nastavení).
+  function askAudioStatus() {
+    postToWorker({ type: 'audio-status', levels: audioLevelIds() }, swRegistration);
+    postToWorker({ type: 'group-status' }, swRegistration);
+  }
+
+  // Změna výběru: doplní nově vybrané (nebo smaže odznačenou úroveň po potvrzení) a překreslí Nastavení.
+  function toggleAudioLevel(levelId, isOn) {
+    if (isOn) {
+      if (!confirm(`Smazat nahrávky úrovně ${levelId} z tohoto zařízení?\n\nSlovíčka zůstanou, zvuk se bude načítat ze sítě. Stáhnout ho půjde znovu kdykoli.`)) return;
+      Engine.setAudioPick(progress, levelId, false);
+      save();
+      postToWorker({ type: 'drop-audio', levels: [levelId] }, swRegistration);
+    } else {
+      Engine.setAudioPick(progress, levelId, true);
+      save();
+      postToWorker(fillMessage(), swRegistration);
+    }
+    askAudioStatus();
+    showTab('settings', { keepScroll: true });
+  }
+
+  function audioLevelsBlock() {
+    const selected = audioLevelIds();
+    const auto = progress.settings.audioAuto;
+    return h('div', { id: 'audio-levels' },
+      h('p', { class: 'muted' }, 'Slovíčka jsou rozdělená podle úrovní. Zapnutá úroveň se stáhne do zařízení a funguje bez internetu; nevybraná úroveň se přehrává ze sítě a offline nefunguje, dokud ji nezapneš.'),
+      h('button', {
+        class: 'btn', type: 'button', 'aria-pressed': String(auto),
+        onclick: () => {
+          Engine.setAudioAuto(progress, !auto);
+          save();
+          postToWorker(fillMessage(), swRegistration);
+          askAudioStatus();
+          showTab('settings', { keepScroll: true });
+        },
+      }, auto ? '✅ Stahovat zvuk automaticky podle postupu' : '⬜ Stahovat zvuk automaticky podle postupu'),
+      PathMap.LEVELS.map((level) => {
+        const on = selected.includes(level.id);
+        const g = audioGroups && audioGroups[level.id];
+        const info = g ? ` · ${Engine.formatBytes(g.bytes)}${on ? `, staženo ${g.cached} z ${g.total}` : ''}` : '';
+        return h('button', {
+          class: 'btn', type: 'button', 'aria-pressed': String(on), onclick: () => toggleAudioLevel(level.id, on),
+        }, `${on ? '✅' : '⬜'} Úroveň ${level.title} offline${info}`);
+      }),
+    );
+  }
+
   // Pošle zprávu aktivnímu workeru; nikdy nevyhodí výjimku.
   function postToWorker(message, registration) {
     try {
@@ -661,13 +740,14 @@
       class: 'btn small', type: 'button', id: 'audio-fill-btn', onclick: () => {
         const live = document.getElementById('audio-live');
         if (live) live.textContent = 'Doplňuji nahrávky…';
-        postToWorker({ type: 'fill-audio' }, swRegistration);
+        postToWorker(fillMessage(), swRegistration);
       },
     }, 'Doplnit teď');
     const row = h('div', { class: 'card' },
       h('div', { id: 'audio-status-text' }, audioStatusText()),
       swEnabled ? h('span', { id: 'audio-live', class: 'sr-only', role: 'status', 'aria-live': 'polite', 'aria-atomic': 'true' }) : null,
       swEnabled ? fillBtn : null,
+      swEnabled ? audioLevelsBlock() : null,
     );
     if (swEnabled) fillBtn.hidden = !(audioStatus && audioStatus.cached < audioStatus.total);
     return row;
@@ -677,16 +757,23 @@
 
   function setupServiceWorker() {
     const sw = navigator.serviceWorker;
-    const fill = () => postToWorker({ type: 'fill-audio' }, swRegistration);
-    const askStatus = () => postToWorker({ type: 'audio-status' }, swRegistration);
+    const fill = () => postToWorker(fillMessage(), swRegistration);
+    const askStatus = askAudioStatus;
     try {
       sw.register('sw.js').then((reg) => { swRegistration = reg; }, () => {});
       sw.addEventListener('message', (event) => {
         const d = event && event.data;
+        if (d && d.type === 'audio-groups' && d.groups && typeof d.groups === 'object') {
+          audioGroups = d.groups;
+          const box = document.getElementById('audio-levels');
+          if (box) box.replaceWith(audioLevelsBlock());
+          return;
+        }
         if (!d || d.type !== 'audio-progress') return;
         if (!Number.isFinite(d.cached) || !Number.isFinite(d.total) || d.cached < 0 || d.total < 0 || d.cached > d.total) return;
         audioStatus = { cached: d.cached, total: d.total };
         updateAudioStatusLine();
+        if (d.cached >= d.total) postToWorker({ type: 'group-status' }, swRegistration); // hotovo: obnoví velikosti a stavy úrovní
         // Čerstvý stav po návratu na stránku: neúplné audio se doplní (nejvýš jednou za 30 s)
         if (visibleFillPending) {
           visibleFillPending = false;
@@ -713,7 +800,7 @@
       Promise.resolve(sw.ready).then((reg) => {
         swRegistration = reg || swRegistration;
         // Po ready je cílem právě aktivní worker registrace (controller může být ještě starý)
-        try { if (reg && reg.active) reg.active.postMessage({ type: 'fill-audio' }); } catch (e) { /* ignorováno */ }
+        try { if (reg && reg.active) reg.active.postMessage(fillMessage()); } catch (e) { /* ignorováno */ }
         askStatus();
         try {
           if (navigator.storage && navigator.storage.persist) Promise.resolve(navigator.storage.persist()).catch(() => {});
@@ -747,7 +834,7 @@
       h('h2', {}, 'Export do Anki'),
       h('p', { class: 'muted' }, 'Stáhne slovíčka jako soubor pro import do Anki, bez zvuku. V dialogu importu zvol typ poznámky Základní (Basic).'),
       h('div', { class: 'row' },
-        ...[['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['all', 'Vše']].map(([id, label]) =>
+        ...[['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['all', 'Vše']].map(([id, label]) =>
           h('button', { class: 'btn small', type: 'button', onclick: () => exportAnki(id) }, label)),
       ),
       h('h2', {}, 'Začít znovu'),
@@ -770,11 +857,22 @@
     const y = window.scrollY;
     // Vstup na Cestu z jiné obrazovky (ne překreslení přepínačem úrovní): po jednom zobrazení dokončené úrovně přepni na další
     if (name === 'path' && !keepScroll && nextLevelId && nextLevelSeen) { selectedLevelId = nextLevelId; nextLevelId = null; nextLevelSeen = false; }
+    if (name === 'path') fillAfterProgress();
     renderingTab = name;
     lastTab = name;
     render(...TAB_SCREENS[name]());
     if (keepScroll) window.scrollTo(0, y);
     else if (name === 'path') scrollPathIntoView(); // render() posouvá nahoru, odrolování na aktuální bod následuje po něm
+  }
+
+  // Po dokončení lekcí se na Cestě může odemknout další úroveň: zvuk se doplní (nejvýš jednou za 30 s).
+  let lastPathFill = 0;
+  function fillAfterProgress() {
+    if (!swEnabled || !swRegistration) return;
+    const now = Date.now();
+    if (now - lastPathFill < FILL_THROTTLE_MS) return;
+    lastPathFill = now;
+    postToWorker(fillMessage(), swRegistration);
   }
 
   // Návrat na Cestu (úvodní záložka).
@@ -1110,7 +1208,7 @@
       : null;
     render(h('div', { class: 'center' },
       heading,
-      r.mastered ? h('p', {}, 'B1 máš v malíčku.') : null,
+      r.mastered ? h('p', {}, `${PathMap.LEVELS[PathMap.LEVELS.length - 1].id} máš v malíčku.`) : null,
       h('p', { class: 'muted' }, 'Test sám nic neodemyká a nic se z něj neukládá.'),
       unlocked ? null : h('p', { class: 'muted' }, unlockButton
         ? 'Tuhle lekci zatím nemáš odemčenou – lekce se odemykají postupně, nebo je můžeš odemknout níže.'
@@ -1200,7 +1298,7 @@
     }
 
     const buttons = ex.options.map((opt) => {
-      const b = h('button', { class: 'btn', type: 'button' }, opt.text, opt.sceneId ? miniDiagram(opt.sceneId) : null);
+      const b = h('button', { class: 'btn', type: 'button' }, opt.text, opt.sceneId ? miniDiagram(opt.sceneId, opt.step) : null);
       b.addEventListener('click', () => {
         buttons.forEach((x) => { x.disabled = true; });
         b.classList.add(opt.correct ? 'good' : 'bad');
@@ -1289,12 +1387,71 @@
       quizLabel: 'Kvíz: Která předložka?',
       kind: 'timePrepositions',
     },
+    presentTenses: {
+      title: 'Gramatika: Present Simple × Continuous',
+      intro: 'Čeština má jednu přítomnost. Angličtina se ptá, jestli jde o pravidelnost, nebo o děj právě teď.',
+      data: window.EXTRAS.presentTenses,
+      quizLabel: 'Kvíz: Který čas?',
+      kind: 'presentTenses',
+    },
+    pastTenses: {
+      title: 'Gramatika: Past Simple × Continuous',
+      intro: 'Čeština rozlišuje vid (vařil × uvařil). Angličtina volí mezi Past Simple (dokončený děj) a Past Continuous (děj, který probíhal).',
+      data: window.EXTRAS.pastTenses,
+      quizLabel: 'Kvíz: Který čas?',
+      kind: 'pastTenses',
+    },
+    movePrepositions: {
+      title: 'Gramatika: předložky pohybu',
+      intro: 'Česky řekneme „do, z, na, k, přes“. Angličtina rozlišuje to, into, out of, onto, through a across podle toho, kam a jak se pohyb ubírá.',
+      data: window.EXTRAS.movePrepositions,
+      quizLabel: 'Kvíz: Která předložka?',
+      kind: 'movePrepositions',
+    },
+    modalVerbs: {
+      title: 'Gramatika: modální slovesa',
+      intro: 'Česky řekneme „musím, nesmím, nemusím“. Angličtina rozlišuje must, mustn\'t a don\'t have to. Pozor na klasickou past: „nesmíš“ (mustn\'t = zákaz) není totéž co „nemusíš“ (don\'t have to = nic tě nenutí).',
+      data: window.EXTRAS.modalVerbs,
+      quizLabel: 'Kvíz: Které sloveso?',
+      kind: 'modalVerbs',
+    },
+    articles: {
+      title: 'Gramatika: členy',
+      intro: 'Čeština členy nemá, angličtina ano. Rozhoduje jediná otázka: ví posluchač, který přesně předmět myslíš? Ví-li, řekni the. Neví-li, řekni a (před samohláskovým zvukem an). Mluvíš-li obecně, nepoužiješ nic.',
+      data: window.EXTRAS.articles,
+      quizLabel: 'Kvíz: Který člen?',
+      kind: 'articles',
+    },
+    sentenceBuild: {
+      title: 'Gramatika: do / does / did',
+      intro: 'Česky řekneš otázku jen tónem hlasu a zápor předponou ne-. Angličtina na to potřebuje pomocné sloveso do, does nebo did. To nese čas a osobu, a proto plné sloveso zůstane v základním tvaru: Does she like tea? (ne likes), She doesn\'t like tea.',
+      data: window.EXTRAS.sentenceBuild,
+      quizLabel: 'Kvíz: Které pomocné sloveso?',
+      kind: 'sentenceBuild',
+    },
+    beThere: {
+      title: 'Gramatika: být a there is / are',
+      intro: 'Česky často vynecháš podmět (Jsem student, Je zima) a v hovoru někdy i sloveso (Tom doma?). Angličtina potřebuje podmět i sloveso být vždy: I am, he is, they are, a nepoužívá k němu do. There is a there are říkají, že něco existuje: jednotné × množné číslo.',
+      data: window.EXTRAS.beThere,
+      quizLabel: 'Kvíz: Který tvar být?',
+      kind: 'beThere',
+    },
+    quantity: {
+      title: 'Gramatika: some / any, much / many',
+      intro: 'Angličtina rozlišuje, jestli se věc dá spočítat. V kladné větě říkáš some, v záporu a v otázce any. Many patří k tomu, co spočítáš (many apples), much k tomu, co ne (much milk).',
+      data: window.EXTRAS.quantity,
+      quizLabel: 'Kvíz: some, any, much, many?',
+      kind: 'quantity',
+    },
   };
   const grammarScenesById = Object.fromEntries(
     Object.values(GRAMMAR_GROUPS).flatMap((g) => g.data.scenes.map((sc) => [sc.id, sc])));
 
-  // Scéna s `elements` se kreslí schématem míst, scéna s `events` časovou osou.
+  // Scéna s `renderer: 'sentence'` se kreslí bloky věty, s `renderer: 'articles'` schématem členů, s `renderer: 'quantity'` schématem množství, jinak scéna s `elements` schématem míst a scéna s `events` časovou osou.
   function sceneSvg(scene, visibleIds, options) {
+    if (scene.renderer === 'quantity') return Quantity.svg(document, scene, visibleIds, options);
+    if (scene.renderer === 'sentence') return Sentence.svg(document, scene, visibleIds, options);
+    if (scene.renderer === 'articles') return Articles.svg(document, scene, visibleIds, options);
     return scene.elements ? Spatial.svg(document, scene, visibleIds, options) : Timeline.svg(document, scene, visibleIds, options);
   }
 
@@ -1318,7 +1475,7 @@
     render(
       h('h1', {}, scene.title),
       h('p', { class: 'scene-text' }, scene.text),
-      sceneSvg(scene, current.show, { label: current.text }),
+      sceneSvg(scene, current.show, { label: current.text, previousIds: step > 0 ? scene.steps[step - 1].show : undefined }),
       h('p', { class: 'muted' }, `Krok ${step + 1} z ${scene.steps.length}`),
       h('div', { class: 'card' }, current.text),
       h('div', { class: 'row' },
@@ -1343,9 +1500,10 @@
   }
 
   // Malé schéma celé scény (všechny prvky) pro možnost v kvízu.
-  function miniDiagram(sceneId) {
+  function miniDiagram(sceneId, step) {
     const scene = grammarScenesById[sceneId];
-    const ids = (scene.elements || scene.events).map((x) => x.id);
+    // Bloky věty: mini diagram ukáže krok dané možnosti (step), bez něj poslední krok (celou hotovou větu).
+    const ids = scene.renderer === 'sentence' ? scene.steps[step ?? scene.steps.length - 1].show : (scene.elements || scene.events).map((x) => x.id);
     const svg = sceneSvg(scene, ids, { mini: true });
     svg.setAttribute('aria-hidden', 'true');
     svg.removeAttribute('role');

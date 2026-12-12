@@ -4,25 +4,31 @@
   // Úrovně cesty: start/end = rozsah indexů lekcí (end výlučně); start úseku je relativní k začátku úrovně.
   const LEVELS = [
     {
-      id: 'A1', title: 'A1', start: 0, end: 26,
+      id: 'A1', title: 'A1', start: 0, end: 41,
       sections: [
         { title: 'Základy', start: 0 },
         { title: 'Každý den', start: 5 },
         { title: 'Člověk a svět', start: 10 },
         { title: 'Do života', start: 15 },
         { title: 'Dál a výš', start: 20 },
+        { title: 'Jídlo a domov', start: 26 },
+        { title: 'Svět kolem nás', start: 31 },
+        { title: 'Den za dnem', start: 36 },
       ],
     },
     {
-      id: 'A2', title: 'A2', start: 26, end: 40,
+      id: 'A2', title: 'A2', start: 41, end: 70,
       sections: [
         { title: 'Každodenní život', start: 0 },
         { title: 'Lidé a svět', start: 5 },
         { title: 'Plány a zážitky', start: 10 },
+        { title: 'Na cestách a v obchodě', start: 14 },
+        { title: 'Tělo, škola a domov', start: 19 },
+        { title: 'Volný čas a práce', start: 24 },
       ],
     },
     {
-      id: 'B1', title: 'B1', start: 40, end: 70,
+      id: 'B1', title: 'B1', start: 70, end: 115,
       sections: [
         { title: 'Praktický svět', start: 0 },
         { title: 'Lidé a názory', start: 5 },
@@ -30,6 +36,20 @@
         { title: 'Pravidla a poznání', start: 15 },
         { title: 'Domov a cesty', start: 20 },
         { title: 'Cíl na dohled', start: 25 },
+        { title: 'Moderní život', start: 30 },
+        { title: 'Kultura a média', start: 35 },
+        { title: 'Společnost a budoucnost', start: 40 },
+      ],
+    },
+    {
+      id: 'B2', title: 'B2', start: 115, end: 145,
+      sections: [
+        { title: 'Vztahy a rodina', start: 0 },
+        { title: 'Domov a jídlo', start: 5 },
+        { title: 'Tělo a cesty', start: 10 },
+        { title: 'Práce a peníze', start: 15 },
+        { title: 'Média a zábava', start: 20 },
+        { title: 'Svět a slova', start: 25 },
       ],
     },
   ];

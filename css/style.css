@@ -68,6 +68,19 @@ body {
   font: 17px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
 }
 
+.beta-banner {
+  position: sticky; /* zůstane nahoře i po odrolování Cesty k aktuální lekci */
+  top: 0;
+  z-index: 5;
+  background: var(--note-bg);
+  color: var(--text);
+  border-bottom: 2px solid var(--bad);
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
 .topbar {
   display: flex;
   justify-content: space-between;
@@ -312,6 +325,7 @@ details.card ul { padding-left: 20px; margin: 8px 0 0; }
 .tl-bar { fill: var(--good); }
 .tl-arrow-line { stroke: var(--good); stroke-width: 4; }
 .tl-arrow-head { fill: var(--good); }
+.tl-dot { fill: var(--good); stroke: var(--bg); stroke-width: 2px; }
 .tl-frame { fill: var(--accent); fill-opacity: .15; stroke: var(--accent); stroke-width: 2; stroke-dasharray: 4 4; }
 .scene-text { font-size: 1.05rem; }
 .quiz-option-diagram { display: block; }
@@ -330,9 +344,51 @@ details.card ul { padding-left: 20px; margin: 8px 0 0; }
 .sp-pagehead { fill: var(--muted); }
 .sp-period { fill: var(--accent); fill-opacity: .1; stroke: var(--accent); stroke-width: 3; stroke-dasharray: 8 5; }
 .sp-band { fill: var(--accent); fill-opacity: .45; }
+.sp-tunel-fill { fill: var(--muted); fill-opacity: .12; }
+.sp-tunel-wall { stroke: var(--muted); stroke-width: 6; fill: none; stroke-linecap: round; }
+.sp-river { fill: var(--accent); fill-opacity: .45; }
+.sp-move { stroke: var(--good); stroke-width: 4; fill: none; stroke-linecap: round; }
+.sp-move-head { fill: var(--good); }
 .sp-label { fill: var(--text); font-size: 20px; }
 .sp-figure { fill: var(--accent); stroke: var(--bg); stroke-width: 2; }
 .sp-figlabel { fill: var(--text); font-size: 20px; paint-order: stroke; stroke: var(--bg); stroke-width: 5px; stroke-linejoin: round; }
+
+/* Schémata členů (js/articles.js): barvy jen přes proměnné, takže platí ve světlém i tmavém režimu */
+.articles { display: block; width: 100%; height: auto; margin: 8px 0; }
+.articles-mini { max-width: 260px; margin: 6px 0 0; pointer-events: none; }
+.ar-ground { stroke: var(--muted); stroke-width: 3; }
+.ar-thing { fill: var(--accent); fill-opacity: .25; stroke: var(--accent); stroke-width: 3; }
+.ar-item { fill: var(--accent); fill-opacity: .25; stroke: var(--accent); stroke-width: 3; }
+.ar-picked { fill-opacity: .6; stroke-width: 4; }
+.ar-pile { fill: var(--muted); fill-opacity: .55; stroke: var(--muted); stroke-width: 2; }
+.ar-card { fill: var(--card); stroke: var(--line); stroke-width: 3; }
+.ar-figure { stroke: var(--bg); stroke-width: 2; }
+.ar-mluvci .ar-figure { fill: var(--accent); }
+.ar-posluchac .ar-figure { fill: var(--muted); }
+.ar-shared { fill: var(--good); fill-opacity: .1; stroke: var(--good); stroke-width: 3; stroke-dasharray: 8 5; }
+.ar-point { stroke: var(--accent); stroke-width: 3; stroke-linecap: round; }
+.ar-gaze { stroke: var(--good); stroke-width: 3; stroke-dasharray: 3 6; stroke-linecap: round; }
+.ar-question-bg { fill: var(--note-bg); stroke: var(--muted); stroke-width: 2; }
+.ar-question-mark { fill: none; stroke: var(--text); stroke-width: 3; stroke-linecap: round; }
+.ar-question-dot { fill: var(--text); }
+.ar-label { fill: var(--text); font-size: 20px; }
+.ar-figlabel { fill: var(--text); font-size: 20px; paint-order: stroke; stroke: var(--bg); stroke-width: 5px; stroke-linejoin: round; }
+
+/* Stavba věty (do / does / did) */
+.sentence-build { display: block; width: 100%; height: auto; margin: 8px 0; }
+.sentence-build-mini { max-width: 260px; margin: 6px 0 0; pointer-events: none; }
+.sn-block rect { stroke-width: 2px; }
+.sn-text { fill: var(--text); font-size: 20px; font-weight: 600; }
+.sn-podmet rect { fill: var(--card); stroke: var(--accent); }
+.sn-pomocne rect { fill: var(--note-bg); stroke: var(--good); }
+.sn-sloveso rect { fill: var(--card); stroke: var(--good); }
+/* sloveso být: zelené pozadí a modrý okraj, odlišné od pomocného i plného slovesa (proměnné platí ve světlém i tmavém režimu) */
+.sn-byt rect { fill: var(--good-bg); stroke: var(--accent); }
+.sn-zbytek rect { fill: var(--card); stroke: var(--muted); }
+.sn-tazaci rect { fill: var(--note-bg); stroke: var(--accent); }
+.sn-role { fill: var(--text); font-size: 15px; }
+@keyframes sn-pop { from { opacity: 0.2; transform: scale(0.85); } to { opacity: 1; transform: scale(1); } }
+.sn-moved, .sn-new { animation: sn-pop 0.35s ease-out; transform-box: fill-box; transform-origin: center; }
 
 /* Cesta lekcí: body na vypočtených souřadnicích nad jednou křivkou */
 .path { position: relative; width: 320px; max-width: 100%; margin: 16px auto 0; }
@@ -420,6 +476,7 @@ details.card ul { padding-left: 20px; margin: 8px 0 0; }
   .path-node.current { animation: none; }
   .path-node.just-done { animation: none; }
   .confetti { display: none; }
+  .sn-moved, .sn-new { animation: none; }
 }
 
 /* týdenní výzva: karta na Cestě (mezery kolem ukazatele a řádku Zbývá) */
@@ -455,3 +512,16 @@ details.card ul { padding-left: 20px; margin: 8px 0 0; }
 .level-count { flex: none; font-size: .8rem; color: var(--muted); white-space: nowrap; }
 .level-btn.active .level-count { color: var(--text); }
 .level-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* Schémata množství (some / any, much / many) */
+.quantity { display: block; width: 100%; height: auto; margin: 8px 0; }
+.quantity-mini { max-width: 260px; margin: 6px 0 0; pointer-events: none; }
+.qt-plate { fill: var(--card); stroke: var(--muted); stroke-width: 4; }
+.qt-question { fill: none; stroke: var(--text); stroke-width: 6; stroke-linecap: round; }
+.qt-question-dot { fill: var(--text); }
+.qt-piece { fill: var(--accent); fill-opacity: .35; stroke: var(--accent); stroke-width: 3; }
+.qt-egg { fill: var(--muted); fill-opacity: .3; stroke: var(--muted); }
+.qt-stem { stroke: var(--good); stroke-width: 3; stroke-linecap: round; }
+.qt-glass { fill: none; stroke: var(--muted); stroke-width: 4; stroke-linejoin: round; }
+.qt-liquid { fill: var(--accent); fill-opacity: .35; }
+.qt-label { fill: var(--text); font-size: 24px; }

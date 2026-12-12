@@ -33,6 +33,13 @@
     } else if (event.type === 'úsek') {
       g.append(el(doc, 'rect', { x: from, y: axisY - 7, width: to - from, height: 14, rx: 7, 'data-span': '', 'data-width': to - from, class: 'tl-bar' }));
       if (!mini) g.append(label(doc, (from + to) / 2, labelY, event.label));
+    } else if (event.type === 'opakování') {
+      // Řada teček na ose; počet roste s délkou úseku, nejméně 3 (i pro from == to).
+      const count = Math.max(3, Math.round((event.to - event.from) / 8) + 1);
+      for (let i = 0; i < count; i += 1) {
+        g.append(el(doc, 'circle', { cx: from + ((to - from) * i) / (count - 1), cy: axisY, r: 6, class: 'tl-dot' }));
+      }
+      if (!mini) g.append(label(doc, (from + to) / 2, labelY, event.label));
     } else if (event.type === 'výsledek') {
       const y = axisY + 22;
       g.append(
@@ -56,7 +63,7 @@
     const lanes = new Map();
     const used = { above: [], below: [] };
     events.forEach((e) => {
-      const side = e.type === 'bod' || e.type === 'úsek' ? 'above' : 'below';
+      const side = e.type === 'bod' || e.type === 'úsek' || e.type === 'opakování' ? 'above' : 'below';
       const centre = e.type === 'bod' ? x(e.from) : (x(e.from) + x(e.to)) / 2;
       const width = e.label.length * CHAR_WIDTH;
       const a = anchor(centre);
@@ -83,10 +90,12 @@
     });
     root_.append(el(doc, 'line', { x1: 0, y1: axisY, x2: WIDTH - 14, y2: axisY, class: 'tl-axis' }));
     root_.append(el(doc, 'polygon', { points: `${WIDTH},${axisY} ${WIDTH - 14},${axisY - 6} ${WIDTH - 14},${axisY + 6}`, class: 'tl-axis-head' }));
+    // Stupnice (scene.scale) nahrazuje popisky okrajů a značku TEĎ (osa není časová).
+    const scale = scene.scale;
     if (!mini) {
       root_.append(
-        el(doc, 'text', { x: 2, y: axisY + 28, class: 'tl-side', 'text-anchor': 'start' }, 'minulost'),
-        el(doc, 'text', { x: WIDTH - 4, y: axisY + 28, class: 'tl-side', 'text-anchor': 'end' }, 'budoucnost'),
+        el(doc, 'text', { x: 2, y: axisY + 28, class: 'tl-side', 'text-anchor': 'start' }, scale ? scale.left : 'minulost'),
+        el(doc, 'text', { x: WIDTH - 4, y: axisY + 28, class: 'tl-side', 'text-anchor': 'end' }, scale ? scale.right : 'budoucnost'),
       );
     }
     const now = el(doc, 'g', { 'data-now': '', 'data-x': x(NOW), class: 'tl-now' });
@@ -94,7 +103,7 @@
       el(doc, 'line', { x1: x(NOW), y1: mini ? axisY - 18 : 20, x2: x(NOW), y2: axisY + (mini ? 18 : 40) }),
       el(doc, 'text', { x: x(NOW), y: mini ? axisY - 22 : 14, 'text-anchor': 'middle' }, 'TEĎ'),
     );
-    root_.append(now);
+    if (!scale) root_.append(now);
     visible.forEach((e) => {
       const { side, lane } = placed.lanes.get(e.id);
       const labelY = side === 'above' ? axisY - 24 - lane * LANE : axisY + 52 + lane * LANE;

@@ -59,6 +59,20 @@
         el(doc, 'rect', { x: box.x, y: box.y, width: w, height: 100, rx: 14, class: 'sp-period' }),
         el(doc, 'rect', { x: box.x + 10, y: box.y + 10, width: w - 20, height: 10, rx: 5, class: 'sp-band' }),
       );
+    } else if (item.type === 'tunel') {
+      // Tunel: obrys se zdmi nahoře a dole a otevřenými konci (strop + podlaha, bez bočních stěn).
+      const w = Math.min(colW - 16, 170);
+      box = { x: cx - w / 2, y: ground - 70, width: w, height: 70 };
+      g.append(
+        el(doc, 'rect', { x: box.x, y: box.y, width: w, height: 70, class: 'sp-tunel-fill' }),
+        el(doc, 'path', { d: `M${box.x} ${box.y}H${box.x + w}`, class: 'sp-tunel-wall' }),
+      );
+    } else if (item.type === 'reka') {
+      // Řeka: pruh na zemi, přes který vede oblouk.
+      const w = Math.min(colW - 16, 170);
+      const h = mini ? 12 : 14;
+      box = { x: cx - w / 2, y: ground, width: w, height: h };
+      g.append(el(doc, 'rect', { x: box.x, y: box.y, width: w, height: h, class: 'sp-river' }));
     } else {
       const w = Math.min(colW - 16, 170);
       box = { x: cx - w / 2, y: ground - 100, width: w, height: 100 };
@@ -72,9 +86,74 @@
     return { g, box };
   }
 
+  const MOVES = ['to', 'into', 'outof', 'onto', 'through', 'across'];
+  const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+  const unit = (ax, ay, bx, by) => {
+    const len = Math.hypot(bx - ax, by - ay) || 1;
+    return [(bx - ax) / len, (by - ay) / len];
+  };
+
+  // Postava v pohybu: kruh na startu a šipka (přímá nebo oblouk) ke koncové poloze; hlavička míří po tečně do cíle.
+  // Souřadnice se drží uvnitř viewBoxu (výška H) i při 1–3 předmětech ve sloupcích.
+  function drawMovement(doc, item, box, ground, mini) {
+    const kind = item.relation.kind;
+    const mid = box.x + box.width / 2;
+    const floorY = ground - R;
+    const left = clamp(box.x - 50, 34, WIDTH); // start vlevo od předmětu (min. 34, aby se vešel popisek)
+    const right = Math.min(WIDTH - R - 2, box.x + box.width + 50);
+    let s; // start [x, y]
+    let e; // konec [x, y]
+    let c = null; // řídicí bod oblouku (null = přímka)
+    if (kind === 'to') {
+      e = [box.x - R - 6, floorY];
+      s = [clamp(e[0] - 90, 34, e[0] - 50), floorY];
+    } else if (kind === 'into') {
+      s = [left, floorY];
+      e = [mid, floorY]; // dovnitř, postava stojí na podlaze místnosti
+    } else if (kind === 'outof') {
+      s = [mid, floorY];
+      e = [right, floorY];
+    } else if (kind === 'onto') {
+      s = [left, floorY];
+      e = [mid, box.y - R];
+      c = [(s[0] + e[0]) / 2 - 10, Math.max(8, e[1] - 40)];
+    } else if (kind === 'through') {
+      s = [left, floorY];
+      e = [right, floorY];
+    } else { // across
+      s = [left, floorY];
+      e = [right, floorY];
+      c = [mid, Math.max(8, floorY - 70)];
+    }
+    const g = el(doc, 'g', { 'data-element': item.id, 'data-relation': kind, class: 'sp-postava' });
+    g.setAttribute('data-cx', round2(s[0]));
+    g.setAttribute('data-cy', round2(s[1]));
+    g.setAttribute('data-ex', round2(e[0]));
+    g.setAttribute('data-ey', round2(e[1]));
+    g.setAttribute('data-r', R);
+    g.append(el(doc, 'circle', { cx: round2(s[0]), cy: round2(s[1]), r: R, class: 'sp-figure' }));
+    const c0 = c || e;
+    const [ux, uy] = unit(s[0], s[1], c0[0], c0[1]); // počáteční směr šipky
+    const [vx, vy] = c ? unit(c[0], c[1], e[0], e[1]) : [ux, uy]; // koncový směr (tečna; u přímky stejný jako počáteční)
+    const a = [s[0] + ux * (R + 2), s[1] + uy * (R + 2)]; // šipka začíná za kruhem postavy
+    const HEAD = 12;
+    const base = [e[0] - vx * HEAD, e[1] - vy * HEAD];
+    const f = (p) => `${round2(p[0])} ${round2(p[1])}`;
+    const d = c ? `M${f(a)}Q${f(c)} ${f(base)}` : `M${f(a)}L${f(base)}`;
+    const nx = -vy * 6;
+    const ny = vx * 6;
+    g.append(
+      el(doc, 'path', { d, class: 'sp-move' }),
+      el(doc, 'polygon', { points: `${f(e)} ${f([base[0] + nx, base[1] + ny])} ${f([base[0] - nx, base[1] - ny])}`, class: 'sp-move-head' }),
+    );
+    if (!mini) g.append(el(doc, 'text', { x: round2(s[0]), y: round2(s[1] - R - 6), 'text-anchor': 'middle', class: 'sp-figlabel' }, item.label || ''));
+    return g;
+  }
+
   // k = pořadí postavy u stejného předmětu (další se odsazují, aby se nepřekrývaly).
   function drawFigure(doc, item, box, ground, k, mini) {
     const kind = item.relation.kind;
+    if (MOVES.includes(kind)) return drawMovement(doc, item, box, ground, mini);
     const mid = box.x + box.width / 2;
     const side = k % 2 === 0 ? 1 : -1;
     let cx;

@@ -1,4 +1,4 @@
-// Generováno skriptem tools/build_content.py z obsah-faze0.md, obsah-a2.md, obsah-b1a.md a obsah-b1b.md – needituj ručně.
+// Generováno skriptem tools/build_content.py z obsah-faze0.md, obsah-a1b.md, obsah-a2.md, obsah-a2b.md, obsah-b1a.md, obsah-b1b.md, obsah-b1c.md, obsah-b2a.md a obsah-b2b.md – needituj ručně.
 window.CONTENT = {
   "lessons": [
     {
@@ -3278,6 +3278,1896 @@ window.CONTENT = {
       ]
     },
     {
+      "id": "t71",
+      "title": "Ovoce a zelenina",
+      "words": [
+        {
+          "id": "pear",
+          "en": "pear",
+          "cs": "hruška",
+          "sentenceEn": "I eat a pear every day.",
+          "sentenceCs": "Každý den sním hrušku.",
+          "note": "",
+          "noteType": "",
+          "pron": "peə"
+        },
+        {
+          "id": "grape",
+          "en": "grape",
+          "cs": "hrozen, hroznové víno",
+          "sentenceEn": "These grapes are very sweet.",
+          "sentenceCs": "Tyhle hrozny jsou moc sladké.",
+          "note": "grapes = hrozny; jedno zrnko je a grape",
+          "noteType": "grammar",
+          "pron": "grejp"
+        },
+        {
+          "id": "lemon",
+          "en": "lemon",
+          "cs": "citron",
+          "sentenceEn": "I like tea with lemon.",
+          "sentenceCs": "Mám rád čaj s citronem.",
+          "note": "čte se „lemen“",
+          "noteType": "pronunciation",
+          "pron": "LEmen"
+        },
+        {
+          "id": "strawberry",
+          "en": "strawberry",
+          "cs": "jahoda",
+          "sentenceEn": "The strawberries are red and sweet.",
+          "sentenceCs": "Jahody jsou červené a sladké.",
+          "note": "",
+          "noteType": "",
+          "pron": "STRÓberi"
+        },
+        {
+          "id": "cherry",
+          "en": "cherry",
+          "cs": "třešeň, višeň",
+          "sentenceEn": "She has a cherry on her cake.",
+          "sentenceCs": "Má na dortu třešeň.",
+          "note": "",
+          "noteType": "",
+          "pron": "ČEri"
+        },
+        {
+          "id": "peach",
+          "en": "peach",
+          "cs": "broskev",
+          "sentenceEn": "This peach is soft.",
+          "sentenceCs": "Tahle broskev je měkká.",
+          "note": "",
+          "noteType": "",
+          "pron": "pích"
+        },
+        {
+          "id": "melon",
+          "en": "melon",
+          "cs": "meloun",
+          "sentenceEn": "We have a big melon for lunch.",
+          "sentenceCs": "K obědu máme velký meloun.",
+          "note": "přízvuk na první slabice, čte se „melen“",
+          "noteType": "pronunciation",
+          "pron": "MElen"
+        },
+        {
+          "id": "cucumber",
+          "en": "cucumber",
+          "cs": "okurka",
+          "sentenceEn": "I put cucumber in the salad.",
+          "sentenceCs": "Dávám okurku do salátu.",
+          "note": "",
+          "noteType": "",
+          "pron": "KJÚkambe"
+        },
+        {
+          "id": "lettuce",
+          "en": "lettuce",
+          "cs": "hlávkový salát",
+          "sentenceEn": "Please wash the lettuce.",
+          "sentenceCs": "Umyj prosím salát.",
+          "note": "",
+          "noteType": "",
+          "pron": "LEtis"
+        },
+        {
+          "id": "pepper",
+          "en": "pepper",
+          "cs": "paprika, pepř",
+          "sentenceEn": "Do you want pepper on your egg?",
+          "sentenceCs": "Chceš na vejce pepř?",
+          "note": "pepper je pepř i paprika (zelenina)",
+          "noteType": "grammar",
+          "pron": "PEpe"
+        },
+        {
+          "id": "mushroom",
+          "en": "mushroom",
+          "cs": "houba",
+          "sentenceEn": "I like mushroom soup.",
+          "sentenceCs": "Mám rád houbovou polévku.",
+          "note": "",
+          "noteType": "",
+          "pron": "MAšrúm"
+        },
+        {
+          "id": "cabbage",
+          "en": "cabbage",
+          "cs": "zelí",
+          "sentenceEn": "We have cabbage with the meat.",
+          "sentenceCs": "K masu máme zelí.",
+          "note": "",
+          "noteType": "",
+          "pron": "KEbidž"
+        }
+      ]
+    },
+    {
+      "id": "t72",
+      "title": "Maso, pečivo a mléčné výrobky",
+      "words": [
+        {
+          "id": "beef",
+          "en": "beef",
+          "cs": "hovězí maso",
+          "sentenceEn": "We have beef for dinner.",
+          "sentenceCs": "K večeři máme hovězí.",
+          "note": "maso zvířete má jiné jméno než zvíře (cow – beef)",
+          "noteType": "grammar",
+          "pron": "bíf"
+        },
+        {
+          "id": "pork",
+          "en": "pork",
+          "cs": "vepřové maso",
+          "sentenceEn": "My father does not eat pork.",
+          "sentenceCs": "Můj otec nejí vepřové.",
+          "note": "pig je prase, pork maso",
+          "noteType": "grammar",
+          "pron": "pók"
+        },
+        {
+          "id": "sausage",
+          "en": "sausage",
+          "cs": "klobása, párek",
+          "sentenceEn": "I want a sausage with mustard.",
+          "sentenceCs": "Chci párek s hořčicí.",
+          "note": "",
+          "noteType": "",
+          "pron": "SOsidž"
+        },
+        {
+          "id": "ham",
+          "en": "ham",
+          "cs": "šunka",
+          "sentenceEn": "A ham sandwich, please.",
+          "sentenceCs": "Sendvič se šunkou, prosím.",
+          "note": "",
+          "noteType": "",
+          "pron": "hem"
+        },
+        {
+          "id": "bacon",
+          "en": "bacon",
+          "cs": "slanina",
+          "sentenceEn": "He has bacon and eggs for breakfast.",
+          "sentenceCs": "K snídani má slaninu a vejce.",
+          "note": "",
+          "noteType": "",
+          "pron": "BEJken"
+        },
+        {
+          "id": "yoghurt",
+          "en": "yoghurt",
+          "cs": "jogurt",
+          "sentenceEn": "I eat yoghurt with fruit.",
+          "sentenceCs": "Jím jogurt s ovocem.",
+          "note": "",
+          "noteType": "",
+          "pron": "JOget"
+        },
+        {
+          "id": "cream",
+          "en": "cream",
+          "cs": "smetana",
+          "sentenceEn": "Do you want cream in your coffee?",
+          "sentenceCs": "Chceš do kávy smetanu?",
+          "note": "",
+          "noteType": "",
+          "pron": "krím"
+        },
+        {
+          "id": "roll",
+          "en": "roll",
+          "cs": "houska, žemle",
+          "sentenceEn": "I buy two rolls every morning.",
+          "sentenceCs": "Každé ráno kupuju dvě housky.",
+          "note": "",
+          "noteType": "",
+          "pron": "roul"
+        },
+        {
+          "id": "toast",
+          "en": "toast",
+          "cs": "toast, opečený chléb",
+          "sentenceEn": "She has toast with butter.",
+          "sentenceCs": "Má toast s máslem.",
+          "note": "",
+          "noteType": "",
+          "pron": "toust"
+        },
+        {
+          "id": "biscuit",
+          "en": "biscuit",
+          "cs": "sušenka",
+          "sentenceEn": "Can I have a biscuit with my tea?",
+          "sentenceCs": "Můžu dostat k čaji sušenku?",
+          "note": "britsky biscuit, americky cookie",
+          "noteType": "grammar",
+          "pron": "BISkit"
+        },
+        {
+          "id": "sandwich",
+          "en": "sandwich",
+          "cs": "sendvič",
+          "sentenceEn": "This sandwich is very big.",
+          "sentenceCs": "Tenhle sendvič je moc velký.",
+          "note": "čte se „senwidž“",
+          "noteType": "pronunciation",
+          "pron": "SENwidž"
+        },
+        {
+          "id": "pie",
+          "en": "pie",
+          "cs": "koláč, závin",
+          "sentenceEn": "My grandmother makes an apple pie.",
+          "sentenceCs": "Moje babička dělá jablečný koláč.",
+          "note": "",
+          "noteType": "",
+          "pron": "paj"
+        }
+      ]
+    },
+    {
+      "id": "t73",
+      "title": "Kuchyň a nádobí",
+      "words": [
+        {
+          "id": "cup",
+          "en": "cup",
+          "cs": "hrnek, šálek",
+          "sentenceEn": "I want a cup of tea.",
+          "sentenceCs": "Chci šálek čaje.",
+          "note": "",
+          "noteType": "",
+          "pron": "kap"
+        },
+        {
+          "id": "mug",
+          "en": "mug",
+          "cs": "velký hrnek",
+          "sentenceEn": "This is my favourite mug.",
+          "sentenceCs": "Tohle je můj oblíbený hrnek.",
+          "note": "",
+          "noteType": "",
+          "pron": "mag"
+        },
+        {
+          "id": "bowl",
+          "en": "bowl",
+          "cs": "miska",
+          "sentenceEn": "She puts the soup in a bowl.",
+          "sentenceCs": "Dává polévku do misky.",
+          "note": "",
+          "noteType": "",
+          "pron": "boul"
+        },
+        {
+          "id": "pan",
+          "en": "pan",
+          "cs": "pánev",
+          "sentenceEn": "The pan is hot.",
+          "sentenceCs": "Pánev je horká.",
+          "note": "",
+          "noteType": "",
+          "pron": "pen"
+        },
+        {
+          "id": "kettle",
+          "en": "kettle",
+          "cs": "rychlovarná konvice",
+          "sentenceEn": "Put the kettle on, please.",
+          "sentenceCs": "Dej prosím vařit vodu.",
+          "note": "",
+          "noteType": "",
+          "pron": "KEtel"
+        },
+        {
+          "id": "cooker",
+          "en": "cooker",
+          "cs": "sporák",
+          "sentenceEn": "The cooker is next to the sink.",
+          "sentenceCs": "Sporák je vedle dřezu.",
+          "note": "britsky cooker, americky stove",
+          "noteType": "grammar",
+          "pron": "KUke"
+        },
+        {
+          "id": "sink",
+          "en": "sink",
+          "cs": "dřez",
+          "sentenceEn": "There are dirty plates in the sink.",
+          "sentenceCs": "V dřezu jsou špinavé talíře.",
+          "note": "",
+          "noteType": "",
+          "pron": "sink"
+        },
+        {
+          "id": "cupboard",
+          "en": "cupboard",
+          "cs": "skříňka, kredenc",
+          "sentenceEn": "The cups are in the cupboard.",
+          "sentenceCs": "Hrnky jsou ve skříňce.",
+          "note": "p se nečte, „kabed“",
+          "noteType": "pronunciation",
+          "pron": "KAbed"
+        },
+        {
+          "id": "drawer",
+          "en": "drawer",
+          "cs": "zásuvka",
+          "sentenceEn": "The knives are in this drawer.",
+          "sentenceCs": "Nože jsou v téhle zásuvce.",
+          "note": "čte se „dró“",
+          "noteType": "pronunciation",
+          "pron": "dró"
+        },
+        {
+          "id": "tray",
+          "en": "tray",
+          "cs": "podnos",
+          "sentenceEn": "She brings the tea on a tray.",
+          "sentenceCs": "Přináší čaj na podnosu.",
+          "note": "",
+          "noteType": "",
+          "pron": "trej"
+        },
+        {
+          "id": "jug",
+          "en": "jug",
+          "cs": "džbán, konvička",
+          "sentenceEn": "Please put the milk in a jug.",
+          "sentenceCs": "Dej prosím mléko do konvičky.",
+          "note": "",
+          "noteType": "",
+          "pron": "džag"
+        },
+        {
+          "id": "toaster",
+          "en": "toaster",
+          "cs": "topinkovač",
+          "sentenceEn": "The toaster is on the table.",
+          "sentenceCs": "Topinkovač je na stole.",
+          "note": "",
+          "noteType": "",
+          "pron": "TOUste"
+        }
+      ]
+    },
+    {
+      "id": "t74",
+      "title": "Koupelna a hygiena",
+      "words": [
+        {
+          "id": "soap",
+          "en": "soap",
+          "cs": "mýdlo",
+          "sentenceEn": "Wash your hands with soap.",
+          "sentenceCs": "Umyj si ruce mýdlem.",
+          "note": "",
+          "noteType": "",
+          "pron": "soup"
+        },
+        {
+          "id": "shampoo",
+          "en": "shampoo",
+          "cs": "šampon",
+          "sentenceEn": "I need new shampoo.",
+          "sentenceCs": "Potřebuju nový šampon.",
+          "note": "",
+          "noteType": "",
+          "pron": "šemPÚ"
+        },
+        {
+          "id": "toothbrush",
+          "en": "toothbrush",
+          "cs": "kartáček na zuby",
+          "sentenceEn": "This is my blue toothbrush.",
+          "sentenceCs": "Tohle je můj modrý kartáček.",
+          "note": "",
+          "noteType": "",
+          "pron": "TÚTHbraš"
+        },
+        {
+          "id": "toothpaste",
+          "en": "toothpaste",
+          "cs": "zubní pasta",
+          "sentenceEn": "We have no toothpaste.",
+          "sentenceCs": "Nemáme zubní pastu.",
+          "note": "",
+          "noteType": "",
+          "pron": "TÚTHpejst"
+        },
+        {
+          "id": "comb",
+          "en": "comb",
+          "cs": "hřeben",
+          "sentenceEn": "Where is my comb?",
+          "sentenceCs": "Kde je můj hřeben?",
+          "note": "b na konci se nečte, „koum“",
+          "noteType": "pronunciation",
+          "pron": "koum"
+        },
+        {
+          "id": "mirror",
+          "en": "mirror",
+          "cs": "zrcadlo",
+          "sentenceEn": "The mirror is above the sink.",
+          "sentenceCs": "Zrcadlo je nad umyvadlem.",
+          "note": "",
+          "noteType": "",
+          "pron": "MIre"
+        },
+        {
+          "id": "bath",
+          "en": "bath",
+          "cs": "vana, koupel",
+          "sentenceEn": "I have a hot bath every evening.",
+          "sentenceCs": "Každý večer se koupu v horké vaně.",
+          "note": "have a bath = vykoupat se",
+          "noteType": "grammar",
+          "pron": "báth"
+        },
+        {
+          "id": "toilet",
+          "en": "toilet",
+          "cs": "záchod",
+          "sentenceEn": "Where is the toilet, please?",
+          "sentenceCs": "Kde je záchod, prosím?",
+          "note": "v USA se říká restroom",
+          "noteType": "grammar",
+          "pron": "TOJlet"
+        },
+        {
+          "id": "tissue",
+          "en": "tissue",
+          "cs": "papírový kapesník",
+          "sentenceEn": "Can I have a tissue?",
+          "sentenceCs": "Můžu dostat kapesník?",
+          "note": "",
+          "noteType": "",
+          "pron": "TIšú"
+        },
+        {
+          "id": "razor",
+          "en": "razor",
+          "cs": "holicí strojek",
+          "sentenceEn": "He uses a razor every morning.",
+          "sentenceCs": "Každé ráno používá holicí strojek.",
+          "note": "",
+          "noteType": "",
+          "pron": "REJze"
+        },
+        {
+          "id": "hairbrush",
+          "en": "hairbrush",
+          "cs": "kartáč na vlasy",
+          "sentenceEn": "Where is my hairbrush?",
+          "sentenceCs": "Kde je můj kartáč na vlasy?",
+          "note": "",
+          "noteType": "",
+          "pron": "HEbraš"
+        },
+        {
+          "id": "bucket",
+          "en": "bucket",
+          "cs": "kbelík",
+          "sentenceEn": "Fill the bucket with water.",
+          "sentenceCs": "Naplň kbelík vodou.",
+          "note": "",
+          "noteType": "",
+          "pron": "BAkit"
+        }
+      ]
+    },
+    {
+      "id": "t75",
+      "title": "Ložnice a nábytek",
+      "words": [
+        {
+          "id": "wardrobe",
+          "en": "wardrobe",
+          "cs": "šatní skříň",
+          "sentenceEn": "My clothes are in the wardrobe.",
+          "sentenceCs": "Moje oblečení je ve skříni.",
+          "note": "čte se „wódroub“",
+          "noteType": "pronunciation",
+          "pron": "WÓdroub"
+        },
+        {
+          "id": "shelf",
+          "en": "shelf",
+          "cs": "police",
+          "sentenceEn": "The books are on the shelf.",
+          "sentenceCs": "Knihy jsou na polici.",
+          "note": "množné číslo je shelves",
+          "noteType": "grammar",
+          "pron": "šelf"
+        },
+        {
+          "id": "desk",
+          "en": "desk",
+          "cs": "psací stůl",
+          "sentenceEn": "I do my homework at my desk.",
+          "sentenceCs": "Úkoly dělám u psacího stolu.",
+          "note": "",
+          "noteType": "",
+          "pron": "desk"
+        },
+        {
+          "id": "clock",
+          "en": "clock",
+          "cs": "hodiny (stolní, nástěnné)",
+          "sentenceEn": "The clock is on the wall.",
+          "sentenceCs": "Hodiny jsou na zdi.",
+          "note": "",
+          "noteType": "",
+          "pron": "klok"
+        },
+        {
+          "id": "curtain",
+          "en": "curtain",
+          "cs": "záclona, závěs",
+          "sentenceEn": "Please close the curtains.",
+          "sentenceCs": "Zavři prosím závěsy.",
+          "note": "",
+          "noteType": "",
+          "pron": "KÉten"
+        },
+        {
+          "id": "carpet",
+          "en": "carpet",
+          "cs": "koberec",
+          "sentenceEn": "The carpet is old and dirty.",
+          "sentenceCs": "Koberec je starý a špinavý.",
+          "note": "",
+          "noteType": "",
+          "pron": "KÁpit"
+        },
+        {
+          "id": "picture",
+          "en": "picture",
+          "cs": "obraz, obrázek",
+          "sentenceEn": "There is a picture above the bed.",
+          "sentenceCs": "Nad postelí je obraz.",
+          "note": "",
+          "noteType": "",
+          "pron": "PIKče"
+        },
+        {
+          "id": "sheet",
+          "en": "sheet",
+          "cs": "prostěradlo",
+          "sentenceEn": "I change the sheets every week.",
+          "sentenceCs": "Každý týden měním prostěradla.",
+          "note": "sheet je i list papíru",
+          "noteType": "falseFriend",
+          "pron": "šít"
+        },
+        {
+          "id": "pyjamas",
+          "en": "pyjamas",
+          "cs": "pyžamo",
+          "sentenceEn": "I put on my pyjamas at ten.",
+          "sentenceCs": "V deset si oblékám pyžamo.",
+          "note": "vždy množné číslo, a pair of pyjamas",
+          "noteType": "grammar",
+          "pron": "peDŽÁmez"
+        },
+        {
+          "id": "bookcase",
+          "en": "bookcase",
+          "cs": "knihovna",
+          "sentenceEn": "We have a big bookcase in the hall.",
+          "sentenceCs": "V chodbě máme velkou knihovnu.",
+          "note": "",
+          "noteType": "",
+          "pron": "BUKkejs"
+        },
+        {
+          "id": "armchair",
+          "en": "armchair",
+          "cs": "křeslo",
+          "sentenceEn": "Grandfather sits in the armchair.",
+          "sentenceCs": "Dědeček sedí v křesle.",
+          "note": "",
+          "noteType": "",
+          "pron": "ÁMčeə"
+        },
+        {
+          "id": "rug",
+          "en": "rug",
+          "cs": "kobereček, předložka",
+          "sentenceEn": "The cat sleeps on the rug.",
+          "sentenceCs": "Kočka spí na koberečku.",
+          "note": "",
+          "noteType": "",
+          "pron": "rag"
+        }
+      ]
+    },
+    {
+      "id": "t76",
+      "title": "Zahrada a dům",
+      "words": [
+        {
+          "id": "fence",
+          "en": "fence",
+          "cs": "plot",
+          "sentenceEn": "The dog is behind the fence.",
+          "sentenceCs": "Pes je za plotem.",
+          "note": "",
+          "noteType": "",
+          "pron": "fens"
+        },
+        {
+          "id": "shed",
+          "en": "shed",
+          "cs": "kůlna, zahradní domek",
+          "sentenceEn": "The tools are in the shed.",
+          "sentenceCs": "Nářadí je v kůlně.",
+          "note": "",
+          "noteType": "",
+          "pron": "šed"
+        },
+        {
+          "id": "lawn",
+          "en": "lawn",
+          "cs": "trávník",
+          "sentenceEn": "He cuts the lawn on Saturday.",
+          "sentenceCs": "V sobotu seče trávník.",
+          "note": "",
+          "noteType": "",
+          "pron": "lón"
+        },
+        {
+          "id": "leaf",
+          "en": "leaf",
+          "cs": "list",
+          "sentenceEn": "A green leaf falls from the tree.",
+          "sentenceCs": "Zelený list padá ze stromu.",
+          "note": "množné číslo je leaves",
+          "noteType": "grammar",
+          "pron": "líf"
+        },
+        {
+          "id": "balcony",
+          "en": "balcony",
+          "cs": "balkon",
+          "sentenceEn": "We have breakfast on the balcony.",
+          "sentenceCs": "Snídáme na balkoně.",
+          "note": "",
+          "noteType": "",
+          "pron": "BELkeni"
+        },
+        {
+          "id": "garage",
+          "en": "garage",
+          "cs": "garáž",
+          "sentenceEn": "The car is in the garage.",
+          "sentenceCs": "Auto je v garáži.",
+          "note": "britsky „GEráž“, přízvuk na první slabice",
+          "noteType": "pronunciation",
+          "pron": "GEráž"
+        },
+        {
+          "id": "swing",
+          "en": "swing",
+          "cs": "houpačka",
+          "sentenceEn": "The children play on the swing.",
+          "sentenceCs": "Děti si hrají na houpačce.",
+          "note": "",
+          "noteType": "",
+          "pron": "swing"
+        },
+        {
+          "id": "pond",
+          "en": "pond",
+          "cs": "rybníček, jezírko",
+          "sentenceEn": "There are fish in the pond.",
+          "sentenceCs": "V jezírku jsou ryby.",
+          "note": "",
+          "noteType": "",
+          "pron": "pond"
+        },
+        {
+          "id": "path",
+          "en": "path",
+          "cs": "stezka, cestička",
+          "sentenceEn": "Follow the path to the house.",
+          "sentenceCs": "Jdi po cestičce k domu.",
+          "note": "",
+          "noteType": "",
+          "pron": "páth"
+        },
+        {
+          "id": "bench",
+          "en": "bench",
+          "cs": "lavička",
+          "sentenceEn": "Let's sit on the bench.",
+          "sentenceCs": "Posadíme se na lavičku.",
+          "note": "",
+          "noteType": "",
+          "pron": "benč"
+        },
+        {
+          "id": "seed",
+          "en": "seed",
+          "cs": "semínko",
+          "sentenceEn": "I put the seeds in the ground.",
+          "sentenceCs": "Dávám semínka do země.",
+          "note": "",
+          "noteType": "",
+          "pron": "síd"
+        },
+        {
+          "id": "soil",
+          "en": "soil",
+          "cs": "půda, zemina",
+          "sentenceEn": "The soil is wet after the rain.",
+          "sentenceCs": "Půda je po dešti mokrá.",
+          "note": "",
+          "noteType": "",
+          "pron": "sojl"
+        }
+      ]
+    },
+    {
+      "id": "t77",
+      "title": "Obchody a prodejny",
+      "words": [
+        {
+          "id": "bakery",
+          "en": "bakery",
+          "cs": "pekárna",
+          "sentenceEn": "The bakery opens at seven.",
+          "sentenceCs": "Pekárna otevírá v sedm.",
+          "note": "",
+          "noteType": "",
+          "pron": "BEJkeri"
+        },
+        {
+          "id": "butcher",
+          "en": "butcher",
+          "cs": "řezník, řeznictví",
+          "sentenceEn": "I buy meat at the butcher.",
+          "sentenceCs": "Maso kupuju u řezníka.",
+          "note": "",
+          "noteType": "",
+          "pron": "BUče"
+        },
+        {
+          "id": "chemist",
+          "en": "chemist",
+          "cs": "lékárna, drogerie",
+          "sentenceEn": "The chemist is next to the bank.",
+          "sentenceCs": "Lékárna je vedle banky.",
+          "note": "britsky chemist = lékárník i lékárna, ne chemik",
+          "noteType": "falseFriend",
+          "pron": "KEmist"
+        },
+        {
+          "id": "supermarket",
+          "en": "supermarket",
+          "cs": "supermarket",
+          "sentenceEn": "We go to the supermarket on Friday.",
+          "sentenceCs": "V pátek jdeme do supermarketu.",
+          "note": "",
+          "noteType": "",
+          "pron": "SÚpemákit"
+        },
+        {
+          "id": "bookshop",
+          "en": "bookshop",
+          "cs": "knihkupectví",
+          "sentenceEn": "I buy books at the bookshop.",
+          "sentenceCs": "Knihy kupuju v knihkupectví.",
+          "note": "",
+          "noteType": "",
+          "pron": "BUKšop"
+        },
+        {
+          "id": "florist",
+          "en": "florist",
+          "cs": "květinářství, květinář",
+          "sentenceEn": "She buys roses at the florist.",
+          "sentenceCs": "Růže kupuje v květinářství.",
+          "note": "",
+          "noteType": "",
+          "pron": "FLOrist"
+        },
+        {
+          "id": "cafe",
+          "en": "cafe",
+          "cs": "kavárna",
+          "sentenceEn": "We meet at the cafe.",
+          "sentenceCs": "Sejdeme se v kavárně.",
+          "note": "čte se „kefej“",
+          "noteType": "pronunciation",
+          "pron": "KEfej"
+        },
+        {
+          "id": "restaurant",
+          "en": "restaurant",
+          "cs": "restaurace",
+          "sentenceEn": "The restaurant is full tonight.",
+          "sentenceCs": "Restaurace je dnes večer plná.",
+          "note": "čte se „restront“",
+          "noteType": "pronunciation",
+          "pron": "RESteront"
+        },
+        {
+          "id": "basket",
+          "en": "basket",
+          "cs": "košík",
+          "sentenceEn": "Put the apples in the basket.",
+          "sentenceCs": "Dej jablka do košíku.",
+          "note": "",
+          "noteType": "",
+          "pron": "BÁskit"
+        },
+        {
+          "id": "trolley",
+          "en": "trolley",
+          "cs": "vozík",
+          "sentenceEn": "I need a trolley for all this food.",
+          "sentenceCs": "Na všechno to jídlo potřebuju vozík.",
+          "note": "",
+          "noteType": "",
+          "pron": "TROli"
+        },
+        {
+          "id": "till",
+          "en": "till",
+          "cs": "pokladna",
+          "sentenceEn": "Please pay at the till.",
+          "sentenceCs": "Zaplaťte prosím u pokladny.",
+          "note": "till znamená i „až do“",
+          "noteType": "grammar",
+          "pron": "til"
+        },
+        {
+          "id": "shopping",
+          "en": "shopping",
+          "cs": "nakupování",
+          "sentenceEn": "I do the shopping on Saturday.",
+          "sentenceCs": "Nákupy dělám v sobotu.",
+          "note": "do the shopping = jít nakoupit",
+          "noteType": "grammar",
+          "pron": "ŠOPing"
+        }
+      ]
+    },
+    {
+      "id": "t78",
+      "title": "Školní třída a pomůcky",
+      "words": [
+        {
+          "id": "ruler",
+          "en": "ruler",
+          "cs": "pravítko",
+          "sentenceEn": "I draw a line with a ruler.",
+          "sentenceCs": "Čáru kreslím pravítkem.",
+          "note": "",
+          "noteType": "",
+          "pron": "RÚle"
+        },
+        {
+          "id": "rubber",
+          "en": "rubber",
+          "cs": "guma",
+          "sentenceEn": "Can I use your rubber?",
+          "sentenceCs": "Můžu si půjčit tvou gumu?",
+          "note": "britsky rubber, americky eraser",
+          "noteType": "grammar",
+          "pron": "RAbe"
+        },
+        {
+          "id": "scissors",
+          "en": "scissors",
+          "cs": "nůžky",
+          "sentenceEn": "I cut the paper with scissors.",
+          "sentenceCs": "Papír stříhám nůžkami.",
+          "note": "vždy množné číslo, a pair of scissors",
+          "noteType": "grammar",
+          "pron": "SIzez"
+        },
+        {
+          "id": "glue",
+          "en": "glue",
+          "cs": "lepidlo",
+          "sentenceEn": "Do you have any glue?",
+          "sentenceCs": "Máš nějaké lepidlo?",
+          "note": "",
+          "noteType": "",
+          "pron": "glú"
+        },
+        {
+          "id": "whiteboard",
+          "en": "whiteboard",
+          "cs": "bílá tabule",
+          "sentenceEn": "The teacher writes on the whiteboard.",
+          "sentenceCs": "Učitelka píše na bílou tabuli.",
+          "note": "",
+          "noteType": "",
+          "pron": "WAJTbód"
+        },
+        {
+          "id": "classroom",
+          "en": "classroom",
+          "cs": "třída",
+          "sentenceEn": "Our classroom is on the first floor.",
+          "sentenceCs": "Naše třída je v prvním patře.",
+          "note": "",
+          "noteType": "",
+          "pron": "KLÁSrúm"
+        },
+        {
+          "id": "pupil",
+          "en": "pupil",
+          "cs": "žák",
+          "sentenceEn": "There are twenty pupils in my class.",
+          "sentenceCs": "V mé třídě je dvacet žáků.",
+          "note": "",
+          "noteType": "",
+          "pron": "PJÚpel"
+        },
+        {
+          "id": "calculator",
+          "en": "calculator",
+          "cs": "kalkulačka",
+          "sentenceEn": "I use a calculator in maths.",
+          "sentenceCs": "V matematice používám kalkulačku.",
+          "note": "",
+          "noteType": "",
+          "pron": "KELkjulejte"
+        },
+        {
+          "id": "paper",
+          "en": "paper",
+          "cs": "papír",
+          "sentenceEn": "I need some paper.",
+          "sentenceCs": "Potřebuju trochu papíru.",
+          "note": "paper je nepočitatelné, jeden list je a sheet of paper",
+          "noteType": "grammar",
+          "pron": "PEJpe"
+        },
+        {
+          "id": "bell",
+          "en": "bell",
+          "cs": "zvonek",
+          "sentenceEn": "The bell rings at nine.",
+          "sentenceCs": "Zvonek zvoní v devět.",
+          "note": "",
+          "noteType": "",
+          "pron": "bel"
+        },
+        {
+          "id": "crayon",
+          "en": "crayon",
+          "cs": "pastelka, voskovka",
+          "sentenceEn": "The child draws with a red crayon.",
+          "sentenceCs": "Dítě kreslí červenou pastelkou.",
+          "note": "",
+          "noteType": "",
+          "pron": "KREJon"
+        },
+        {
+          "id": "chalk",
+          "en": "chalk",
+          "cs": "křída",
+          "sentenceEn": "The teacher writes with chalk.",
+          "sentenceCs": "Učitel píše křídou.",
+          "note": "",
+          "noteType": "",
+          "pron": "čók"
+        }
+      ]
+    },
+    {
+      "id": "t79",
+      "title": "Sporty a hry",
+      "words": [
+        {
+          "id": "tennis",
+          "en": "tennis",
+          "cs": "tenis",
+          "sentenceEn": "We play tennis on Sunday.",
+          "sentenceCs": "V neděli hrajeme tenis.",
+          "note": "u her se nepoužívá člen: play tennis",
+          "noteType": "grammar",
+          "pron": "TEnis"
+        },
+        {
+          "id": "basketball",
+          "en": "basketball",
+          "cs": "basketbal",
+          "sentenceEn": "He plays basketball at school.",
+          "sentenceCs": "Ve škole hraje basketbal.",
+          "note": "",
+          "noteType": "",
+          "pron": "BÁskitból"
+        },
+        {
+          "id": "rugby",
+          "en": "rugby",
+          "cs": "ragby",
+          "sentenceEn": "Rugby is popular in England.",
+          "sentenceCs": "Ragby je v Anglii oblíbené.",
+          "note": "",
+          "noteType": "",
+          "pron": "RAgbi"
+        },
+        {
+          "id": "golf",
+          "en": "golf",
+          "cs": "golf",
+          "sentenceEn": "My uncle plays golf.",
+          "sentenceCs": "Můj strýc hraje golf.",
+          "note": "",
+          "noteType": "",
+          "pron": "golf"
+        },
+        {
+          "id": "skiing",
+          "en": "skiing",
+          "cs": "lyžování",
+          "sentenceEn": "We go skiing in winter.",
+          "sentenceCs": "V zimě jezdíme lyžovat.",
+          "note": "go skiing = jet lyžovat",
+          "noteType": "grammar",
+          "pron": "SKÍing"
+        },
+        {
+          "id": "cycling",
+          "en": "cycling",
+          "cs": "jízda na kole",
+          "sentenceEn": "Cycling is good for you.",
+          "sentenceCs": "Jízda na kole je zdravá.",
+          "note": "",
+          "noteType": "",
+          "pron": "SAJkling"
+        },
+        {
+          "id": "running",
+          "en": "running",
+          "cs": "běhání",
+          "sentenceEn": "I like running in the park.",
+          "sentenceCs": "Rád běhám v parku.",
+          "note": "",
+          "noteType": "",
+          "pron": "RAning"
+        },
+        {
+          "id": "chess",
+          "en": "chess",
+          "cs": "šachy",
+          "sentenceEn": "My grandfather plays chess with me.",
+          "sentenceCs": "Dědeček se mnou hraje šachy.",
+          "note": "chess je vždy jednotné číslo",
+          "noteType": "grammar",
+          "pron": "čes"
+        },
+        {
+          "id": "cards",
+          "en": "cards",
+          "cs": "karty",
+          "sentenceEn": "Let's play cards.",
+          "sentenceCs": "Zahrajeme si karty.",
+          "note": "play cards = hrát karty",
+          "noteType": "grammar",
+          "pron": "kádz"
+        },
+        {
+          "id": "ball",
+          "en": "ball",
+          "cs": "míč",
+          "sentenceEn": "Throw the ball to me!",
+          "sentenceCs": "Hoď mi ten míč!",
+          "note": "",
+          "noteType": "",
+          "pron": "ból"
+        },
+        {
+          "id": "race",
+          "en": "race",
+          "cs": "závod",
+          "sentenceEn": "The race starts at ten.",
+          "sentenceCs": "Závod začíná v deset.",
+          "note": "",
+          "noteType": "",
+          "pron": "rejs"
+        },
+        {
+          "id": "winner",
+          "en": "winner",
+          "cs": "vítěz",
+          "sentenceEn": "The winner gets a prize.",
+          "sentenceCs": "Vítěz dostane cenu.",
+          "note": "",
+          "noteType": "",
+          "pron": "WINe"
+        }
+      ]
+    },
+    {
+      "id": "t80",
+      "title": "Hudba a nástroje",
+      "words": [
+        {
+          "id": "piano",
+          "en": "piano",
+          "cs": "klavír",
+          "sentenceEn": "She plays the piano very well.",
+          "sentenceCs": "Hraje na klavír velmi dobře.",
+          "note": "play the piano – u nástrojů se člen používá",
+          "noteType": "grammar",
+          "pron": "piEnou"
+        },
+        {
+          "id": "violin",
+          "en": "violin",
+          "cs": "housle",
+          "sentenceEn": "My sister plays the violin.",
+          "sentenceCs": "Moje sestra hraje na housle.",
+          "note": "",
+          "noteType": "",
+          "pron": "vajeLIN"
+        },
+        {
+          "id": "drums",
+          "en": "drums",
+          "cs": "bicí",
+          "sentenceEn": "He plays the drums in a band.",
+          "sentenceCs": "Hraje v kapele na bicí.",
+          "note": "drums jsou vždy množné číslo",
+          "noteType": "grammar",
+          "pron": "dramz"
+        },
+        {
+          "id": "flute",
+          "en": "flute",
+          "cs": "flétna",
+          "sentenceEn": "The flute sounds beautiful.",
+          "sentenceCs": "Flétna zní krásně.",
+          "note": "",
+          "noteType": "",
+          "pron": "flút"
+        },
+        {
+          "id": "trumpet",
+          "en": "trumpet",
+          "cs": "trubka",
+          "sentenceEn": "He plays the trumpet.",
+          "sentenceCs": "Hraje na trubku.",
+          "note": "",
+          "noteType": "",
+          "pron": "TRAMpit"
+        },
+        {
+          "id": "song",
+          "en": "song",
+          "cs": "píseň",
+          "sentenceEn": "This is my favourite song.",
+          "sentenceCs": "Tohle je moje oblíbená píseň.",
+          "note": "",
+          "noteType": "",
+          "pron": "song"
+        },
+        {
+          "id": "microphone",
+          "en": "microphone",
+          "cs": "mikrofon",
+          "sentenceEn": "The singer has a microphone.",
+          "sentenceCs": "Zpěvačka má mikrofon.",
+          "note": "",
+          "noteType": "",
+          "pron": "MAJkrefoun"
+        },
+        {
+          "id": "headphones",
+          "en": "headphones",
+          "cs": "sluchátka",
+          "sentenceEn": "I listen to music with headphones.",
+          "sentenceCs": "Poslouchám hudbu se sluchátky.",
+          "note": "",
+          "noteType": "",
+          "pron": "HEDfounz"
+        },
+        {
+          "id": "melody",
+          "en": "melody",
+          "cs": "melodie",
+          "sentenceEn": "I like the melody of this song.",
+          "sentenceCs": "Líbí se mi melodie téhle písně.",
+          "note": "",
+          "noteType": "",
+          "pron": "MElodi"
+        },
+        {
+          "id": "listen",
+          "en": "listen",
+          "cs": "poslouchat",
+          "sentenceEn": "I listen to music every day.",
+          "sentenceCs": "Poslouchám hudbu každý den.",
+          "note": "listen to + co",
+          "noteType": "grammar",
+          "pron": "LISn"
+        },
+        {
+          "id": "album",
+          "en": "album",
+          "cs": "album",
+          "sentenceEn": "Her new album is great.",
+          "sentenceCs": "Její nové album je skvělé.",
+          "note": "",
+          "noteType": "",
+          "pron": "ELbem"
+        },
+        {
+          "id": "sing",
+          "en": "sing",
+          "cs": "zpívat",
+          "sentenceEn": "She sings in the shower.",
+          "sentenceCs": "Zpívá ve sprše.",
+          "note": "",
+          "noteType": "",
+          "pron": "sing"
+        }
+      ]
+    },
+    {
+      "id": "t81",
+      "title": "Svátky a narozeniny",
+      "words": [
+        {
+          "id": "gift",
+          "en": "gift",
+          "cs": "dárek",
+          "sentenceEn": "This is a gift for you.",
+          "sentenceCs": "Tohle je dárek pro tebe.",
+          "note": "gift není jed, je to dárek",
+          "noteType": "falseFriend",
+          "pron": "gift"
+        },
+        {
+          "id": "balloon",
+          "en": "balloon",
+          "cs": "balonek",
+          "sentenceEn": "The children have red balloons.",
+          "sentenceCs": "Děti mají červené balonky.",
+          "note": "",
+          "noteType": "",
+          "pron": "beLÚN"
+        },
+        {
+          "id": "fireworks",
+          "en": "fireworks",
+          "cs": "ohňostroj",
+          "sentenceEn": "We watch the fireworks on New Year's Eve.",
+          "sentenceCs": "Na silvestra se díváme na ohňostroj.",
+          "note": "fireworks je vždy množné číslo",
+          "noteType": "grammar",
+          "pron": "FAJEwéks"
+        },
+        {
+          "id": "decoration",
+          "en": "decoration",
+          "cs": "výzdoba, ozdoba",
+          "sentenceEn": "The Christmas decorations are beautiful.",
+          "sentenceCs": "Vánoční ozdoby jsou krásné.",
+          "note": "",
+          "noteType": "",
+          "pron": "dekeREJšen"
+        },
+        {
+          "id": "surprise",
+          "en": "surprise",
+          "cs": "překvapení",
+          "sentenceEn": "The party is a surprise for her.",
+          "sentenceCs": "Ta oslava je pro ni překvapení.",
+          "note": "",
+          "noteType": "",
+          "pron": "sePRAJZ"
+        },
+        {
+          "id": "wish",
+          "en": "wish",
+          "cs": "přání, přát si",
+          "sentenceEn": "Make a wish and blow out the candles.",
+          "sentenceCs": "Pomysli si přání a sfoukni svíčky.",
+          "note": "make a wish = pomyslet si přání",
+          "noteType": "grammar",
+          "pron": "wiš"
+        },
+        {
+          "id": "halloween",
+          "en": "Halloween",
+          "cs": "Halloween",
+          "sentenceEn": "Children wear costumes at Halloween.",
+          "sentenceCs": "Děti mají o Halloweenu kostýmy.",
+          "note": "",
+          "noteType": "",
+          "pron": "helouÍN"
+        },
+        {
+          "id": "pumpkin",
+          "en": "pumpkin",
+          "cs": "dýně",
+          "sentenceEn": "We make a face on the pumpkin.",
+          "sentenceCs": "Do dýně vyřežeme obličej.",
+          "note": "",
+          "noteType": "",
+          "pron": "PAMPkin"
+        },
+        {
+          "id": "chocolate",
+          "en": "chocolate",
+          "cs": "čokoláda",
+          "sentenceEn": "I get chocolate for my birthday.",
+          "sentenceCs": "K narozeninám dostanu čokoládu.",
+          "note": "čte se „čoklet“",
+          "noteType": "pronunciation",
+          "pron": "ČOKlet"
+        },
+        {
+          "id": "turkey",
+          "en": "turkey",
+          "cs": "krocan",
+          "sentenceEn": "We eat turkey at Christmas.",
+          "sentenceCs": "Na Vánoce jíme krocana.",
+          "note": "Turkey je také Turecko",
+          "noteType": "falseFriend",
+          "pron": "TÉki"
+        },
+        {
+          "id": "sweets",
+          "en": "sweets",
+          "cs": "bonbony, sladkosti",
+          "sentenceEn": "The children love sweets.",
+          "sentenceCs": "Děti milují sladkosti.",
+          "note": "britsky sweets, americky candy",
+          "noteType": "grammar",
+          "pron": "swíts"
+        },
+        {
+          "id": "kiss",
+          "en": "kiss",
+          "cs": "polibek, políbit",
+          "sentenceEn": "She gives her mother a kiss.",
+          "sentenceCs": "Dá mamince pusu.",
+          "note": "",
+          "noteType": "",
+          "pron": "kis"
+        }
+      ]
+    },
+    {
+      "id": "t82",
+      "title": "Denní rutina",
+      "words": [
+        {
+          "id": "wake-up",
+          "en": "wake up",
+          "cs": "probudit se",
+          "sentenceEn": "I wake up at seven o'clock.",
+          "sentenceCs": "Probouzím se v sedm hodin.",
+          "note": "",
+          "noteType": "",
+          "pron": "wejk AP"
+        },
+        {
+          "id": "wash",
+          "en": "wash",
+          "cs": "umýt (se)",
+          "sentenceEn": "I wash my face in the morning.",
+          "sentenceCs": "Ráno si myju obličej.",
+          "note": "",
+          "noteType": "",
+          "pron": "woš"
+        },
+        {
+          "id": "brush",
+          "en": "brush",
+          "cs": "kartáč, čistit",
+          "sentenceEn": "I brush my teeth twice a day.",
+          "sentenceCs": "Čistím si zuby dvakrát denně.",
+          "note": "",
+          "noteType": "",
+          "pron": "braš"
+        },
+        {
+          "id": "shave",
+          "en": "shave",
+          "cs": "holit se",
+          "sentenceEn": "My father shaves every day.",
+          "sentenceCs": "Můj otec se holí každý den.",
+          "note": "",
+          "noteType": "",
+          "pron": "šejv"
+        },
+        {
+          "id": "lunch",
+          "en": "lunch",
+          "cs": "oběd",
+          "sentenceEn": "We have lunch at one o'clock.",
+          "sentenceCs": "Obědváme v jednu hodinu.",
+          "note": "",
+          "noteType": "",
+          "pron": "lanč"
+        },
+        {
+          "id": "supper",
+          "en": "supper",
+          "cs": "večeře (lehká)",
+          "sentenceEn": "We have a light supper.",
+          "sentenceCs": "Dáváme si lehkou večeři.",
+          "note": "supper je lehčí večeře, dinner hlavní jídlo dne",
+          "noteType": "grammar",
+          "pron": "SApe"
+        },
+        {
+          "id": "sleep",
+          "en": "sleep",
+          "cs": "spát, spánek",
+          "sentenceEn": "I sleep eight hours every night.",
+          "sentenceCs": "Spím každou noc osm hodin.",
+          "note": "",
+          "noteType": "",
+          "pron": "slíp"
+        },
+        {
+          "id": "bedtime",
+          "en": "bedtime",
+          "cs": "čas jít spát",
+          "sentenceEn": "It is bedtime for the children.",
+          "sentenceCs": "Pro děti je čas jít spát.",
+          "note": "",
+          "noteType": "",
+          "pron": "BEDtajm"
+        },
+        {
+          "id": "leave",
+          "en": "leave",
+          "cs": "odejít, odjet",
+          "sentenceEn": "I leave home at eight.",
+          "sentenceCs": "Z domova odcházím v osm.",
+          "note": "",
+          "noteType": "",
+          "pron": "lív"
+        },
+        {
+          "id": "arrive",
+          "en": "arrive",
+          "cs": "přijet, dorazit",
+          "sentenceEn": "The bus arrives at nine.",
+          "sentenceCs": "Autobus přijíždí v devět.",
+          "note": "arrive in město, arrive at místo",
+          "noteType": "grammar",
+          "pron": "eRAJV"
+        },
+        {
+          "id": "finish",
+          "en": "finish",
+          "cs": "skončit, dokončit",
+          "sentenceEn": "School finishes at three.",
+          "sentenceCs": "Škola končí ve tři.",
+          "note": "",
+          "noteType": "",
+          "pron": "FIniš"
+        },
+        {
+          "id": "routine",
+          "en": "routine",
+          "cs": "denní režim, rutina",
+          "sentenceEn": "My morning routine is very short.",
+          "sentenceCs": "Moje ranní rutina je velmi krátká.",
+          "note": "",
+          "noteType": "",
+          "pron": "rúTÍN"
+        }
+      ]
+    },
+    {
+      "id": "t83",
+      "title": "Obličej a vlasy",
+      "words": [
+        {
+          "id": "face",
+          "en": "face",
+          "cs": "obličej",
+          "sentenceEn": "Wash your face, please.",
+          "sentenceCs": "Umyj si prosím obličej.",
+          "note": "",
+          "noteType": "",
+          "pron": "fejs"
+        },
+        {
+          "id": "forehead",
+          "en": "forehead",
+          "cs": "čelo",
+          "sentenceEn": "He has a small cut on his forehead.",
+          "sentenceCs": "Má malou ránu na čele.",
+          "note": "čte se „forid“",
+          "noteType": "pronunciation",
+          "pron": "FORid"
+        },
+        {
+          "id": "cheek",
+          "en": "cheek",
+          "cs": "tvář (líc)",
+          "sentenceEn": "The baby has red cheeks.",
+          "sentenceCs": "To miminko má červené tváře.",
+          "note": "",
+          "noteType": "",
+          "pron": "číček"
+        },
+        {
+          "id": "chin",
+          "en": "chin",
+          "cs": "brada (spodní část)",
+          "sentenceEn": "She has a small chin.",
+          "sentenceCs": "Má malou bradu.",
+          "note": "",
+          "noteType": "",
+          "pron": "čin"
+        },
+        {
+          "id": "lip",
+          "en": "lip",
+          "cs": "ret",
+          "sentenceEn": "Her lips are red.",
+          "sentenceCs": "Má červené rty.",
+          "note": "",
+          "noteType": "",
+          "pron": "lip"
+        },
+        {
+          "id": "tongue",
+          "en": "tongue",
+          "cs": "jazyk (v ústech)",
+          "sentenceEn": "Show me your tongue.",
+          "sentenceCs": "Ukaž mi jazyk.",
+          "note": "čte se „tang“",
+          "noteType": "pronunciation",
+          "pron": "tang"
+        },
+        {
+          "id": "ear",
+          "en": "ear",
+          "cs": "ucho",
+          "sentenceEn": "My ears are cold.",
+          "sentenceCs": "Mám studené uši.",
+          "note": "",
+          "noteType": "",
+          "pron": "ie"
+        },
+        {
+          "id": "eyebrow",
+          "en": "eyebrow",
+          "cs": "obočí",
+          "sentenceEn": "He has thick eyebrows.",
+          "sentenceCs": "Má husté obočí.",
+          "note": "",
+          "noteType": "",
+          "pron": "AJbrau"
+        },
+        {
+          "id": "neck",
+          "en": "neck",
+          "cs": "krk",
+          "sentenceEn": "My neck hurts.",
+          "sentenceCs": "Bolí mě krk.",
+          "note": "",
+          "noteType": "",
+          "pron": "nek"
+        },
+        {
+          "id": "curly",
+          "en": "curly",
+          "cs": "kudrnatý",
+          "sentenceEn": "She has long curly hair.",
+          "sentenceCs": "Má dlouhé kudrnaté vlasy.",
+          "note": "",
+          "noteType": "",
+          "pron": "KÉli"
+        },
+        {
+          "id": "blonde",
+          "en": "blonde",
+          "cs": "blond, světlovlasý",
+          "sentenceEn": "My sister has blonde hair.",
+          "sentenceCs": "Moje sestra má blond vlasy.",
+          "note": "",
+          "noteType": "",
+          "pron": "blond"
+        },
+        {
+          "id": "straight",
+          "en": "straight",
+          "cs": "rovný (vlasy)",
+          "sentenceEn": "She has long straight hair.",
+          "sentenceCs": "Má dlouhé rovné vlasy.",
+          "note": "",
+          "noteType": "",
+          "pron": "strejt"
+        }
+      ]
+    },
+    {
+      "id": "t84",
+      "title": "Nemoc a bolest",
+      "words": [
+        {
+          "id": "fever",
+          "en": "fever",
+          "cs": "horečka",
+          "sentenceEn": "The child has a fever.",
+          "sentenceCs": "Dítě má horečku.",
+          "note": "have a fever = mít horečku",
+          "noteType": "grammar",
+          "pron": "FÍve"
+        },
+        {
+          "id": "flu",
+          "en": "flu",
+          "cs": "chřipka",
+          "sentenceEn": "I have the flu.",
+          "sentenceCs": "Mám chřipku.",
+          "note": "have the flu, s členem",
+          "noteType": "grammar",
+          "pron": "flú"
+        },
+        {
+          "id": "sneeze",
+          "en": "sneeze",
+          "cs": "kýchat",
+          "sentenceEn": "He sneezes a lot in spring.",
+          "sentenceCs": "Na jaře hodně kýchá.",
+          "note": "",
+          "noteType": "",
+          "pron": "snís"
+        },
+        {
+          "id": "toothache",
+          "en": "toothache",
+          "cs": "bolest zubů",
+          "sentenceEn": "I have a terrible toothache.",
+          "sentenceCs": "Strašně mě bolí zub.",
+          "note": "",
+          "noteType": "",
+          "pron": "TÚTHejk"
+        },
+        {
+          "id": "knee",
+          "en": "knee",
+          "cs": "koleno",
+          "sentenceEn": "My knee hurts.",
+          "sentenceCs": "Bolí mě koleno.",
+          "note": "k se nečte, „ní“",
+          "noteType": "pronunciation",
+          "pron": "ní"
+        },
+        {
+          "id": "sick",
+          "en": "sick",
+          "cs": "nemocný, nevolno",
+          "sentenceEn": "I feel sick.",
+          "sentenceCs": "Je mi špatně.",
+          "note": "feel sick = být na zvracení; ill = nemocný",
+          "noteType": "grammar",
+          "pron": "sik"
+        },
+        {
+          "id": "worse",
+          "en": "worse",
+          "cs": "horší, hůře",
+          "sentenceEn": "The pain is worse today.",
+          "sentenceCs": "Bolest je dnes horší.",
+          "note": "",
+          "noteType": "",
+          "pron": "wés"
+        },
+        {
+          "id": "weak",
+          "en": "weak",
+          "cs": "slabý",
+          "sentenceEn": "After the flu I feel weak.",
+          "sentenceCs": "Po chřipce se cítím slabý.",
+          "note": "čte se stejně jako week (týden)",
+          "noteType": "pronunciation",
+          "pron": "wík"
+        },
+        {
+          "id": "cut",
+          "en": "cut",
+          "cs": "říznutí, říznout se",
+          "sentenceEn": "I cut my finger.",
+          "sentenceCs": "Říznul jsem se do prstu.",
+          "note": "",
+          "noteType": "",
+          "pron": "kat"
+        },
+        {
+          "id": "finger",
+          "en": "finger",
+          "cs": "prst (na ruce)",
+          "sentenceEn": "She has a ring on her finger.",
+          "sentenceCs": "Má prsten na prstu.",
+          "note": "",
+          "noteType": "",
+          "pron": "FINge"
+        },
+        {
+          "id": "better",
+          "en": "better",
+          "cs": "lepší, lépe",
+          "sentenceEn": "I feel better today.",
+          "sentenceCs": "Dnes se cítím lépe.",
+          "note": "",
+          "noteType": "",
+          "pron": "BEte"
+        },
+        {
+          "id": "rest",
+          "en": "rest",
+          "cs": "odpočinek, odpočívat",
+          "sentenceEn": "You need a rest.",
+          "sentenceCs": "Potřebuješ odpočinek.",
+          "note": "",
+          "noteType": "",
+          "pron": "rest"
+        }
+      ]
+    },
+    {
+      "id": "t85",
+      "title": "Protiklady",
+      "words": [
+        {
+          "id": "clean",
+          "en": "clean",
+          "cs": "čistý",
+          "sentenceEn": "The kitchen is clean.",
+          "sentenceCs": "Kuchyně je čistá.",
+          "note": "",
+          "noteType": "",
+          "pron": "klín"
+        },
+        {
+          "id": "wet",
+          "en": "wet",
+          "cs": "mokrý",
+          "sentenceEn": "My coat is wet.",
+          "sentenceCs": "Můj kabát je mokrý.",
+          "note": "",
+          "noteType": "",
+          "pron": "wet"
+        },
+        {
+          "id": "dry",
+          "en": "dry",
+          "cs": "suchý",
+          "sentenceEn": "The towel is dry.",
+          "sentenceCs": "Ručník je suchý.",
+          "note": "",
+          "noteType": "",
+          "pron": "draj"
+        },
+        {
+          "id": "soft",
+          "en": "soft",
+          "cs": "měkký",
+          "sentenceEn": "The bed is soft.",
+          "sentenceCs": "Postel je měkká.",
+          "note": "",
+          "noteType": "",
+          "pron": "soft"
+        },
+        {
+          "id": "easy",
+          "en": "easy",
+          "cs": "snadný",
+          "sentenceEn": "This lesson is easy.",
+          "sentenceCs": "Tahle lekce je snadná.",
+          "note": "",
+          "noteType": "",
+          "pron": "Ízi"
+        },
+        {
+          "id": "difficult",
+          "en": "difficult",
+          "cs": "těžký, obtížný",
+          "sentenceEn": "The test is difficult.",
+          "sentenceCs": "Test je těžký.",
+          "note": "",
+          "noteType": "",
+          "pron": "DIfikelt"
+        },
+        {
+          "id": "strong",
+          "en": "strong",
+          "cs": "silný",
+          "sentenceEn": "My brother is very strong.",
+          "sentenceCs": "Můj bratr je velmi silný.",
+          "note": "",
+          "noteType": "",
+          "pron": "strong"
+        },
+        {
+          "id": "fast",
+          "en": "fast",
+          "cs": "rychlý, rychle",
+          "sentenceEn": "This train is fast.",
+          "sentenceCs": "Tenhle vlak je rychlý.",
+          "note": "",
+          "noteType": "",
+          "pron": "fást"
+        },
+        {
+          "id": "slow",
+          "en": "slow",
+          "cs": "pomalý",
+          "sentenceEn": "The bus is slow today.",
+          "sentenceCs": "Autobus je dnes pomalý.",
+          "note": "",
+          "noteType": "",
+          "pron": "slou"
+        },
+        {
+          "id": "full",
+          "en": "full",
+          "cs": "plný",
+          "sentenceEn": "The bottle is full.",
+          "sentenceCs": "Láhev je plná.",
+          "note": "",
+          "noteType": "",
+          "pron": "ful"
+        },
+        {
+          "id": "empty",
+          "en": "empty",
+          "cs": "prázdný",
+          "sentenceEn": "The box is empty.",
+          "sentenceCs": "Krabice je prázdná.",
+          "note": "",
+          "noteType": "",
+          "pron": "EMpti"
+        },
+        {
+          "id": "dark",
+          "en": "dark",
+          "cs": "tmavý, tma",
+          "sentenceEn": "It is dark outside.",
+          "sentenceCs": "Venku je tma.",
+          "note": "",
+          "noteType": "",
+          "pron": "dák"
+        }
+      ]
+    },
+    {
       "id": "t27",
       "title": "Ubytování a hotel",
       "words": [
@@ -5038,6 +6928,1896 @@ window.CONTENT = {
           "note": "opak je clean; V: čte se „déti“",
           "noteType": "grammar",
           "pron": "DÉti"
+        }
+      ]
+    },
+    {
+      "id": "t86",
+      "title": "Letiště a let",
+      "words": [
+        {
+          "id": "customs",
+          "en": "customs",
+          "cs": "celnice, clo",
+          "sentenceEn": "We go through customs after we get our bags.",
+          "sentenceCs": "Po vyzvednutí zavazadel projdeme celnicí.",
+          "note": "",
+          "noteType": "",
+          "pron": "KASTemz"
+        },
+        {
+          "id": "pilot",
+          "en": "pilot",
+          "cs": "pilot",
+          "sentenceEn": "The pilot says hello to the passengers.",
+          "sentenceCs": "Pilot zdraví cestující.",
+          "note": "čte se „pajlet“",
+          "noteType": "pronunciation",
+          "pron": "PAJlet"
+        },
+        {
+          "id": "aisle",
+          "en": "aisle",
+          "cs": "ulička (v letadle)",
+          "sentenceEn": "I always ask for a seat next to the aisle.",
+          "sentenceCs": "Vždy žádám místo u uličky.",
+          "note": "s se nečte, čte se „ajl“",
+          "noteType": "pronunciation",
+          "pron": "ajl"
+        },
+        {
+          "id": "runway",
+          "en": "runway",
+          "cs": "vzletová a přistávací dráha",
+          "sentenceEn": "The plane is waiting on the runway.",
+          "sentenceCs": "Letadlo čeká na dráze.",
+          "note": "",
+          "noteType": "",
+          "pron": "RANvej"
+        },
+        {
+          "id": "cabin",
+          "en": "cabin",
+          "cs": "kabina",
+          "sentenceEn": "The cabin is warm and quiet.",
+          "sentenceCs": "V kabině je teplo a ticho.",
+          "note": "",
+          "noteType": "",
+          "pron": "KEbin"
+        },
+        {
+          "id": "landing",
+          "en": "landing",
+          "cs": "přistání",
+          "sentenceEn": "The landing was very smooth.",
+          "sentenceCs": "Přistání bylo velmi hladké.",
+          "note": "",
+          "noteType": "",
+          "pron": "LENding"
+        },
+        {
+          "id": "announcement",
+          "en": "announcement",
+          "cs": "oznámení, hlášení",
+          "sentenceEn": "Please listen to the announcement.",
+          "sentenceCs": "Poslouchejte prosím hlášení.",
+          "note": "přízvuk na druhé slabice",
+          "noteType": "pronunciation",
+          "pron": "eNAUNsment"
+        },
+        {
+          "id": "boarding",
+          "en": "boarding",
+          "cs": "nástup do letadla",
+          "sentenceEn": "Boarding starts at ten o'clock.",
+          "sentenceCs": "Nástup do letadla začíná v deset hodin.",
+          "note": "",
+          "noteType": "",
+          "pron": "BÓding"
+        },
+        {
+          "id": "terminal",
+          "en": "terminal",
+          "cs": "terminál",
+          "sentenceEn": "Our flight leaves from Terminal Two.",
+          "sentenceCs": "Náš let odlétá z terminálu dvě.",
+          "note": "",
+          "noteType": "",
+          "pron": "TÉminl"
+        },
+        {
+          "id": "security",
+          "en": "security",
+          "cs": "bezpečnostní kontrola, bezpečnost",
+          "sentenceEn": "You must go through security first.",
+          "sentenceCs": "Nejdřív musíte projít bezpečnostní kontrolou.",
+          "note": "přízvuk na druhé slabice (si-KJUə-ri-ti)",
+          "noteType": "pronunciation",
+          "pron": "siKJUeriti"
+        },
+        {
+          "id": "transfer",
+          "en": "transfer",
+          "cs": "přestup, přesun",
+          "sentenceEn": "I have a short transfer in Frankfurt.",
+          "sentenceCs": "Mám krátký přestup ve Frankfurtu.",
+          "note": "podstatné jméno má přízvuk na první slabice, sloveso na druhé",
+          "noteType": "pronunciation",
+          "pron": "TRÁNSfér"
+        },
+        {
+          "id": "steward",
+          "en": "steward",
+          "cs": "stevard (letuška)",
+          "sentenceEn": "The steward brings us water.",
+          "sentenceCs": "Stevard nám přináší vodu.",
+          "note": "",
+          "noteType": "",
+          "pron": "STJÚed"
+        }
+      ]
+    },
+    {
+      "id": "t87",
+      "title": "Auto a silnice",
+      "words": [
+        {
+          "id": "engine",
+          "en": "engine",
+          "cs": "motor",
+          "sentenceEn": "The engine is very loud.",
+          "sentenceCs": "Motor je velmi hlučný.",
+          "note": "čte se „endžin“",
+          "noteType": "pronunciation",
+          "pron": "ENdžin"
+        },
+        {
+          "id": "tyre",
+          "en": "tyre",
+          "cs": "pneumatika",
+          "sentenceEn": "I need a new tyre.",
+          "sentenceCs": "Potřebuju novou pneumatiku.",
+          "note": "britsky tyre, americky tire",
+          "noteType": "grammar",
+          "pron": "TAJe"
+        },
+        {
+          "id": "brake",
+          "en": "brake",
+          "cs": "brzda",
+          "sentenceEn": "Press the brake slowly.",
+          "sentenceCs": "Sešlápni brzdu pomalu.",
+          "note": "čte se „brejk“",
+          "noteType": "pronunciation",
+          "pron": "brejk"
+        },
+        {
+          "id": "roundabout",
+          "en": "roundabout",
+          "cs": "kruhový objezd",
+          "sentenceEn": "Turn left at the roundabout.",
+          "sentenceCs": "Na kruhovém objezdu odboč doleva.",
+          "note": "",
+          "noteType": "",
+          "pron": "RAUNdebaut"
+        },
+        {
+          "id": "junction",
+          "en": "junction",
+          "cs": "křižovatka",
+          "sentenceEn": "Stop at the next junction.",
+          "sentenceCs": "Zastav na další křižovatce.",
+          "note": "čte se „džankšn“",
+          "noteType": "pronunciation",
+          "pron": "DŽANKšn"
+        },
+        {
+          "id": "seatbelt",
+          "en": "seatbelt",
+          "cs": "bezpečnostní pás",
+          "sentenceEn": "Please put on your seatbelt.",
+          "sentenceCs": "Zapni si prosím bezpečnostní pás.",
+          "note": "",
+          "noteType": "",
+          "pron": "SÍTbelt"
+        },
+        {
+          "id": "windscreen",
+          "en": "windscreen",
+          "cs": "přední sklo",
+          "sentenceEn": "The windscreen is dirty.",
+          "sentenceCs": "Přední sklo je špinavé.",
+          "note": "britsky windscreen, americky windshield",
+          "noteType": "grammar",
+          "pron": "WINDskrín"
+        },
+        {
+          "id": "bonnet",
+          "en": "bonnet",
+          "cs": "kapota",
+          "sentenceEn": "He opens the bonnet and looks at the engine.",
+          "sentenceCs": "Otevře kapotu a podívá se na motor.",
+          "note": "britsky bonnet, americky hood",
+          "noteType": "grammar",
+          "pron": "BONit"
+        },
+        {
+          "id": "pedestrian",
+          "en": "pedestrian",
+          "cs": "chodec",
+          "sentenceEn": "A pedestrian is crossing the road.",
+          "sentenceCs": "Chodec přechází silnici.",
+          "note": "",
+          "noteType": "",
+          "pron": "peDESTrien"
+        },
+        {
+          "id": "steering-wheel",
+          "en": "steering wheel",
+          "cs": "volant",
+          "sentenceEn": "The steering wheel is cold.",
+          "sentenceCs": "Volant je studený.",
+          "note": "",
+          "noteType": "",
+          "pron": "STIering wíl"
+        },
+        {
+          "id": "indicator",
+          "en": "indicator",
+          "cs": "blinkr",
+          "sentenceEn": "Use your indicator before you turn.",
+          "sentenceCs": "Před odbočením použij blinkr.",
+          "note": "britsky indicator, americky turn signal",
+          "noteType": "grammar",
+          "pron": "INdikejte"
+        },
+        {
+          "id": "lane",
+          "en": "lane",
+          "cs": "jízdní pruh",
+          "sentenceEn": "Stay in the left lane.",
+          "sentenceCs": "Zůstaň v levém pruhu.",
+          "note": "",
+          "noteType": "",
+          "pron": "lejn"
+        }
+      ]
+    },
+    {
+      "id": "t88",
+      "title": "Vlak, autobus a jízdenky",
+      "words": [
+        {
+          "id": "conductor",
+          "en": "conductor",
+          "cs": "průvodčí",
+          "sentenceEn": "The conductor checks our tickets.",
+          "sentenceCs": "Průvodčí kontroluje naše jízdenky.",
+          "note": "přízvuk na druhé slabice",
+          "noteType": "pronunciation",
+          "pron": "kenDAKte"
+        },
+        {
+          "id": "carriage",
+          "en": "carriage",
+          "cs": "vagon",
+          "sentenceEn": "Our seats are in the last carriage.",
+          "sentenceCs": "Naše místa jsou v posledním vagonu.",
+          "note": "čte se „kerydž“",
+          "noteType": "pronunciation",
+          "pron": "KERidž"
+        },
+        {
+          "id": "connection",
+          "en": "connection",
+          "cs": "spojení, přípoj",
+          "sentenceEn": "I missed my connection in Leeds.",
+          "sentenceCs": "Zmeškal jsem přípoj v Leedsu.",
+          "note": "přízvuk na druhé slabice",
+          "noteType": "pronunciation",
+          "pron": "keNEKšn"
+        },
+        {
+          "id": "cancelled",
+          "en": "cancelled",
+          "cs": "zrušený",
+          "sentenceEn": "My train is cancelled.",
+          "sentenceCs": "Můj vlak je zrušený.",
+          "note": "britsky cancelled se dvěma l",
+          "noteType": "grammar",
+          "pron": "KENsld"
+        },
+        {
+          "id": "seat",
+          "en": "seat",
+          "cs": "sedadlo, místo k sezení",
+          "sentenceEn": "Is this seat free?",
+          "sentenceCs": "Je tohle místo volné?",
+          "note": "",
+          "noteType": "",
+          "pron": "sít"
+        },
+        {
+          "id": "ride",
+          "en": "ride",
+          "cs": "jízda (svezení)",
+          "sentenceEn": "The ride to work takes twenty minutes.",
+          "sentenceCs": "Cesta do práce trvá dvacet minut.",
+          "note": "",
+          "noteType": "",
+          "pron": "rajd"
+        },
+        {
+          "id": "stop",
+          "en": "stop",
+          "cs": "zastávka, zastavit",
+          "sentenceEn": "My stop is next.",
+          "sentenceCs": "Moje zastávka je další.",
+          "note": "",
+          "noteType": "",
+          "pron": "stop"
+        },
+        {
+          "id": "compartment",
+          "en": "compartment",
+          "cs": "kupé",
+          "sentenceEn": "Our compartment is small but quiet.",
+          "sentenceCs": "Naše kupé je malé, ale tiché.",
+          "note": "přízvuk na druhé slabice",
+          "noteType": "pronunciation",
+          "pron": "kemPÁTment"
+        },
+        {
+          "id": "valid",
+          "en": "valid",
+          "cs": "platný",
+          "sentenceEn": "Is this ticket still valid?",
+          "sentenceCs": "Je tahle jízdenka ještě platná?",
+          "note": "",
+          "noteType": "",
+          "pron": "VELid"
+        },
+        {
+          "id": "route",
+          "en": "route",
+          "cs": "trasa",
+          "sentenceEn": "Which route does the bus take?",
+          "sentenceCs": "Kterou trasou jede autobus?",
+          "note": "",
+          "noteType": "",
+          "pron": "rút"
+        },
+        {
+          "id": "inspector",
+          "en": "inspector",
+          "cs": "revizor",
+          "sentenceEn": "The inspector wants to see my ticket.",
+          "sentenceCs": "Revizor chce vidět mou jízdenku.",
+          "note": "",
+          "noteType": "",
+          "pron": "inSPEKte"
+        },
+        {
+          "id": "pass",
+          "en": "pass",
+          "cs": "permanentka, propustka",
+          "sentenceEn": "I use a monthly bus pass.",
+          "sentenceCs": "Používám měsíční autobusovou permanentku.",
+          "note": "",
+          "noteType": "",
+          "pron": "pás"
+        }
+      ]
+    },
+    {
+      "id": "t89",
+      "title": "Nákupní centrum a ceny",
+      "words": [
+        {
+          "id": "voucher",
+          "en": "voucher",
+          "cs": "poukaz",
+          "sentenceEn": "I have a voucher for the shop.",
+          "sentenceCs": "Mám poukaz do obchodu.",
+          "note": "čte se „vauče“",
+          "noteType": "pronunciation",
+          "pron": "VAUče"
+        },
+        {
+          "id": "checkout",
+          "en": "checkout",
+          "cs": "pokladna",
+          "sentenceEn": "There is a long queue at the checkout.",
+          "sentenceCs": "U pokladny je dlouhá fronta.",
+          "note": "",
+          "noteType": "",
+          "pron": "ČEKaut"
+        },
+        {
+          "id": "escalator",
+          "en": "escalator",
+          "cs": "eskalátor",
+          "sentenceEn": "Take the escalator to the second floor.",
+          "sentenceCs": "Jeď eskalátorem do druhého patra.",
+          "note": "",
+          "noteType": "",
+          "pron": "ESkalejte"
+        },
+        {
+          "id": "cashier",
+          "en": "cashier",
+          "cs": "pokladní",
+          "sentenceEn": "The cashier gives me my change.",
+          "sentenceCs": "Pokladní mi dává drobné.",
+          "note": "čte se „kešie“",
+          "noteType": "pronunciation",
+          "pron": "keŠIe"
+        },
+        {
+          "id": "label",
+          "en": "label",
+          "cs": "štítek, etiketa",
+          "sentenceEn": "Read the label on the bottle.",
+          "sentenceCs": "Přečti si štítek na lahvi.",
+          "note": "čte se „lejbl“",
+          "noteType": "pronunciation",
+          "pron": "LEJbl"
+        },
+        {
+          "id": "barcode",
+          "en": "barcode",
+          "cs": "čárový kód",
+          "sentenceEn": "The scanner reads the barcode.",
+          "sentenceCs": "Čtečka čte čárový kód.",
+          "note": "",
+          "noteType": "",
+          "pron": "BÁkoud"
+        },
+        {
+          "id": "reduced",
+          "en": "reduced",
+          "cs": "zlevněný",
+          "sentenceEn": "These shoes are reduced today.",
+          "sentenceCs": "Tyhle boty jsou dnes zlevněné.",
+          "note": "",
+          "noteType": "",
+          "pron": "riDJÚST"
+        },
+        {
+          "id": "counter",
+          "en": "counter",
+          "cs": "přepážka, pult",
+          "sentenceEn": "Please pay at the counter.",
+          "sentenceCs": "Zaplať prosím u pultu.",
+          "note": "",
+          "noteType": "",
+          "pron": "KAUNte"
+        },
+        {
+          "id": "packet",
+          "en": "packet",
+          "cs": "balíček, krabička",
+          "sentenceEn": "I need a packet of biscuits.",
+          "sentenceCs": "Potřebuju balíček sušenek.",
+          "note": "čte se „paket“",
+          "noteType": "pronunciation",
+          "pron": "PEkit"
+        },
+        {
+          "id": "shopper",
+          "en": "shopper",
+          "cs": "nakupující",
+          "sentenceEn": "The shops are full of shoppers.",
+          "sentenceCs": "Obchody jsou plné nakupujících.",
+          "note": "",
+          "noteType": "",
+          "pron": "ŠOpe"
+        },
+        {
+          "id": "stock",
+          "en": "stock",
+          "cs": "zásoba, sklad",
+          "sentenceEn": "Sorry, this size is not in stock.",
+          "sentenceCs": "Promiňte, tahle velikost není skladem.",
+          "note": "",
+          "noteType": "",
+          "pron": "stok"
+        },
+        {
+          "id": "display",
+          "en": "display",
+          "cs": "výloha, vystavit",
+          "sentenceEn": "The shop has a nice display of hats.",
+          "sentenceCs": "Obchod má pěknou výlohu s klobouky.",
+          "note": "přízvuk na druhé slabice",
+          "noteType": "pronunciation",
+          "pron": "disPLEJ"
+        }
+      ]
+    },
+    {
+      "id": "t90",
+      "title": "Elektronika a spotřebiče",
+      "words": [
+        {
+          "id": "cable",
+          "en": "cable",
+          "cs": "kabel",
+          "sentenceEn": "I need a longer cable.",
+          "sentenceCs": "Potřebuju delší kabel.",
+          "note": "čte se „kejbl“",
+          "noteType": "pronunciation",
+          "pron": "KEJbl"
+        },
+        {
+          "id": "plug",
+          "en": "plug",
+          "cs": "zástrčka",
+          "sentenceEn": "Put the plug in the wall.",
+          "sentenceCs": "Zasuň zástrčku do zdi.",
+          "note": "",
+          "noteType": "",
+          "pron": "plag"
+        },
+        {
+          "id": "socket",
+          "en": "socket",
+          "cs": "zásuvka (elektrická)",
+          "sentenceEn": "There is no socket near the bed.",
+          "sentenceCs": "U postele není žádná zásuvka.",
+          "note": "britsky socket, americky outlet",
+          "noteType": "grammar",
+          "pron": "SOkit"
+        },
+        {
+          "id": "remote",
+          "en": "remote",
+          "cs": "dálkový ovladač",
+          "sentenceEn": "Where is the remote?",
+          "sentenceCs": "Kde je dálkový ovladač?",
+          "note": "remote je i „vzdálený“; v rozhovoru znamená dálkový ovladač",
+          "noteType": "grammar",
+          "pron": "riMOUT"
+        },
+        {
+          "id": "speaker",
+          "en": "speaker",
+          "cs": "reproduktor",
+          "sentenceEn": "This speaker has a good sound.",
+          "sentenceCs": "Tenhle reproduktor má dobrý zvuk.",
+          "note": "",
+          "noteType": "",
+          "pron": "SPÍke"
+        },
+        {
+          "id": "microwave",
+          "en": "microwave",
+          "cs": "mikrovlnná trouba",
+          "sentenceEn": "Heat the soup in the microwave.",
+          "sentenceCs": "Ohřej polévku v mikrovlnce.",
+          "note": "",
+          "noteType": "",
+          "pron": "MAJkroulejv"
+        },
+        {
+          "id": "dishwasher",
+          "en": "dishwasher",
+          "cs": "myčka nádobí",
+          "sentenceEn": "The dishwasher is full.",
+          "sentenceCs": "Myčka je plná.",
+          "note": "",
+          "noteType": "",
+          "pron": "DIŠwoše"
+        },
+        {
+          "id": "freezer",
+          "en": "freezer",
+          "cs": "mraznička",
+          "sentenceEn": "The ice cream is in the freezer.",
+          "sentenceCs": "Zmrzlina je v mrazničce.",
+          "note": "",
+          "noteType": "",
+          "pron": "FRÍze"
+        },
+        {
+          "id": "bulb",
+          "en": "bulb",
+          "cs": "žárovka",
+          "sentenceEn": "The bulb in the kitchen is broken.",
+          "sentenceCs": "Žárovka v kuchyni je rozbitá.",
+          "note": "b na konci se čte, „balb“",
+          "noteType": "pronunciation",
+          "pron": "balb"
+        },
+        {
+          "id": "adapter",
+          "en": "adapter",
+          "cs": "adaptér, redukce",
+          "sentenceEn": "I need an adapter for my phone charger.",
+          "sentenceCs": "Potřebuju redukci k nabíječce telefonu.",
+          "note": "britské zásuvky mají jiný tvar než české, proto adapter",
+          "noteType": "grammar",
+          "pron": "eDEPte"
+        },
+        {
+          "id": "wireless",
+          "en": "wireless",
+          "cs": "bezdrátový",
+          "sentenceEn": "These headphones are wireless.",
+          "sentenceCs": "Tahle sluchátka jsou bezdrátová.",
+          "note": "",
+          "noteType": "",
+          "pron": "WAJeles"
+        },
+        {
+          "id": "hairdryer",
+          "en": "hairdryer",
+          "cs": "fén",
+          "sentenceEn": "My hairdryer does not work.",
+          "sentenceCs": "Můj fén nefunguje.",
+          "note": "",
+          "noteType": "",
+          "pron": "HEAdraje"
+        }
+      ]
+    },
+    {
+      "id": "t91",
+      "title": "Telefon a sociální sítě",
+      "words": [
+        {
+          "id": "signal",
+          "en": "signal",
+          "cs": "signál",
+          "sentenceEn": "I have no signal here.",
+          "sentenceCs": "Nemám tady signál.",
+          "note": "",
+          "noteType": "",
+          "pron": "SIGnl"
+        },
+        {
+          "id": "voicemail",
+          "en": "voicemail",
+          "cs": "hlasová schránka",
+          "sentenceEn": "Leave me a voicemail.",
+          "sentenceCs": "Nech mi vzkaz v hlasové schránce.",
+          "note": "",
+          "noteType": "",
+          "pron": "VOJSmejl"
+        },
+        {
+          "id": "notification",
+          "en": "notification",
+          "cs": "oznámení (upozornění)",
+          "sentenceEn": "I get a lot of notifications.",
+          "sentenceCs": "Dostávám hodně upozornění.",
+          "note": "přízvuk na třetí slabice",
+          "noteType": "pronunciation",
+          "pron": "noutifiKEJšn"
+        },
+        {
+          "id": "profile",
+          "en": "profile",
+          "cs": "profil",
+          "sentenceEn": "Her profile has a nice photo.",
+          "sentenceCs": "Její profil má hezkou fotku.",
+          "note": "čte se „proufajl“",
+          "noteType": "pronunciation",
+          "pron": "PROUfajl"
+        },
+        {
+          "id": "username",
+          "en": "username",
+          "cs": "uživatelské jméno",
+          "sentenceEn": "Please type your username.",
+          "sentenceCs": "Napište prosím své uživatelské jméno.",
+          "note": "",
+          "noteType": "",
+          "pron": "JÚzenejm"
+        },
+        {
+          "id": "follower",
+          "en": "follower",
+          "cs": "sledující",
+          "sentenceEn": "She has many followers.",
+          "sentenceCs": "Má mnoho sledujících.",
+          "note": "",
+          "noteType": "",
+          "pron": "FOlouwe"
+        },
+        {
+          "id": "selfie",
+          "en": "selfie",
+          "cs": "selfie",
+          "sentenceEn": "Let's take a selfie.",
+          "sentenceCs": "Pojďme si udělat selfie.",
+          "note": "",
+          "noteType": "",
+          "pron": "SELfi"
+        },
+        {
+          "id": "hashtag",
+          "en": "hashtag",
+          "cs": "hashtag",
+          "sentenceEn": "Use a hashtag for your photo.",
+          "sentenceCs": "Použij ke své fotce hashtag.",
+          "note": "",
+          "noteType": "",
+          "pron": "HEŠteg"
+        },
+        {
+          "id": "ringtone",
+          "en": "ringtone",
+          "cs": "vyzváněcí tón",
+          "sentenceEn": "My ringtone is very loud.",
+          "sentenceCs": "Můj vyzváněcí tón je velmi hlasitý.",
+          "note": "",
+          "noteType": "",
+          "pron": "RINGtoun"
+        },
+        {
+          "id": "emoji",
+          "en": "emoji",
+          "cs": "emotikon",
+          "sentenceEn": "She sends me a smiling emoji.",
+          "sentenceCs": "Posílá mi usměvavý emotikon.",
+          "note": "čte se „imoudži“",
+          "noteType": "pronunciation",
+          "pron": "iMOUdži"
+        },
+        {
+          "id": "upload",
+          "en": "upload",
+          "cs": "nahrát (na internet)",
+          "sentenceEn": "I upload my photos every week.",
+          "sentenceCs": "Každý týden nahrávám své fotky.",
+          "note": "",
+          "noteType": "",
+          "pron": "apLOUD"
+        },
+        {
+          "id": "contact",
+          "en": "contact",
+          "cs": "kontakt",
+          "sentenceEn": "I save his number as a new contact.",
+          "sentenceCs": "Uložím jeho číslo jako nový kontakt.",
+          "note": "podstatné jméno má přízvuk na první slabice",
+          "noteType": "pronunciation",
+          "pron": "KONtakt"
+        }
+      ]
+    },
+    {
+      "id": "t92",
+      "title": "Zdravotní potíže a příznaky",
+      "words": [
+        {
+          "id": "dizzy",
+          "en": "dizzy",
+          "cs": "mám závrať",
+          "sentenceEn": "I feel dizzy when I stand up.",
+          "sentenceCs": "Když vstanu, mám závrať.",
+          "note": "dizzy je přídavné jméno, říká se I feel dizzy",
+          "noteType": "grammar",
+          "pron": "DIzi"
+        },
+        {
+          "id": "rash",
+          "en": "rash",
+          "cs": "vyrážka",
+          "sentenceEn": "I have a red rash on my arm.",
+          "sentenceCs": "Mám na ruce červenou vyrážku.",
+          "note": "",
+          "noteType": "",
+          "pron": "reš"
+        },
+        {
+          "id": "allergy",
+          "en": "allergy",
+          "cs": "alergie",
+          "sentenceEn": "He has an allergy to nuts.",
+          "sentenceCs": "Má alergii na ořechy.",
+          "note": "čte se „aledži“",
+          "noteType": "pronunciation",
+          "pron": "ALedži"
+        },
+        {
+          "id": "bandage",
+          "en": "bandage",
+          "cs": "obvaz, obvázat",
+          "sentenceEn": "She puts a bandage on his knee.",
+          "sentenceCs": "Dává mu na koleno obvaz.",
+          "note": "",
+          "noteType": "",
+          "pron": "BENdidž"
+        },
+        {
+          "id": "symptom",
+          "en": "symptom",
+          "cs": "příznak",
+          "sentenceEn": "A cough is a symptom of a cold.",
+          "sentenceCs": "Kašel je příznak nachlazení.",
+          "note": "",
+          "noteType": "",
+          "pron": "SIMptem"
+        },
+        {
+          "id": "sore",
+          "en": "sore",
+          "cs": "bolavý",
+          "sentenceEn": "I have a sore throat.",
+          "sentenceCs": "Bolí mě v krku.",
+          "note": "sore throat = bolest v krku",
+          "noteType": "grammar",
+          "pron": "só"
+        },
+        {
+          "id": "infection",
+          "en": "infection",
+          "cs": "infekce",
+          "sentenceEn": "He has an ear infection.",
+          "sentenceCs": "Má infekci v uchu.",
+          "note": "",
+          "noteType": "",
+          "pron": "inFEKšn"
+        },
+        {
+          "id": "injection",
+          "en": "injection",
+          "cs": "injekce",
+          "sentenceEn": "The nurse gives me an injection.",
+          "sentenceCs": "Sestra mi dává injekci.",
+          "note": "",
+          "noteType": "",
+          "pron": "inDŽEKšn"
+        },
+        {
+          "id": "bruise",
+          "en": "bruise",
+          "cs": "modřina",
+          "sentenceEn": "I have a big bruise on my leg.",
+          "sentenceCs": "Mám velkou modřinu na noze.",
+          "note": "čte se „brúz“",
+          "noteType": "pronunciation",
+          "pron": "brúz"
+        },
+        {
+          "id": "sprain",
+          "en": "sprain",
+          "cs": "vymknutí, vymknout",
+          "sentenceEn": "He has a sprain in his ankle.",
+          "sentenceCs": "Má vymknutý kotník.",
+          "note": "",
+          "noteType": "",
+          "pron": "sprejn"
+        },
+        {
+          "id": "swollen",
+          "en": "swollen",
+          "cs": "oteklý",
+          "sentenceEn": "My ankle is swollen.",
+          "sentenceCs": "Můj kotník je oteklý.",
+          "note": "",
+          "noteType": "",
+          "pron": "SWOULen"
+        },
+        {
+          "id": "itch",
+          "en": "itch",
+          "cs": "svědění, svědit",
+          "sentenceEn": "My skin itches.",
+          "sentenceCs": "Svědí mě kůže.",
+          "note": "",
+          "noteType": "",
+          "pron": "ič"
+        }
+      ]
+    },
+    {
+      "id": "t93",
+      "title": "Sport a cvičení",
+      "words": [
+        {
+          "id": "stretch",
+          "en": "stretch",
+          "cs": "protáhnout se, protažení",
+          "sentenceEn": "Stretch your legs before you run.",
+          "sentenceCs": "Protáhni si nohy, než poběžíš.",
+          "note": "",
+          "noteType": "",
+          "pron": "streč"
+        },
+        {
+          "id": "jog",
+          "en": "jog",
+          "cs": "běhat (pomalu), klus",
+          "sentenceEn": "I jog in the park every morning.",
+          "sentenceCs": "Každé ráno běhám v parku.",
+          "note": "",
+          "noteType": "",
+          "pron": "džog"
+        },
+        {
+          "id": "muscle",
+          "en": "muscle",
+          "cs": "sval",
+          "sentenceEn": "My leg muscles are sore.",
+          "sentenceCs": "Bolí mě svaly na nohou.",
+          "note": "c se nečte, čte se „masl“",
+          "noteType": "pronunciation",
+          "pron": "MASl"
+        },
+        {
+          "id": "training",
+          "en": "training",
+          "cs": "trénink",
+          "sentenceEn": "Training starts at six.",
+          "sentenceCs": "Trénink začíná v šest.",
+          "note": "",
+          "noteType": "",
+          "pron": "TREJning"
+        },
+        {
+          "id": "fit",
+          "en": "fit",
+          "cs": "fit, ve formě",
+          "sentenceEn": "He is very fit.",
+          "sentenceCs": "Je ve výborné kondici.",
+          "note": "fit = ve formě, nepleť s fat (tlustý)",
+          "noteType": "grammar",
+          "pron": "fit"
+        },
+        {
+          "id": "tournament",
+          "en": "tournament",
+          "cs": "turnaj",
+          "sentenceEn": "Our team wins the tournament.",
+          "sentenceCs": "Náš tým vyhrává turnaj.",
+          "note": "",
+          "noteType": "",
+          "pron": "TUnement"
+        },
+        {
+          "id": "league",
+          "en": "league",
+          "cs": "liga",
+          "sentenceEn": "They play in the local league.",
+          "sentenceCs": "Hrají v místní lize.",
+          "note": "čte se „líg“",
+          "noteType": "pronunciation",
+          "pron": "líg"
+        },
+        {
+          "id": "trophy",
+          "en": "trophy",
+          "cs": "pohár, trofej",
+          "sentenceEn": "The winner gets a trophy.",
+          "sentenceCs": "Vítěz dostane pohár.",
+          "note": "",
+          "noteType": "",
+          "pron": "TROUfi"
+        },
+        {
+          "id": "pitch",
+          "en": "pitch",
+          "cs": "hřiště",
+          "sentenceEn": "The football pitch is wet.",
+          "sentenceCs": "Fotbalové hřiště je mokré.",
+          "note": "britsky pitch, americky field",
+          "noteType": "grammar",
+          "pron": "pič"
+        },
+        {
+          "id": "marathon",
+          "en": "marathon",
+          "cs": "maraton",
+          "sentenceEn": "She runs a marathon in April.",
+          "sentenceCs": "V dubnu běží maraton.",
+          "note": "",
+          "noteType": "",
+          "pron": "MAreten"
+        },
+        {
+          "id": "skate",
+          "en": "skate",
+          "cs": "bruslit",
+          "sentenceEn": "Can you skate?",
+          "sentenceCs": "Umíš bruslit?",
+          "note": "",
+          "noteType": "",
+          "pron": "skejt"
+        },
+        {
+          "id": "climb",
+          "en": "climb",
+          "cs": "lézt, šplhat",
+          "sentenceEn": "We climb the hill on Sunday.",
+          "sentenceCs": "V neděli vylezeme na kopec.",
+          "note": "b se nečte, čte se „klajm“",
+          "noteType": "pronunciation",
+          "pron": "klajm"
+        }
+      ]
+    },
+    {
+      "id": "t94",
+      "title": "Škola a zkoušky",
+      "words": [
+        {
+          "id": "essay",
+          "en": "essay",
+          "cs": "esej, slohová práce",
+          "sentenceEn": "I write an essay about my town.",
+          "sentenceCs": "Píšu esej o svém městě.",
+          "note": "",
+          "noteType": "",
+          "pron": "ESej"
+        },
+        {
+          "id": "mistake",
+          "en": "mistake",
+          "cs": "chyba",
+          "sentenceEn": "There is one mistake in your test.",
+          "sentenceCs": "V tvém testu je jedna chyba.",
+          "note": "make a mistake, ne do a mistake",
+          "noteType": "grammar",
+          "pron": "misTEJK"
+        },
+        {
+          "id": "certificate",
+          "en": "certificate",
+          "cs": "osvědčení, certifikát",
+          "sentenceEn": "She gets a certificate after the course.",
+          "sentenceCs": "Po kurzu dostane certifikát.",
+          "note": "přízvuk na druhé slabice",
+          "noteType": "pronunciation",
+          "pron": "seTIfiket"
+        },
+        {
+          "id": "tutor",
+          "en": "tutor",
+          "cs": "soukromý učitel, doučovatel",
+          "sentenceEn": "My tutor helps me with maths.",
+          "sentenceCs": "Doučovatel mi pomáhá s matikou.",
+          "note": "",
+          "noteType": "",
+          "pron": "TJÚte"
+        },
+        {
+          "id": "scholarship",
+          "en": "scholarship",
+          "cs": "stipendium",
+          "sentenceEn": "He gets a scholarship to study abroad.",
+          "sentenceCs": "Dostane stipendium na studium v zahraničí.",
+          "note": "",
+          "noteType": "",
+          "pron": "SKOlešip"
+        },
+        {
+          "id": "class",
+          "en": "class",
+          "cs": "třída, hodina",
+          "sentenceEn": "Our class starts at nine.",
+          "sentenceCs": "Naše hodina začíná v devět.",
+          "note": "",
+          "noteType": "",
+          "pron": "klás"
+        },
+        {
+          "id": "campus",
+          "en": "campus",
+          "cs": "univerzitní areál",
+          "sentenceEn": "The library is on campus.",
+          "sentenceCs": "Knihovna je v univerzitním areálu.",
+          "note": "",
+          "noteType": "",
+          "pron": "KEMpes"
+        },
+        {
+          "id": "break",
+          "en": "break",
+          "cs": "přestávka",
+          "sentenceEn": "We have a ten-minute break.",
+          "sentenceCs": "Máme desetiminutovou přestávku.",
+          "note": "",
+          "noteType": "",
+          "pron": "brejk"
+        },
+        {
+          "id": "revision",
+          "en": "revision",
+          "cs": "opakování (před zkouškou)",
+          "sentenceEn": "I do revision every evening.",
+          "sentenceCs": "Každý večer se opakuju na zkoušku.",
+          "note": "revision = opakování učiva, ne „revize“",
+          "noteType": "grammar",
+          "pron": "riVIžn"
+        },
+        {
+          "id": "detention",
+          "en": "detention",
+          "cs": "školní trest, zadržení po škole",
+          "sentenceEn": "He has detention after school.",
+          "sentenceCs": "Po škole má školní trest.",
+          "note": "",
+          "noteType": "",
+          "pron": "diTENšn"
+        },
+        {
+          "id": "playground",
+          "en": "playground",
+          "cs": "školní hřiště",
+          "sentenceEn": "The children play in the playground.",
+          "sentenceCs": "Děti si hrají na školním hřišti.",
+          "note": "",
+          "noteType": "",
+          "pron": "PLEJgraund"
+        },
+        {
+          "id": "grade",
+          "en": "grade",
+          "cs": "známka, stupeň",
+          "sentenceEn": "I get a good grade in English.",
+          "sentenceCs": "Z angličtiny dostanu dobrou známku.",
+          "note": "",
+          "noteType": "",
+          "pron": "grejd"
+        }
+      ]
+    },
+    {
+      "id": "t95",
+      "title": "Domácí práce",
+      "words": [
+        {
+          "id": "tidy",
+          "en": "tidy",
+          "cs": "uklidit, uklizený",
+          "sentenceEn": "Please tidy your room.",
+          "sentenceCs": "Ukliď si prosím pokoj.",
+          "note": "",
+          "noteType": "",
+          "pron": "TAJdi"
+        },
+        {
+          "id": "sweep",
+          "en": "sweep",
+          "cs": "zamést",
+          "sentenceEn": "I sweep the kitchen floor.",
+          "sentenceCs": "Zametám podlahu v kuchyni.",
+          "note": "",
+          "noteType": "",
+          "pron": "swíp"
+        },
+        {
+          "id": "vacuum",
+          "en": "vacuum",
+          "cs": "vysávat, vysavač",
+          "sentenceEn": "He vacuums the carpet.",
+          "sentenceCs": "Vysává koberec.",
+          "note": "",
+          "noteType": "",
+          "pron": "VEkjum"
+        },
+        {
+          "id": "iron",
+          "en": "iron",
+          "cs": "žehlit, žehlička",
+          "sentenceEn": "She irons my shirt.",
+          "sentenceCs": "Žehlí mi košili.",
+          "note": "r se nečte, čte se „ajen“",
+          "noteType": "pronunciation",
+          "pron": "AJen"
+        },
+        {
+          "id": "laundry",
+          "en": "laundry",
+          "cs": "prádlo na praní",
+          "sentenceEn": "I do the laundry on Monday.",
+          "sentenceCs": "V pondělí peru prádlo.",
+          "note": "do the laundry = prát prádlo",
+          "noteType": "grammar",
+          "pron": "LÓndri"
+        },
+        {
+          "id": "dust",
+          "en": "dust",
+          "cs": "prach, utírat prach",
+          "sentenceEn": "There is dust on the shelf.",
+          "sentenceCs": "Na polici je prach.",
+          "note": "",
+          "noteType": "",
+          "pron": "dast"
+        },
+        {
+          "id": "mop",
+          "en": "mop",
+          "cs": "mop, vytírat",
+          "sentenceEn": "She mops the bathroom floor.",
+          "sentenceCs": "Vytírá podlahu v koupelně.",
+          "note": "",
+          "noteType": "",
+          "pron": "mop"
+        },
+        {
+          "id": "wipe",
+          "en": "wipe",
+          "cs": "utřít",
+          "sentenceEn": "Wipe the table, please.",
+          "sentenceCs": "Utři prosím stůl.",
+          "note": "",
+          "noteType": "",
+          "pron": "wajp"
+        },
+        {
+          "id": "chore",
+          "en": "chore",
+          "cs": "domácí práce",
+          "sentenceEn": "Washing up is my least favourite chore.",
+          "sentenceCs": "Mytí nádobí je moje nejméně oblíbená práce.",
+          "note": "",
+          "noteType": "",
+          "pron": "čó"
+        },
+        {
+          "id": "duster",
+          "en": "duster",
+          "cs": "prachovka",
+          "sentenceEn": "I need a duster.",
+          "sentenceCs": "Potřebuju prachovku.",
+          "note": "",
+          "noteType": "",
+          "pron": "DASte"
+        },
+        {
+          "id": "broom",
+          "en": "broom",
+          "cs": "koště",
+          "sentenceEn": "The broom is behind the door.",
+          "sentenceCs": "Koště je za dveřmi.",
+          "note": "",
+          "noteType": "",
+          "pron": "brúm"
+        },
+        {
+          "id": "sponge",
+          "en": "sponge",
+          "cs": "houba (na mytí)",
+          "sentenceEn": "Use a sponge to clean the sink.",
+          "sentenceCs": "Na čištění dřezu použij houbu.",
+          "note": "čte se „spandž“",
+          "noteType": "pronunciation",
+          "pron": "spandž"
+        }
+      ]
+    },
+    {
+      "id": "t96",
+      "title": "Filmy a seriály",
+      "words": [
+        {
+          "id": "actress",
+          "en": "actress",
+          "cs": "herečka",
+          "sentenceEn": "She is a famous actress.",
+          "sentenceCs": "Je slavná herečka.",
+          "note": "",
+          "noteType": "",
+          "pron": "EKtres"
+        },
+        {
+          "id": "plot",
+          "en": "plot",
+          "cs": "děj",
+          "sentenceEn": "The plot is easy to follow.",
+          "sentenceCs": "Děj je snadno srozumitelný.",
+          "note": "",
+          "noteType": "",
+          "pron": "plot"
+        },
+        {
+          "id": "scene",
+          "en": "scene",
+          "cs": "scéna",
+          "sentenceEn": "My favourite scene is at the end.",
+          "sentenceCs": "Moje oblíbená scéna je na konci.",
+          "note": "c se čte jako „s“, „sín“",
+          "noteType": "pronunciation",
+          "pron": "sín"
+        },
+        {
+          "id": "director",
+          "en": "director",
+          "cs": "režisér",
+          "sentenceEn": "The director is from Scotland.",
+          "sentenceCs": "Režisér je ze Skotska.",
+          "note": "director je i ředitel; ve filmu režisér",
+          "noteType": "falseFriend",
+          "pron": "dajREKte"
+        },
+        {
+          "id": "subtitles",
+          "en": "subtitles",
+          "cs": "titulky",
+          "sentenceEn": "I watch films with subtitles.",
+          "sentenceCs": "Dívám se na filmy s titulky.",
+          "note": "obvykle množné číslo",
+          "noteType": "grammar",
+          "pron": "SABtajtlz"
+        },
+        {
+          "id": "trailer",
+          "en": "trailer",
+          "cs": "upoutávka",
+          "sentenceEn": "Have you seen the trailer?",
+          "sentenceCs": "Viděl jsi upoutávku?",
+          "note": "",
+          "noteType": "",
+          "pron": "TREJle"
+        },
+        {
+          "id": "horror",
+          "en": "horror",
+          "cs": "horor",
+          "sentenceEn": "I do not like horror films.",
+          "sentenceCs": "Nemám rád hororové filmy.",
+          "note": "",
+          "noteType": "",
+          "pron": "HOre"
+        },
+        {
+          "id": "sequel",
+          "en": "sequel",
+          "cs": "pokračování (filmu)",
+          "sentenceEn": "The sequel is better than the first film.",
+          "sentenceCs": "Pokračování je lepší než první film.",
+          "note": "čte se „sýkvel“",
+          "noteType": "pronunciation",
+          "pron": "SÍkwel"
+        },
+        {
+          "id": "cast",
+          "en": "cast",
+          "cs": "obsazení",
+          "sentenceEn": "The cast is very good.",
+          "sentenceCs": "Obsazení je velmi dobré.",
+          "note": "",
+          "noteType": "",
+          "pron": "kást"
+        },
+        {
+          "id": "popcorn",
+          "en": "popcorn",
+          "cs": "popcorn",
+          "sentenceEn": "I buy popcorn at the cinema.",
+          "sentenceCs": "V kině si koupím popcorn.",
+          "note": "",
+          "noteType": "",
+          "pron": "POPkón"
+        },
+        {
+          "id": "cartoon",
+          "en": "cartoon",
+          "cs": "kreslený film",
+          "sentenceEn": "Children love this cartoon.",
+          "sentenceCs": "Děti tenhle kreslený film milují.",
+          "note": "",
+          "noteType": "",
+          "pron": "kaTÚN"
+        },
+        {
+          "id": "thriller",
+          "en": "thriller",
+          "cs": "thriller",
+          "sentenceEn": "Tonight we watch a thriller.",
+          "sentenceCs": "Dnes večer se díváme na thriller.",
+          "note": "",
+          "noteType": "",
+          "pron": "THRIle"
+        }
+      ]
+    },
+    {
+      "id": "t97",
+      "title": "Návštěva a hosté",
+      "words": [
+        {
+          "id": "host",
+          "en": "host",
+          "cs": "hostitel, hostit",
+          "sentenceEn": "Our host makes us a cup of tea.",
+          "sentenceCs": "Náš hostitel nám dělá šálek čaje.",
+          "note": "čte se „houst“",
+          "noteType": "pronunciation",
+          "pron": "houst"
+        },
+        {
+          "id": "doorbell",
+          "en": "doorbell",
+          "cs": "zvonek u dveří",
+          "sentenceEn": "The doorbell rings.",
+          "sentenceCs": "Zvoní zvonek u dveří.",
+          "note": "",
+          "noteType": "",
+          "pron": "DÓbel"
+        },
+        {
+          "id": "hug",
+          "en": "hug",
+          "cs": "obejmout, objetí",
+          "sentenceEn": "She gives her friend a hug.",
+          "sentenceCs": "Obejme svou kamarádku.",
+          "note": "",
+          "noteType": "",
+          "pron": "hag"
+        },
+        {
+          "id": "cheers",
+          "en": "cheers",
+          "cs": "díky (neformálně), na zdraví",
+          "sentenceEn": "Cheers! Happy New Year!",
+          "sentenceCs": "Na zdraví! Šťastný nový rok!",
+          "note": "britsky cheers je i neformální „díky“",
+          "noteType": "grammar",
+          "pron": "čírz"
+        },
+        {
+          "id": "serve",
+          "en": "serve",
+          "cs": "podávat, obsloužit",
+          "sentenceEn": "She serves the cake on small plates.",
+          "sentenceCs": "Podává dort na malých talířcích.",
+          "note": "",
+          "noteType": "",
+          "pron": "sév"
+        },
+        {
+          "id": "pour",
+          "en": "pour",
+          "cs": "nalít",
+          "sentenceEn": "Can I pour you some juice?",
+          "sentenceCs": "Můžu ti nalít džus?",
+          "note": "",
+          "noteType": "",
+          "pron": "pó"
+        },
+        {
+          "id": "refreshments",
+          "en": "refreshments",
+          "cs": "občerstvení",
+          "sentenceEn": "Refreshments are on the table.",
+          "sentenceCs": "Občerstvení je na stole.",
+          "note": "obvykle množné číslo",
+          "noteType": "grammar",
+          "pron": "riFREšments"
+        },
+        {
+          "id": "snack",
+          "en": "snack",
+          "cs": "svačina, pochutina",
+          "sentenceEn": "We have snacks before dinner.",
+          "sentenceCs": "Před večeří máme pochutiny.",
+          "note": "",
+          "noteType": "",
+          "pron": "snek"
+        },
+        {
+          "id": "visitor",
+          "en": "visitor",
+          "cs": "návštěvník",
+          "sentenceEn": "We have a visitor today.",
+          "sentenceCs": "Dnes máme návštěvu.",
+          "note": "guest je host u nás doma nebo v hotelu, visitor spíš návštěvník",
+          "noteType": "grammar",
+          "pron": "VIzite"
+        },
+        {
+          "id": "chat",
+          "en": "chat",
+          "cs": "povídání, popovídat si",
+          "sentenceEn": "We have a nice chat in the kitchen.",
+          "sentenceCs": "V kuchyni si hezky povídáme.",
+          "note": "",
+          "noteType": "",
+          "pron": "čet"
+        },
+        {
+          "id": "overnight",
+          "en": "overnight",
+          "cs": "přes noc",
+          "sentenceEn": "Can I stay overnight?",
+          "sentenceCs": "Můžu přenocovat?",
+          "note": "",
+          "noteType": "",
+          "pron": "ouveNAJT"
+        },
+        {
+          "id": "mattress",
+          "en": "mattress",
+          "cs": "matrace",
+          "sentenceEn": "The guest bed has a soft mattress.",
+          "sentenceCs": "Postel pro hosty má měkkou matraci.",
+          "note": "",
+          "noteType": "",
+          "pron": "MEtres"
+        }
+      ]
+    },
+    {
+      "id": "t98",
+      "title": "Ztráty, nálezy a hlášení problémů",
+      "words": [
+        {
+          "id": "missing",
+          "en": "missing",
+          "cs": "chybějící, ztracený",
+          "sentenceEn": "My bag is missing.",
+          "sentenceCs": "Chybí mi taška.",
+          "note": "",
+          "noteType": "",
+          "pron": "MIsing"
+        },
+        {
+          "id": "stolen",
+          "en": "stolen",
+          "cs": "ukradený",
+          "sentenceEn": "My bike is stolen.",
+          "sentenceCs": "Moje kolo je ukradené.",
+          "note": "",
+          "noteType": "",
+          "pron": "STOULen"
+        },
+        {
+          "id": "wallet",
+          "en": "wallet",
+          "cs": "peněženka",
+          "sentenceEn": "I lost my wallet.",
+          "sentenceCs": "Ztratil jsem peněženku.",
+          "note": "",
+          "noteType": "",
+          "pron": "WOlit"
+        },
+        {
+          "id": "purse",
+          "en": "purse",
+          "cs": "peněženka (na drobné), kabelka",
+          "sentenceEn": "She keeps her coins in a purse.",
+          "sentenceCs": "Své mince má v peněžence.",
+          "note": "britsky purse = peněženka, americky = kabelka",
+          "noteType": "grammar",
+          "pron": "pés"
+        },
+        {
+          "id": "complaint",
+          "en": "complaint",
+          "cs": "stížnost",
+          "sentenceEn": "I want to make a complaint.",
+          "sentenceCs": "Chci podat stížnost.",
+          "note": "make a complaint, ne do",
+          "noteType": "grammar",
+          "pron": "kemPLEJNT"
+        },
+        {
+          "id": "apology",
+          "en": "apology",
+          "cs": "omluva",
+          "sentenceEn": "Please accept my apology.",
+          "sentenceCs": "Přijměte prosím mou omluvu.",
+          "note": "",
+          "noteType": "",
+          "pron": "ePOledži"
+        },
+        {
+          "id": "damage",
+          "en": "damage",
+          "cs": "poškození, poškodit",
+          "sentenceEn": "The storm causes a lot of damage.",
+          "sentenceCs": "Bouře způsobuje hodně škod.",
+          "note": "",
+          "noteType": "",
+          "pron": "DEmidž"
+        },
+        {
+          "id": "replace",
+          "en": "replace",
+          "cs": "vyměnit, nahradit",
+          "sentenceEn": "Can you replace this broken cup?",
+          "sentenceCs": "Můžete vyměnit tenhle rozbitý hrnek?",
+          "note": "",
+          "noteType": "",
+          "pron": "riPLEJS"
+        },
+        {
+          "id": "fault",
+          "en": "fault",
+          "cs": "chyba, porucha",
+          "sentenceEn": "It is not my fault.",
+          "sentenceCs": "Není to moje vina.",
+          "note": "čte se „fólt“",
+          "noteType": "pronunciation",
+          "pron": "fólt"
+        },
+        {
+          "id": "umbrella",
+          "en": "umbrella",
+          "cs": "deštník",
+          "sentenceEn": "I take my umbrella to the park.",
+          "sentenceCs": "Beru si do parku deštník.",
+          "note": "",
+          "noteType": "",
+          "pron": "amBRELe"
+        },
+        {
+          "id": "scratch",
+          "en": "scratch",
+          "cs": "škrábanec, poškrábat",
+          "sentenceEn": "There is a scratch on the car.",
+          "sentenceCs": "Na autě je škrábanec.",
+          "note": "",
+          "noteType": "",
+          "pron": "skreč"
+        },
+        {
+          "id": "claim",
+          "en": "claim",
+          "cs": "nárokovat, tvrdit; reklamace",
+          "sentenceEn": "I want to claim my money back.",
+          "sentenceCs": "Chci požadovat peníze zpět.",
+          "note": "",
+          "noteType": "",
+          "pron": "klejm"
+        }
+      ]
+    },
+    {
+      "id": "t99",
+      "title": "Výlety a příroda",
+      "words": [
+        {
+          "id": "cliff",
+          "en": "cliff",
+          "cs": "útes, sráz",
+          "sentenceEn": "We walk along the cliff.",
+          "sentenceCs": "Jdeme podél útesu.",
+          "note": "",
+          "noteType": "",
+          "pron": "klif"
+        },
+        {
+          "id": "waterfall",
+          "en": "waterfall",
+          "cs": "vodopád",
+          "sentenceEn": "The waterfall is very high.",
+          "sentenceCs": "Vodopád je velmi vysoký.",
+          "note": "",
+          "noteType": "",
+          "pron": "WÓtefól"
+        },
+        {
+          "id": "compass",
+          "en": "compass",
+          "cs": "kompas",
+          "sentenceEn": "A compass shows us the way.",
+          "sentenceCs": "Kompas nám ukazuje cestu.",
+          "note": "",
+          "noteType": "",
+          "pron": "KAMpes"
+        },
+        {
+          "id": "rucksack",
+          "en": "rucksack",
+          "cs": "batoh",
+          "sentenceEn": "My rucksack is heavy.",
+          "sentenceCs": "Můj batoh je těžký.",
+          "note": "britsky rucksack, americky backpack",
+          "noteType": "grammar",
+          "pron": "RAKsek"
+        },
+        {
+          "id": "picnic",
+          "en": "picnic",
+          "cs": "piknik",
+          "sentenceEn": "Let's have a picnic by the river.",
+          "sentenceCs": "Uspořádejme piknik u řeky.",
+          "note": "",
+          "noteType": "",
+          "pron": "PIKnik"
+        },
+        {
+          "id": "cave",
+          "en": "cave",
+          "cs": "jeskyně",
+          "sentenceEn": "We visit a big cave.",
+          "sentenceCs": "Navštívíme velkou jeskyni.",
+          "note": "čte se „kejv“",
+          "noteType": "pronunciation",
+          "pron": "kejv"
+        },
+        {
+          "id": "peak",
+          "en": "peak",
+          "cs": "vrchol",
+          "sentenceEn": "The peak is covered with snow.",
+          "sentenceCs": "Vrchol je pokrytý sněhem.",
+          "note": "čte se „pík“",
+          "noteType": "pronunciation",
+          "pron": "pík"
+        },
+        {
+          "id": "meadow",
+          "en": "meadow",
+          "cs": "louka",
+          "sentenceEn": "Cows eat grass in the meadow.",
+          "sentenceCs": "Krávy žerou trávu na louce.",
+          "note": "",
+          "noteType": "",
+          "pron": "MEdou"
+        },
+        {
+          "id": "stream",
+          "en": "stream",
+          "cs": "potok",
+          "sentenceEn": "A small stream runs through the wood.",
+          "sentenceCs": "Lesem teče malý potok.",
+          "note": "",
+          "noteType": "",
+          "pron": "strím"
+        },
+        {
+          "id": "cottage",
+          "en": "cottage",
+          "cs": "chalupa, domek",
+          "sentenceEn": "We rent a cottage in the hills.",
+          "sentenceCs": "Pronajmeme si chalupu v kopcích.",
+          "note": "",
+          "noteType": "",
+          "pron": "KOtidž"
+        },
+        {
+          "id": "squirrel",
+          "en": "squirrel",
+          "cs": "veverka",
+          "sentenceEn": "A squirrel sits in the tree.",
+          "sentenceCs": "Veverka sedí na stromě.",
+          "note": "čte se „skvirl“",
+          "noteType": "pronunciation",
+          "pron": "SKWIrl"
+        },
+        {
+          "id": "hike",
+          "en": "hike",
+          "cs": "túra, jít na túru",
+          "sentenceEn": "We go for a hike on Saturday.",
+          "sentenceCs": "V sobotu jdeme na túru.",
+          "note": "",
+          "noteType": "",
+          "pron": "hajk"
+        }
+      ]
+    },
+    {
+      "id": "t100",
+      "title": "Kancelář a pracovní den",
+      "words": [
+        {
+          "id": "printer",
+          "en": "printer",
+          "cs": "tiskárna",
+          "sentenceEn": "The printer is next to my desk.",
+          "sentenceCs": "Tiskárna je vedle mého stolu.",
+          "note": "",
+          "noteType": "",
+          "pron": "PRINte"
+        },
+        {
+          "id": "stapler",
+          "en": "stapler",
+          "cs": "sešívačka",
+          "sentenceEn": "Can I borrow your stapler?",
+          "sentenceCs": "Můžu si půjčit tvoji sešívačku?",
+          "note": "",
+          "noteType": "",
+          "pron": "STEJple"
+        },
+        {
+          "id": "notice",
+          "en": "notice",
+          "cs": "oznámení, cedule",
+          "sentenceEn": "There is a notice on the door.",
+          "sentenceCs": "Na dveřích je oznámení.",
+          "note": "",
+          "noteType": "",
+          "pron": "NOUtis"
+        },
+        {
+          "id": "schedule",
+          "en": "schedule",
+          "cs": "rozvrh, plán",
+          "sentenceEn": "My schedule is full today.",
+          "sentenceCs": "Dnes mám plný rozvrh.",
+          "note": "britsky čte se „šedjúl“",
+          "noteType": "pronunciation",
+          "pron": "ŠEDjúl"
+        },
+        {
+          "id": "overtime",
+          "en": "overtime",
+          "cs": "přesčas",
+          "sentenceEn": "He works overtime on Fridays.",
+          "sentenceCs": "V pátek pracuje přesčas.",
+          "note": "",
+          "noteType": "",
+          "pron": "OUvetajm"
+        },
+        {
+          "id": "shift",
+          "en": "shift",
+          "cs": "směna",
+          "sentenceEn": "I work the night shift.",
+          "sentenceCs": "Pracuju na noční směně.",
+          "note": "",
+          "noteType": "",
+          "pron": "šift"
+        },
+        {
+          "id": "folder",
+          "en": "folder",
+          "cs": "složka",
+          "sentenceEn": "The papers are in the blue folder.",
+          "sentenceCs": "Papíry jsou v modré složce.",
+          "note": "",
+          "noteType": "",
+          "pron": "FOULde"
+        },
+        {
+          "id": "inbox",
+          "en": "inbox",
+          "cs": "doručená pošta",
+          "sentenceEn": "My inbox is full of emails.",
+          "sentenceCs": "Moje doručená pošta je plná e-mailů.",
+          "note": "",
+          "noteType": "",
+          "pron": "INboks"
+        },
+        {
+          "id": "attach",
+          "en": "attach",
+          "cs": "připojit (přílohu)",
+          "sentenceEn": "Please attach the file to the email.",
+          "sentenceCs": "Připoj prosím soubor k e-mailu.",
+          "note": "",
+          "noteType": "",
+          "pron": "eTEČ"
+        },
+        {
+          "id": "canteen",
+          "en": "canteen",
+          "cs": "jídelna",
+          "sentenceEn": "We have lunch in the canteen.",
+          "sentenceCs": "Obědváme v jídelně.",
+          "note": "přízvuk na druhé slabice",
+          "noteType": "pronunciation",
+          "pron": "kenTÍN"
+        },
+        {
+          "id": "photocopy",
+          "en": "photocopy",
+          "cs": "fotokopie, okopírovat",
+          "sentenceEn": "Please make a photocopy of this page.",
+          "sentenceCs": "Udělej prosím kopii téhle stránky.",
+          "note": "",
+          "noteType": "",
+          "pron": "FOUtoukopi"
+        },
+        {
+          "id": "task",
+          "en": "task",
+          "cs": "úkol",
+          "sentenceEn": "My first task is to answer emails.",
+          "sentenceCs": "Můj první úkol je odpovědět na e-maily.",
+          "note": "",
+          "noteType": "",
+          "pron": "tásk"
         }
       ]
     },
@@ -8900,6 +12680,5809 @@ window.CONTENT = {
           "noteType": "",
           "kind": "phrasal",
           "pron": "pojnt AUT"
+        }
+      ]
+    },
+    {
+      "id": "t101",
+      "title": "Sociální sítě a soukromí",
+      "words": [
+        {
+          "id": "privacy",
+          "en": "privacy",
+          "cs": "soukromí",
+          "sentenceEn": "I want more privacy online.",
+          "sentenceCs": "Chci online víc soukromí.",
+          "note": "britsky PRI-ve-si",
+          "noteType": "pronunciation",
+          "pron": "PRIvesi"
+        },
+        {
+          "id": "influencer",
+          "en": "influencer",
+          "cs": "influencer",
+          "sentenceEn": "The influencer showed us her new trainers.",
+          "sentenceCs": "Influencerka nám ukázala své nové tenisky.",
+          "note": "",
+          "noteType": "",
+          "pron": "INfluense"
+        },
+        {
+          "id": "fake",
+          "en": "fake",
+          "cs": "falešný",
+          "sentenceEn": "Be careful, that account is fake.",
+          "sentenceCs": "Pozor, ten účet je falešný.",
+          "note": "",
+          "noteType": "",
+          "pron": "fejk"
+        },
+        {
+          "id": "scam",
+          "en": "scam",
+          "cs": "podvod",
+          "sentenceEn": "The message was a scam.",
+          "sentenceCs": "Ta zpráva byla podvod.",
+          "note": "",
+          "noteType": "",
+          "pron": "skem"
+        },
+        {
+          "id": "hack",
+          "en": "hack",
+          "cs": "nabourat se, hacknout",
+          "sentenceEn": "Someone hacked my account.",
+          "sentenceCs": "Někdo se mi naboural do účtu.",
+          "note": "",
+          "noteType": "",
+          "pron": "hek"
+        },
+        {
+          "id": "settings",
+          "en": "settings",
+          "cs": "nastavení",
+          "sentenceEn": "Check your privacy settings.",
+          "sentenceCs": "Zkontroluj si nastavení soukromí.",
+          "note": "vždy množné číslo (settings)",
+          "noteType": "grammar",
+          "pron": "SETingz"
+        },
+        {
+          "id": "block",
+          "en": "block",
+          "cs": "zablokovat",
+          "sentenceEn": "I blocked him on every app.",
+          "sentenceCs": "Zablokoval jsem ho na všech aplikacích.",
+          "note": "",
+          "noteType": "",
+          "pron": "blok"
+        },
+        {
+          "id": "go-viral",
+          "en": "go viral",
+          "cs": "stát se virálním",
+          "sentenceEn": "Her video went viral overnight.",
+          "sentenceCs": "Její video se přes noc stalo virálním.",
+          "note": "česky „stát se virálním“, anglicky go viral; minulý čas went viral",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "gou VAJrel"
+        },
+        {
+          "id": "sign-up",
+          "en": "sign up",
+          "cs": "zaregistrovat se",
+          "sentenceEn": "You have to sign up before you can comment.",
+          "sentenceCs": "Než můžeš komentovat, musíš se zaregistrovat.",
+          "note": "sign up, neodděluje se; sign up for something = přihlásit se k něčemu",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "sajn AP"
+        },
+        {
+          "id": "screenshot",
+          "en": "screenshot",
+          "cs": "snímek obrazovky",
+          "sentenceEn": "I took a screenshot of the message.",
+          "sentenceCs": "Udělal jsem snímek obrazovky té zprávy.",
+          "note": "",
+          "noteType": "",
+          "pron": "SKRÍNšot"
+        },
+        {
+          "id": "cyberbullying",
+          "en": "cyberbullying",
+          "cs": "kyberšikana",
+          "sentenceEn": "Cyberbullying is a serious problem at school.",
+          "sentenceCs": "Kyberšikana je ve škole vážný problém.",
+          "note": "",
+          "noteType": "",
+          "pron": "SAJbebuling"
+        },
+        {
+          "id": "anonymous",
+          "en": "anonymous",
+          "cs": "anonymní",
+          "sentenceEn": "The comment was anonymous.",
+          "sentenceCs": "Komentář byl anonymní.",
+          "note": "e-NO-ni-mes",
+          "noteType": "pronunciation",
+          "pron": "eNONimes"
+        }
+      ]
+    },
+    {
+      "id": "t102",
+      "title": "Duševní zdraví a stres",
+      "words": [
+        {
+          "id": "anxiety",
+          "en": "anxiety",
+          "cs": "úzkost",
+          "sentenceEn": "She suffers from anxiety before exams.",
+          "sentenceCs": "Před zkouškami trpí úzkostí.",
+          "note": "čte se „eng-ZAJ-e-ti“",
+          "noteType": "pronunciation",
+          "pron": "engZAJeti"
+        },
+        {
+          "id": "depression",
+          "en": "depression",
+          "cs": "deprese",
+          "sentenceEn": "Depression is more common than people think.",
+          "sentenceCs": "Deprese je častější, než si lidé myslí.",
+          "note": "",
+          "noteType": "",
+          "pron": "dePREŠn"
+        },
+        {
+          "id": "therapy",
+          "en": "therapy",
+          "cs": "terapie",
+          "sentenceEn": "Therapy helped her to understand her fears.",
+          "sentenceCs": "Terapie jí pomohla porozumět jejím obavám.",
+          "note": "th neznělé (THE-re-pi)",
+          "noteType": "pronunciation",
+          "pron": "THErepi"
+        },
+        {
+          "id": "exhausted",
+          "en": "exhausted",
+          "cs": "vyčerpaný",
+          "sentenceEn": "I was exhausted after the long week.",
+          "sentenceCs": "Po tom dlouhém týdnu jsem byl vyčerpaný.",
+          "note": "h se nečte (ig-ZÓS-tid)",
+          "noteType": "pronunciation",
+          "pron": "igZÓstid"
+        },
+        {
+          "id": "overwhelmed",
+          "en": "overwhelmed",
+          "cs": "zahlcený, ohromený",
+          "sentenceEn": "She felt overwhelmed by all the work.",
+          "sentenceCs": "Cítila se zahlcená vší prací.",
+          "note": "",
+          "noteType": "",
+          "pron": "ouveWELMd"
+        },
+        {
+          "id": "burnout",
+          "en": "burnout",
+          "cs": "vyhoření",
+          "sentenceEn": "Long hours can lead to burnout.",
+          "sentenceCs": "Dlouhá pracovní doba může vést k vyhoření.",
+          "note": "",
+          "noteType": "",
+          "pron": "BÓNaut"
+        },
+        {
+          "id": "mental",
+          "en": "mental",
+          "cs": "duševní",
+          "sentenceEn": "Mental health is as important as physical health.",
+          "sentenceCs": "Duševní zdraví je stejně důležité jako fyzické.",
+          "note": "",
+          "noteType": "",
+          "pron": "MENtl"
+        },
+        {
+          "id": "counsellor",
+          "en": "counsellor",
+          "cs": "poradce, terapeut",
+          "sentenceEn": "The school has a counsellor for students.",
+          "sentenceCs": "Škola má pro studenty poradce.",
+          "note": "britsky se dvěma l (counsellor, americky counselor)",
+          "noteType": "grammar",
+          "pron": "KAUNsele"
+        },
+        {
+          "id": "cope-with",
+          "en": "cope with",
+          "cs": "zvládat, vyrovnat se s",
+          "sentenceEn": "How do you cope with stress?",
+          "sentenceCs": "Jak zvládáš stres?",
+          "note": "cope with, neodděluje se: cope with a problem",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "KOUP widh"
+        },
+        {
+          "id": "take-a-break",
+          "en": "take a break",
+          "cs": "dát si pauzu",
+          "sentenceEn": "You should take a break and go for a walk.",
+          "sentenceCs": "Měl by sis dát pauzu a jít se projít.",
+          "note": "česky „dát si pauzu“, anglicky take a break (vzít si)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "tejk e BREJK"
+        },
+        {
+          "id": "loneliness",
+          "en": "loneliness",
+          "cs": "osamělost",
+          "sentenceEn": "Loneliness can affect your health.",
+          "sentenceCs": "Osamělost může ovlivnit tvé zdraví.",
+          "note": "LOUN-li-nes",
+          "noteType": "pronunciation",
+          "pron": "LOUNlines"
+        },
+        {
+          "id": "open-up",
+          "en": "open up",
+          "cs": "otevřít se, svěřit se",
+          "sentenceEn": "It took him a while to open up to us.",
+          "sentenceCs": "Chvíli mu trvalo, než se nám svěřil.",
+          "note": "open up, neodděluje se; open up to someone = svěřit se někomu; minulý čas opened up",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "OUpen AP"
+        }
+      ]
+    },
+    {
+      "id": "t103",
+      "title": "Týmová práce a vedení lidí",
+      "words": [
+        {
+          "id": "leader",
+          "en": "leader",
+          "cs": "vedoucí, vůdce",
+          "sentenceEn": "A good leader listens to the team.",
+          "sentenceCs": "Dobrý vedoucí naslouchá týmu.",
+          "note": "",
+          "noteType": "",
+          "pron": "LÍde"
+        },
+        {
+          "id": "responsibility",
+          "en": "responsibility",
+          "cs": "odpovědnost",
+          "sentenceEn": "Everyone has a responsibility to the team.",
+          "sentenceCs": "Každý má odpovědnost vůči týmu.",
+          "note": "take responsibility for = převzít odpovědnost za",
+          "noteType": "grammar",
+          "pron": "rispoNsebILeti"
+        },
+        {
+          "id": "delegate",
+          "en": "delegate",
+          "cs": "delegovat, pověřit",
+          "sentenceEn": "A good manager knows how to delegate.",
+          "sentenceCs": "Dobrý manažer umí delegovat.",
+          "note": "sloveso DE-li-gejt, podstatné jméno (delegát) DE-li-get",
+          "noteType": "pronunciation",
+          "pron": "DELigejt"
+        },
+        {
+          "id": "motivate",
+          "en": "motivate",
+          "cs": "motivovat",
+          "sentenceEn": "The coach knows how to motivate players.",
+          "sentenceCs": "Trenér umí motivovat hráče.",
+          "note": "",
+          "noteType": "",
+          "pron": "MOUtivejt"
+        },
+        {
+          "id": "cooperate",
+          "en": "cooperate",
+          "cs": "spolupracovat",
+          "sentenceEn": "The two departments need to cooperate.",
+          "sentenceCs": "Ta dvě oddělení musí spolupracovat.",
+          "note": "cooperate with someone",
+          "noteType": "grammar",
+          "pron": "kouOPerejt"
+        },
+        {
+          "id": "feedback",
+          "en": "feedback",
+          "cs": "zpětná vazba",
+          "sentenceEn": "Thank you for your honest feedback.",
+          "sentenceCs": "Děkuji za upřímnou zpětnou vazbu.",
+          "note": "nepočitatelné, bez -s (some feedback)",
+          "noteType": "grammar",
+          "pron": "FÍDbek"
+        },
+        {
+          "id": "mentor",
+          "en": "mentor",
+          "cs": "mentor",
+          "sentenceEn": "My mentor taught me a lot in my first year.",
+          "sentenceCs": "Můj mentor mě hodně naučil v prvním roce.",
+          "note": "",
+          "noteType": "",
+          "pron": "MENtó"
+        },
+        {
+          "id": "supervisor",
+          "en": "supervisor",
+          "cs": "nadřízený, vedoucí",
+          "sentenceEn": "I will ask my supervisor for a day off.",
+          "sentenceCs": "Požádám nadřízeného o volno.",
+          "note": "SÚ-pe-vaj-ze",
+          "noteType": "pronunciation",
+          "pron": "SÚpevajze"
+        },
+        {
+          "id": "take-on",
+          "en": "take on",
+          "cs": "převzít, přijmout (úkol)",
+          "sentenceEn": "She took on too much work last month.",
+          "sentenceCs": "Minulý měsíc na sebe vzala příliš mnoho práce.",
+          "note": "take on, odděluje se: take a project on; minulý čas took on",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "tejk ON"
+        },
+        {
+          "id": "meet-a-deadline",
+          "en": "meet a deadline",
+          "cs": "stihnout termín",
+          "sentenceEn": "We must meet the deadline on Friday.",
+          "sentenceCs": "V pátek musíme stihnout termín.",
+          "note": "česky „stihnout termín“, anglicky meet (potkat) a deadline",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "mít e DEDlajn"
+        },
+        {
+          "id": "teammate",
+          "en": "teammate",
+          "cs": "spoluhráč, člen týmu",
+          "sentenceEn": "My teammate passed me the ball.",
+          "sentenceCs": "Spoluhráč mi přihrál míč.",
+          "note": "",
+          "noteType": "",
+          "pron": "TÍMmejt"
+        },
+        {
+          "id": "back-up",
+          "en": "back up",
+          "cs": "podpořit, stát za",
+          "sentenceEn": "My manager backed me up in the meeting.",
+          "sentenceCs": "Můj nadřízený mě na schůzce podpořil.",
+          "note": "back up, odděluje se: back me up; minulý čas backed up",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "bek AP"
+        }
+      ]
+    },
+    {
+      "id": "t104",
+      "title": "Finance, pojištění a hypotéky",
+      "words": [
+        {
+          "id": "mortgage",
+          "en": "mortgage",
+          "cs": "hypotéka",
+          "sentenceEn": "They took out a mortgage to buy the flat.",
+          "sentenceCs": "Vzali si hypotéku na koupi bytu.",
+          "note": "t se nečte (MÓ-gidž)",
+          "noteType": "pronunciation",
+          "pron": "MÓgidž"
+        },
+        {
+          "id": "premium",
+          "en": "premium",
+          "cs": "pojistné",
+          "sentenceEn": "The monthly premium is thirty pounds.",
+          "sentenceCs": "Měsíční pojistné je třicet liber.",
+          "note": "premium v pojištění = pojistné, ne „prémie“ (to je bonus)",
+          "noteType": "falseFriend",
+          "pron": "PRÍmiem"
+        },
+        {
+          "id": "interest",
+          "en": "interest",
+          "cs": "úrok",
+          "sentenceEn": "The bank pays low interest on savings.",
+          "sentenceCs": "Banka vyplácí na úspory nízký úrok.",
+          "note": "v tomto významu nepočitatelné; interest rate = úroková sazba",
+          "noteType": "grammar",
+          "pron": "INtrest"
+        },
+        {
+          "id": "pension",
+          "en": "pension",
+          "cs": "důchod",
+          "sentenceEn": "He will get a pension at sixty-six.",
+          "sentenceCs": "V šedesáti šesti letech dostane důchod.",
+          "note": "pension = důchod, ne penzion (to je guesthouse)",
+          "noteType": "falseFriend",
+          "pron": "PENšn"
+        },
+        {
+          "id": "pay-off",
+          "en": "pay off",
+          "cs": "splatit",
+          "sentenceEn": "They finally paid off their mortgage.",
+          "sentenceCs": "Konečně splatili hypotéku.",
+          "note": "pay off, odděluje se: pay the loan off; minulý čas paid off",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "pej OF"
+        },
+        {
+          "id": "take-out",
+          "en": "take out",
+          "cs": "sjednat si, vzít si (půjčku)",
+          "sentenceEn": "He took out a loan to start a business.",
+          "sentenceCs": "Vzal si půjčku na rozjezd podnikání.",
+          "note": "take out, odděluje se: take a loan out; minulý čas took out",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "tejk AUT"
+        },
+        {
+          "id": "make-a-claim",
+          "en": "make a claim",
+          "cs": "podat žádost o pojistné plnění",
+          "sentenceEn": "You can make a claim if your phone is stolen.",
+          "sentenceCs": "Můžeš podat žádost o pojistné plnění, když ti ukradnou telefon.",
+          "note": "česky „podat žádost“, anglicky make a claim (udělat)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "mejk e KLEJM"
+        },
+        {
+          "id": "savings",
+          "en": "savings",
+          "cs": "úspory",
+          "sentenceEn": "Her savings are in a bank account.",
+          "sentenceCs": "Její úspory jsou na bankovním účtu.",
+          "note": "vždy množné číslo (savings)",
+          "noteType": "grammar",
+          "pron": "SEJvingz"
+        },
+        {
+          "id": "overdraft",
+          "en": "overdraft",
+          "cs": "debet, přečerpání účtu",
+          "sentenceEn": "I am nearly three hundred pounds overdrawn.",
+          "sentenceCs": "Jsem v debetu skoro o tři sta liber.",
+          "note": "overdrawn = v debetu (přídavné jméno)",
+          "noteType": "grammar",
+          "pron": "OUvedráft"
+        },
+        {
+          "id": "invoice",
+          "en": "invoice",
+          "cs": "faktura",
+          "sentenceEn": "Please send me the invoice by email.",
+          "sentenceCs": "Pošlete mi prosím fakturu e-mailem.",
+          "note": "IN-vois",
+          "noteType": "pronunciation",
+          "pron": "INvois"
+        },
+        {
+          "id": "investment",
+          "en": "investment",
+          "cs": "investice",
+          "sentenceEn": "A house is a good investment.",
+          "sentenceCs": "Dům je dobrá investice.",
+          "note": "",
+          "noteType": "",
+          "pron": "inVESTment"
+        },
+        {
+          "id": "profit",
+          "en": "profit",
+          "cs": "zisk",
+          "sentenceEn": "The company made a small profit last year.",
+          "sentenceCs": "Firma loni vytvořila malý zisk.",
+          "note": "",
+          "noteType": "",
+          "pron": "PROfit"
+        }
+      ]
+    },
+    {
+      "id": "t105",
+      "title": "Architektura a města",
+      "words": [
+        {
+          "id": "architect",
+          "en": "architect",
+          "cs": "architekt",
+          "sentenceEn": "The architect designed a modern library.",
+          "sentenceCs": "Architekt navrhl moderní knihovnu.",
+          "note": "přízvuk na první slabice (Á-ki-tekt), ch se čte „k“",
+          "noteType": "pronunciation",
+          "pron": "ÁKitekt"
+        },
+        {
+          "id": "skyscraper",
+          "en": "skyscraper",
+          "cs": "mrakodrap",
+          "sentenceEn": "New York is famous for its skyscrapers.",
+          "sentenceCs": "New York je slavný svými mrakodrapy.",
+          "note": "SKAJ-skrej-pe",
+          "noteType": "pronunciation",
+          "pron": "SKAJskrejpe"
+        },
+        {
+          "id": "monument",
+          "en": "monument",
+          "cs": "pomník, památník",
+          "sentenceEn": "There is a monument to the soldiers in the square.",
+          "sentenceCs": "Na náměstí stojí pomník vojáků.",
+          "note": "",
+          "noteType": "",
+          "pron": "MONjument"
+        },
+        {
+          "id": "district",
+          "en": "district",
+          "cs": "čtvrť, okres",
+          "sentenceEn": "This district is famous for its restaurants.",
+          "sentenceCs": "Tato čtvrť je slavná svými restauracemi.",
+          "note": "",
+          "noteType": "",
+          "pron": "DISTrikt"
+        },
+        {
+          "id": "landmark",
+          "en": "landmark",
+          "cs": "orientační bod, pamětihodnost",
+          "sentenceEn": "Big Ben is a famous London landmark.",
+          "sentenceCs": "Big Ben je slavná londýnská pamětihodnost.",
+          "note": "",
+          "noteType": "",
+          "pron": "LENDmák"
+        },
+        {
+          "id": "urban",
+          "en": "urban",
+          "cs": "městský",
+          "sentenceEn": "Urban life can be noisy.",
+          "sentenceCs": "Městský život může být hlučný.",
+          "note": "ÉBen",
+          "noteType": "pronunciation",
+          "pron": "ÉBen"
+        },
+        {
+          "id": "population",
+          "en": "population",
+          "cs": "počet obyvatel, populace",
+          "sentenceEn": "The population of the city is two million.",
+          "sentenceCs": "Město má dva miliony obyvatel.",
+          "note": "the population is (jednotné číslo)",
+          "noteType": "grammar",
+          "pron": "popjuLEJšn"
+        },
+        {
+          "id": "crossroads",
+          "en": "crossroads",
+          "cs": "křižovatka",
+          "sentenceEn": "There is a petrol station at the crossroads.",
+          "sentenceCs": "Na křižovatce je čerpací stanice.",
+          "note": "tvar je množný, ale znamená jednu křižovatku (a crossroads)",
+          "noteType": "grammar",
+          "pron": "KROSroudz"
+        },
+        {
+          "id": "pull-down",
+          "en": "pull down",
+          "cs": "zbourat",
+          "sentenceEn": "They pulled down the old cinema.",
+          "sentenceCs": "Zbourali staré kino.",
+          "note": "pull down, odděluje se: pull a building down; minulý čas pulled down",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "pul DAUN"
+        },
+        {
+          "id": "get-around",
+          "en": "get around",
+          "cs": "pohybovat se, dopravovat se",
+          "sentenceEn": "It is easy to get around Prague by tram.",
+          "sentenceCs": "Po Praze se dá snadno pohybovat tramvají.",
+          "note": "get around, neodděluje se; get around a city = pohybovat se po městě",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "get eRAUND"
+        },
+        {
+          "id": "neighbourhood",
+          "en": "neighbourhood",
+          "cs": "okolí, čtvrť",
+          "sentenceEn": "It is a friendly neighbourhood.",
+          "sentenceCs": "Je to přátelská čtvrť.",
+          "note": "NEJ-be-hud; americky neighborhood",
+          "noteType": "pronunciation",
+          "pron": "NEJbehud"
+        },
+        {
+          "id": "skyline",
+          "en": "skyline",
+          "cs": "panorama města, silueta",
+          "sentenceEn": "The skyline of the city looks beautiful at night.",
+          "sentenceCs": "Panorama města v noci vypadá nádherně.",
+          "note": "",
+          "noteType": "",
+          "pron": "SKAJlajn"
+        }
+      ]
+    },
+    {
+      "id": "t106",
+      "title": "Kultury a zvyky",
+      "words": [
+        {
+          "id": "custom",
+          "en": "custom",
+          "cs": "zvyk, obyčej",
+          "sentenceEn": "Shaking hands is a common custom.",
+          "sentenceCs": "Podání ruky je běžný zvyk.",
+          "note": "custom = zvyk; customs (množné) = cla, celnice",
+          "noteType": "falseFriend",
+          "pron": "KAstem"
+        },
+        {
+          "id": "heritage",
+          "en": "heritage",
+          "cs": "dědictví, kulturní odkaz",
+          "sentenceEn": "The castle is part of our national heritage.",
+          "sentenceCs": "Hrad je součástí našeho národního dědictví.",
+          "note": "HE-ri-tidž",
+          "noteType": "pronunciation",
+          "pron": "HERitidž"
+        },
+        {
+          "id": "ritual",
+          "en": "ritual",
+          "cs": "rituál",
+          "sentenceEn": "They have a morning ritual of drinking tea.",
+          "sentenceCs": "Mají ranní rituál pití čaje.",
+          "note": "",
+          "noteType": "",
+          "pron": "RIčuel"
+        },
+        {
+          "id": "etiquette",
+          "en": "etiquette",
+          "cs": "etiketa, společenské chování",
+          "sentenceEn": "Table etiquette is different in each country.",
+          "sentenceCs": "Společenské chování u stolu je v každé zemi jiné.",
+          "note": "E-ti-ket, qu se čte „k“",
+          "noteType": "pronunciation",
+          "pron": "ETiket"
+        },
+        {
+          "id": "manners",
+          "en": "manners",
+          "cs": "způsoby, chování",
+          "sentenceEn": "Children should have good manners.",
+          "sentenceCs": "Děti by měly mít dobré způsoby.",
+          "note": "vždy množné číslo; good manners = dobré vychování",
+          "noteType": "grammar",
+          "pron": "MEnez"
+        },
+        {
+          "id": "costume",
+          "en": "costume",
+          "cs": "kostým, kroj",
+          "sentenceEn": "Everyone wore a traditional costume.",
+          "sentenceCs": "Všichni měli tradiční kroj.",
+          "note": "",
+          "noteType": "",
+          "pron": "KOstjúm"
+        },
+        {
+          "id": "bring-up",
+          "en": "bring up",
+          "cs": "vychovávat",
+          "sentenceEn": "She brought up three children on her own.",
+          "sentenceCs": "Vychovala tři děti sama.",
+          "note": "bring up, odděluje se: bring children up; minulý čas brought up",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "bring AP"
+        },
+        {
+          "id": "show-respect",
+          "en": "show respect",
+          "cs": "projevit úctu",
+          "sentenceEn": "You should show respect to older people.",
+          "sentenceCs": "Ke starším lidem bys měl projevit úctu.",
+          "note": "česky „projevit úctu“, anglicky show respect (ukázat); bez členu",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "šou riSPEKT"
+        },
+        {
+          "id": "superstition",
+          "en": "superstition",
+          "cs": "pověra",
+          "sentenceEn": "It is a superstition that black cats bring bad luck.",
+          "sentenceCs": "Je to pověra, že černé kočky přinášejí smůlu.",
+          "note": "",
+          "noteType": "",
+          "pron": "sjúpeSTIšn"
+        },
+        {
+          "id": "ancestor",
+          "en": "ancestor",
+          "cs": "předek",
+          "sentenceEn": "My ancestors came from Ireland.",
+          "sentenceCs": "Moji předci pocházeli z Irska.",
+          "note": "EN-ses-te",
+          "noteType": "pronunciation",
+          "pron": "ENseste"
+        },
+        {
+          "id": "folklore",
+          "en": "folklore",
+          "cs": "folklór",
+          "sentenceEn": "The festival is full of Czech folklore.",
+          "sentenceCs": "Festival je plný českého folklóru.",
+          "note": "",
+          "noteType": "",
+          "pron": "FOUKlór"
+        },
+        {
+          "id": "die-out",
+          "en": "die out",
+          "cs": "vymřít, zaniknout",
+          "sentenceEn": "Many old customs are dying out.",
+          "sentenceCs": "Mnoho starých zvyků zaniká.",
+          "note": "die out, neodděluje se (nemá předmět); minulý čas died out",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "daj AUT"
+        }
+      ]
+    },
+    {
+      "id": "t107",
+      "title": "Víra a hodnoty",
+      "words": [
+        {
+          "id": "religion",
+          "en": "religion",
+          "cs": "náboženství",
+          "sentenceEn": "Religion plays a big role in their lives.",
+          "sentenceCs": "Náboženství hraje v jejich životě velkou roli.",
+          "note": "ri-LI-džn",
+          "noteType": "pronunciation",
+          "pron": "riLIdžn"
+        },
+        {
+          "id": "belief",
+          "en": "belief",
+          "cs": "přesvědčení, víra",
+          "sentenceEn": "It is my belief that honesty matters most.",
+          "sentenceCs": "Mám přesvědčení, že na upřímnosti záleží nejvíc.",
+          "note": "sloveso believe, podstatné jméno belief",
+          "noteType": "grammar",
+          "pron": "biLÍF"
+        },
+        {
+          "id": "faith",
+          "en": "faith",
+          "cs": "víra, důvěra",
+          "sentenceEn": "She never lost her faith in people.",
+          "sentenceCs": "Nikdy neztratila víru v lidi.",
+          "note": "th neznělé (fejth)",
+          "noteType": "pronunciation",
+          "pron": "fejth"
+        },
+        {
+          "id": "pray",
+          "en": "pray",
+          "cs": "modlit se",
+          "sentenceEn": "They pray together every evening.",
+          "sentenceCs": "Každý večer se modlí společně.",
+          "note": "",
+          "noteType": "",
+          "pron": "prej"
+        },
+        {
+          "id": "priest",
+          "en": "priest",
+          "cs": "kněz",
+          "sentenceEn": "The priest gave a short speech.",
+          "sentenceCs": "Kněz pronesl krátký proslov.",
+          "note": "príst",
+          "noteType": "pronunciation",
+          "pron": "príst"
+        },
+        {
+          "id": "soul",
+          "en": "soul",
+          "cs": "duše",
+          "sentenceEn": "He is a kind soul.",
+          "sentenceCs": "Je to dobrá duše.",
+          "note": "",
+          "noteType": "",
+          "pron": "soul"
+        },
+        {
+          "id": "moral",
+          "en": "moral",
+          "cs": "morální",
+          "sentenceEn": "It was the moral thing to do.",
+          "sentenceCs": "Bylo morální to udělat.",
+          "note": "Pozor: morale /moRÁL/ = morálka, nálada týmu; V: MO-rel",
+          "noteType": "",
+          "pron": "MOrel"
+        },
+        {
+          "id": "tolerance",
+          "en": "tolerance",
+          "cs": "tolerance, snášenlivost",
+          "sentenceEn": "We need more tolerance in the world.",
+          "sentenceCs": "Svět potřebuje víc snášenlivosti.",
+          "note": "",
+          "noteType": "",
+          "pron": "TOLerens"
+        },
+        {
+          "id": "honesty",
+          "en": "honesty",
+          "cs": "upřímnost, poctivost",
+          "sentenceEn": "Honesty is important in a friendship.",
+          "sentenceCs": "V přátelství je upřímnost důležitá.",
+          "note": "h se nečte (O-nes-ti)",
+          "noteType": "pronunciation",
+          "pron": "ONisti"
+        },
+        {
+          "id": "believe-in",
+          "en": "believe in",
+          "cs": "věřit v, důvěřovat",
+          "sentenceEn": "I believe in giving people a second chance.",
+          "sentenceCs": "Věřím v to, že lidem je třeba dát druhou šanci.",
+          "note": "believe in, neodděluje se: believe in God",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "biLÍV in"
+        },
+        {
+          "id": "look-up-to",
+          "en": "look up to",
+          "cs": "vzhlížet k, obdivovat",
+          "sentenceEn": "Children often look up to their teachers.",
+          "sentenceCs": "Děti často vzhlížejí ke svým učitelům.",
+          "note": "look up to, neodděluje se; protiklad look down on",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "luk AP tu"
+        },
+        {
+          "id": "keep-a-promise",
+          "en": "keep a promise",
+          "cs": "dodržet slib",
+          "sentenceEn": "A good friend always keeps a promise.",
+          "sentenceCs": "Dobrý přítel vždycky dodrží slib.",
+          "note": "česky „dodržet slib“, anglicky keep (držet) a promise; opak break a promise",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "kíp e PROmis"
+        }
+      ]
+    },
+    {
+      "id": "t108",
+      "title": "Literatura a psaní",
+      "words": [
+        {
+          "id": "chapter",
+          "en": "chapter",
+          "cs": "kapitola",
+          "sentenceEn": "I finished the first chapter last night.",
+          "sentenceCs": "První kapitolu jsem dočetl včera večer.",
+          "note": "ČEP-te",
+          "noteType": "pronunciation",
+          "pron": "ČEPte"
+        },
+        {
+          "id": "publish",
+          "en": "publish",
+          "cs": "vydat, publikovat",
+          "sentenceEn": "The book was published in 1998.",
+          "sentenceCs": "Kniha byla vydána v roce 1998.",
+          "note": "",
+          "noteType": "",
+          "pron": "PAbliš"
+        },
+        {
+          "id": "draft",
+          "en": "draft",
+          "cs": "koncept, návrh",
+          "sentenceEn": "Send me the first draft of your essay.",
+          "sentenceCs": "Pošli mi první verzi svého eseje.",
+          "note": "draft je i sloveso: draft a letter = napsat koncept dopisu",
+          "noteType": "grammar",
+          "pron": "dráft"
+        },
+        {
+          "id": "fiction",
+          "en": "fiction",
+          "cs": "beletrie, fikce",
+          "sentenceEn": "She prefers fiction to non-fiction.",
+          "sentenceCs": "Beletrii má raději než literaturu faktu.",
+          "note": "nepočitatelné; protiklad non-fiction",
+          "noteType": "grammar",
+          "pron": "FIKšn"
+        },
+        {
+          "id": "bestseller",
+          "en": "bestseller",
+          "cs": "bestseller",
+          "sentenceEn": "His first book became a bestseller.",
+          "sentenceCs": "Jeho první kniha se stala bestsellerem.",
+          "note": "",
+          "noteType": "",
+          "pron": "bestSELe"
+        },
+        {
+          "id": "come-across",
+          "en": "come across",
+          "cs": "narazit na, náhodou najít",
+          "sentenceEn": "I came across an old photo in a book.",
+          "sentenceCs": "V jedné knize jsem narazil na starou fotku.",
+          "note": "come across, neodděluje se: come across something; minulý čas came across",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "kam eKROS"
+        },
+        {
+          "id": "sum-up",
+          "en": "sum up",
+          "cs": "shrnout",
+          "sentenceEn": "Can you sum up the story in two sentences?",
+          "sentenceCs": "Dokážeš příběh shrnout ve dvou větách?",
+          "note": "sum up, odděluje se: sum the story up; minulý čas summed up",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "sam AP"
+        },
+        {
+          "id": "poet",
+          "en": "poet",
+          "cs": "básník",
+          "sentenceEn": "The poet read his work aloud.",
+          "sentenceCs": "Básník četl své dílo nahlas.",
+          "note": "POU-it",
+          "noteType": "pronunciation",
+          "pron": "POUit"
+        },
+        {
+          "id": "genre",
+          "en": "genre",
+          "cs": "žánr",
+          "sentenceEn": "What is your favourite genre of film?",
+          "sentenceCs": "Jaký je tvůj oblíbený filmový žánr?",
+          "note": "ŽON-re, g se čte „ž“",
+          "noteType": "pronunciation",
+          "pron": "ŽONre"
+        },
+        {
+          "id": "narrator",
+          "en": "narrator",
+          "cs": "vypravěč",
+          "sentenceEn": "The narrator is a young girl.",
+          "sentenceCs": "Vypravěčem je mladá dívka.",
+          "note": "ne-REJ-te",
+          "noteType": "pronunciation",
+          "pron": "neREJTe"
+        },
+        {
+          "id": "biography",
+          "en": "biography",
+          "cs": "životopis, biografie",
+          "sentenceEn": "I read a biography of Winston Churchill.",
+          "sentenceCs": "Přečetl jsem životopis Winstona Churchilla.",
+          "note": "biography = životopisná kniha o osobě (životopis do práce je CV)",
+          "noteType": "falseFriend",
+          "pron": "bajOGrefi"
+        },
+        {
+          "id": "keep-a-diary",
+          "en": "keep a diary",
+          "cs": "psát si deník",
+          "sentenceEn": "She keeps a diary every day.",
+          "sentenceCs": "Každý den si píše deník.",
+          "note": "česky „psát si deník“, anglicky keep a diary (držet)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "kíp e DAJeri"
+        }
+      ]
+    },
+    {
+      "id": "t109",
+      "title": "Film a divadlo",
+      "words": [
+        {
+          "id": "script",
+          "en": "script",
+          "cs": "scénář",
+          "sentenceEn": "The script was written by a young author.",
+          "sentenceCs": "Scénář napsal mladý autor.",
+          "note": "",
+          "noteType": "",
+          "pron": "skript"
+        },
+        {
+          "id": "rehearsal",
+          "en": "rehearsal",
+          "cs": "zkouška (divadelní)",
+          "sentenceEn": "We have a rehearsal every Tuesday.",
+          "sentenceCs": "Zkoušku máme každé úterý.",
+          "note": "",
+          "noteType": "",
+          "pron": "riHÉsl"
+        },
+        {
+          "id": "dress-up",
+          "en": "dress up",
+          "cs": "oblékat se do kostýmu, vyparádit se",
+          "sentenceEn": "The children dressed up as pirates.",
+          "sentenceCs": "Děti se oblékly za piráty.",
+          "note": "dress up, neodděluje se: dress up as something; minulý čas dressed up",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "dres AP"
+        },
+        {
+          "id": "play-a-role",
+          "en": "play a role",
+          "cs": "hrát roli",
+          "sentenceEn": "He plays the role of a doctor.",
+          "sentenceCs": "Hraje roli lékaře.",
+          "note": "česky „hrát roli“, anglicky play a role (nebo play a part), ne act",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "plej e ROUL"
+        },
+        {
+          "id": "sell-out",
+          "en": "sell out",
+          "cs": "být vyprodaný",
+          "sentenceEn": "The concert sold out in one hour.",
+          "sentenceCs": "Koncert byl vyprodán za hodinu.",
+          "note": "sell out, neodděluje se; be sold out = být vyprodaný",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "sel AUT"
+        },
+        {
+          "id": "applause",
+          "en": "applause",
+          "cs": "potlesk",
+          "sentenceEn": "The applause lasted for several minutes.",
+          "sentenceCs": "Potlesk trval několik minut.",
+          "note": "nepočitatelné, bez -s; V: e-PLÓZ",
+          "noteType": "grammar",
+          "pron": "ePLÓZ"
+        },
+        {
+          "id": "backstage",
+          "en": "backstage",
+          "cs": "v zákulisí, zákulisí",
+          "sentenceEn": "The actors waited backstage.",
+          "sentenceCs": "Herci čekali v zákulisí.",
+          "note": "",
+          "noteType": "",
+          "pron": "bekSTEJDŽ"
+        },
+        {
+          "id": "premiere",
+          "en": "premiere",
+          "cs": "premiéra",
+          "sentenceEn": "The premiere of the film is in London.",
+          "sentenceCs": "Premiéra filmu je v Londýně.",
+          "note": "PRE-mi-e",
+          "noteType": "pronunciation",
+          "pron": "PREmie"
+        },
+        {
+          "id": "soundtrack",
+          "en": "soundtrack",
+          "cs": "filmová hudba",
+          "sentenceEn": "The soundtrack of the film is wonderful.",
+          "sentenceCs": "Hudba k filmu je nádherná.",
+          "note": "",
+          "noteType": "",
+          "pron": "SAUNDtrek"
+        },
+        {
+          "id": "audition",
+          "en": "audition",
+          "cs": "konkurz, přijímací zkouška (pro herce)",
+          "sentenceEn": "She has an audition for the school play.",
+          "sentenceCs": "Má konkurz na školní hru.",
+          "note": "Ó-DI-šn, přízvuk na druhé slabice",
+          "noteType": "pronunciation",
+          "pron": "óDIŠn"
+        },
+        {
+          "id": "spotlight",
+          "en": "spotlight",
+          "cs": "reflektor, světlo reflektoru",
+          "sentenceEn": "The spotlight followed the singer across the stage.",
+          "sentenceCs": "Reflektor sledoval zpěvačku po jevišti.",
+          "note": "",
+          "noteType": "",
+          "pron": "SPOTlajt"
+        },
+        {
+          "id": "stunt",
+          "en": "stunt",
+          "cs": "kaskadérský kousek",
+          "sentenceEn": "The actor did all his own stunts.",
+          "sentenceCs": "Herec dělal všechny kaskadérské kousky sám.",
+          "note": "",
+          "noteType": "",
+          "pron": "stant"
+        }
+      ]
+    },
+    {
+      "id": "t110",
+      "title": "Reklama a marketing",
+      "words": [
+        {
+          "id": "slogan",
+          "en": "slogan",
+          "cs": "slogan, heslo",
+          "sentenceEn": "I like the slogan of that shop.",
+          "sentenceCs": "Líbí se mi slogan toho obchodu.",
+          "note": "",
+          "noteType": "",
+          "pron": "SLOUgen"
+        },
+        {
+          "id": "logo",
+          "en": "logo",
+          "cs": "logo",
+          "sentenceEn": "The logo is a small red apple.",
+          "sentenceCs": "Logo je malé červené jablko.",
+          "note": "LOU-gou",
+          "noteType": "pronunciation",
+          "pron": "LOUgou"
+        },
+        {
+          "id": "commercial",
+          "en": "commercial",
+          "cs": "reklama (v televizi)",
+          "sentenceEn": "There are too many commercials during the film.",
+          "sentenceCs": "Během filmu je příliš mnoho reklam.",
+          "note": "commercial jako podstatné jméno = televizní či rozhlasová reklama; přídavné jméno = obchodní",
+          "noteType": "falseFriend",
+          "pron": "keMÉšl"
+        },
+        {
+          "id": "promote",
+          "en": "promote",
+          "cs": "propagovat, podporovat prodej",
+          "sentenceEn": "They promote the product on social media.",
+          "sentenceCs": "Produkt propagují na sociálních sítích.",
+          "note": "promote = propagovat, ale i povýšit (v práci)",
+          "noteType": "falseFriend",
+          "pron": "preMOUT"
+        },
+        {
+          "id": "sample",
+          "en": "sample",
+          "cs": "vzorek",
+          "sentenceEn": "You can try a free sample in the shop.",
+          "sentenceCs": "V obchodě si můžeš vyzkoušet bezplatný vzorek.",
+          "note": "",
+          "noteType": "",
+          "pron": "SÁMpl"
+        },
+        {
+          "id": "competitor",
+          "en": "competitor",
+          "cs": "konkurent",
+          "sentenceEn": "Our main competitor lowered its prices.",
+          "sentenceCs": "Náš hlavní konkurent snížil ceny.",
+          "note": "",
+          "noteType": "",
+          "pron": "kemPEtite"
+        },
+        {
+          "id": "billboard",
+          "en": "billboard",
+          "cs": "reklamní tabule",
+          "sentenceEn": "There is a huge billboard by the motorway.",
+          "sentenceCs": "U dálnice stojí obrovská reklamní tabule.",
+          "note": "",
+          "noteType": "",
+          "pron": "BILbód"
+        },
+        {
+          "id": "catch-on",
+          "en": "catch on",
+          "cs": "uchytit se, stát se oblíbeným",
+          "sentenceEn": "The new game quickly caught on.",
+          "sentenceCs": "Nová hra se rychle uchytila.",
+          "note": "catch on, neodděluje se (nemá předmět); minulý čas caught on",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "keč ON"
+        },
+        {
+          "id": "stand-out",
+          "en": "stand out",
+          "cs": "vyčnívat, vynikat",
+          "sentenceEn": "Their advert really stands out.",
+          "sentenceCs": "Jejich reklama opravdu vyčnívá.",
+          "note": "stand out, neodděluje se; stand out from the crowd = vyčnívat z davu",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "stend AUT"
+        },
+        {
+          "id": "launch-a-product",
+          "en": "launch a product",
+          "cs": "uvést výrobek na trh",
+          "sentenceEn": "The company will launch a new product in May.",
+          "sentenceCs": "Firma uvede v květnu na trh nový výrobek.",
+          "note": "česky „uvést na trh“, anglicky launch a product",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "lónč e PRODakt"
+        },
+        {
+          "id": "consumer",
+          "en": "consumer",
+          "cs": "spotřebitel",
+          "sentenceEn": "Consumers want cheaper products.",
+          "sentenceCs": "Spotřebitelé chtějí levnější výrobky.",
+          "note": "ken-SJÚ-me",
+          "noteType": "pronunciation",
+          "pron": "kenSJÚme"
+        },
+        {
+          "id": "packaging",
+          "en": "packaging",
+          "cs": "obal, balení",
+          "sentenceEn": "The packaging is made from paper.",
+          "sentenceCs": "Obal je vyroben z papíru.",
+          "note": "nepočitatelné, bez -s",
+          "noteType": "grammar",
+          "pron": "PEKidžing"
+        }
+      ]
+    },
+    {
+      "id": "t111",
+      "title": "Dobrovolnictví a charita",
+      "words": [
+        {
+          "id": "volunteer",
+          "en": "volunteer",
+          "cs": "dobrovolník; dobrovolničit",
+          "sentenceEn": "She volunteers at the animal shelter.",
+          "sentenceCs": "Dobrovolničí v útulku pro zvířata.",
+          "note": "volunteer je podstatné jméno i sloveso; V: přízvuk na poslední slabice",
+          "noteType": "grammar",
+          "pron": "volenTÍe"
+        },
+        {
+          "id": "charity",
+          "en": "charity",
+          "cs": "charita, dobročinná organizace",
+          "sentenceEn": "The money goes to a children's charity.",
+          "sentenceCs": "Peníze jdou dětské charitě.",
+          "note": "charity shop = obchod s darovanými věcmi ve prospěch charity",
+          "noteType": "grammar",
+          "pron": "ČEReti"
+        },
+        {
+          "id": "donate",
+          "en": "donate",
+          "cs": "darovat, věnovat",
+          "sentenceEn": "He donated his old books to the library.",
+          "sentenceCs": "Své staré knihy věnoval knihovně.",
+          "note": "",
+          "noteType": "",
+          "pron": "douNEJT"
+        },
+        {
+          "id": "homeless",
+          "en": "homeless",
+          "cs": "bez domova; the homeless = bezdomovci",
+          "sentenceEn": "The homeless need warm clothes in winter.",
+          "sentenceCs": "Bezdomovci potřebují v zimě teplé oblečení.",
+          "note": "the homeless = bezdomovci (jako skupina, bez -s)",
+          "noteType": "grammar",
+          "pron": "HOUMles"
+        },
+        {
+          "id": "shelter",
+          "en": "shelter",
+          "cs": "útulek, přístřeší",
+          "sentenceEn": "The shelter gives food to families.",
+          "sentenceCs": "Útulek poskytuje rodinám jídlo.",
+          "note": "",
+          "noteType": "",
+          "pron": "ŠELte"
+        },
+        {
+          "id": "poverty",
+          "en": "poverty",
+          "cs": "chudoba",
+          "sentenceEn": "Many children grow up in poverty.",
+          "sentenceCs": "Mnoho dětí vyrůstá v chudobě.",
+          "note": "",
+          "noteType": "",
+          "pron": "POVeti"
+        },
+        {
+          "id": "community",
+          "en": "community",
+          "cs": "komunita, obec",
+          "sentenceEn": "The whole community came to help.",
+          "sentenceCs": "Přišla pomoct celá komunita.",
+          "note": "",
+          "noteType": "",
+          "pron": "keMJÚneti"
+        },
+        {
+          "id": "kindness",
+          "en": "kindness",
+          "cs": "laskavost",
+          "sentenceEn": "Thank you for your kindness.",
+          "sentenceCs": "Děkuji za vaši laskavost.",
+          "note": "",
+          "noteType": "",
+          "pron": "KAJNDnes"
+        },
+        {
+          "id": "give-away",
+          "en": "give away",
+          "cs": "rozdat, darovat",
+          "sentenceEn": "They gave away all their old clothes.",
+          "sentenceCs": "Rozdali všechno staré oblečení.",
+          "note": "give away, odděluje se: give it away; minulý čas gave away",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "giv eWEJ"
+        },
+        {
+          "id": "help-out",
+          "en": "help out",
+          "cs": "vypomoci",
+          "sentenceEn": "Can you help out at the school fair?",
+          "sentenceCs": "Můžeš vypomoct na školním jarmarku?",
+          "note": "help out, neodděluje se; help someone out = pomoct někomu",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "help AUT"
+        },
+        {
+          "id": "raise-money",
+          "en": "raise money",
+          "cs": "vybrat peníze, získat finance",
+          "sentenceEn": "They raised money for a new hospital.",
+          "sentenceCs": "Vybrali peníze na novou nemocnici.",
+          "note": "česky „vybrat peníze“, anglicky raise money (zvednout); bez členu",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "rejz MAni"
+        },
+        {
+          "id": "fundraiser",
+          "en": "fundraiser",
+          "cs": "sbírka, benefiční akce",
+          "sentenceEn": "The school held a fundraiser for the hospital.",
+          "sentenceCs": "Škola uspořádala sbírku pro nemocnici.",
+          "note": "",
+          "noteType": "",
+          "pron": "FANDrejze"
+        }
+      ]
+    },
+    {
+      "id": "t112",
+      "title": "Migrace a identita",
+      "words": [
+        {
+          "id": "immigrant",
+          "en": "immigrant",
+          "cs": "přistěhovalec",
+          "sentenceEn": "Her grandparents were immigrants from Poland.",
+          "sentenceCs": "Její prarodiče byli přistěhovalci z Polska.",
+          "note": "immigrant = přistěhovalec do země, emigrant = vystěhovalec ze země",
+          "noteType": "grammar",
+          "pron": "IMigrent"
+        },
+        {
+          "id": "nationality",
+          "en": "nationality",
+          "cs": "národnost, státní příslušnost",
+          "sentenceEn": "What is your nationality?",
+          "sentenceCs": "Jaká je vaše státní příslušnost?",
+          "note": "nationality = státní příslušnost (např. britská), ne vždy národnost",
+          "noteType": "falseFriend",
+          "pron": "nešeNEleti"
+        },
+        {
+          "id": "border",
+          "en": "border",
+          "cs": "hranice (státní)",
+          "sentenceEn": "We crossed the border at night.",
+          "sentenceCs": "Překročili jsme hranici v noci.",
+          "note": "border = státní hranice, boundary = obecná hranice",
+          "noteType": "grammar",
+          "pron": "BÓde"
+        },
+        {
+          "id": "refugee",
+          "en": "refugee",
+          "cs": "uprchlík",
+          "sentenceEn": "The town welcomed refugees from the war.",
+          "sentenceCs": "Město přivítalo uprchlíky před válkou.",
+          "note": "přízvuk na poslední slabice (re-fju-DŽÍ)",
+          "noteType": "pronunciation",
+          "pron": "refjuDŽÍ"
+        },
+        {
+          "id": "identity",
+          "en": "identity",
+          "cs": "identita",
+          "sentenceEn": "Language is part of our identity.",
+          "sentenceCs": "Jazyk je součástí naší identity.",
+          "note": "aj-DEN-te-ti",
+          "noteType": "pronunciation",
+          "pron": "ajDENteti"
+        },
+        {
+          "id": "foreigner",
+          "en": "foreigner",
+          "cs": "cizinec",
+          "sentenceEn": "As a foreigner, she needed a visa.",
+          "sentenceCs": "Jako cizinka potřebovala vízum.",
+          "note": "FO-re-ne, g se nečte",
+          "noteType": "pronunciation",
+          "pron": "FOrene"
+        },
+        {
+          "id": "minority",
+          "en": "minority",
+          "cs": "menšina",
+          "sentenceEn": "They are a small minority in the town.",
+          "sentenceCs": "Ve městě jsou malou menšinou.",
+          "note": "opak majority = většina",
+          "noteType": "grammar",
+          "pron": "majNOReti"
+        },
+        {
+          "id": "native",
+          "en": "native",
+          "cs": "rodilý, původní",
+          "sentenceEn": "She is a native speaker of English.",
+          "sentenceCs": "Je rodilá mluvčí angličtiny.",
+          "note": "native speaker = rodilý mluvčí; V: NEJ-tiv",
+          "noteType": "grammar",
+          "pron": "NEJtiv"
+        },
+        {
+          "id": "settle-in",
+          "en": "settle in",
+          "cs": "zabydlet se",
+          "sentenceEn": "It took me a month to settle in.",
+          "sentenceCs": "Trvalo mi měsíc, než jsem se zabydlel.",
+          "note": "settle in, neodděluje se (nemá předmět); minulý čas settled in",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "SETl IN"
+        },
+        {
+          "id": "fit-in",
+          "en": "fit in",
+          "cs": "zapadnout mezi (koho)",
+          "sentenceEn": "He found it hard to fit in at his new school.",
+          "sentenceCs": "Ve škole mu dělalo potíže zapadnout.",
+          "note": "fit in, neodděluje se; fit in with = zapadnout k",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "fit IN"
+        },
+        {
+          "id": "make-a-living",
+          "en": "make a living",
+          "cs": "živit se, vydělávat na živobytí",
+          "sentenceEn": "How does he make a living?",
+          "sentenceCs": "Čím se živí?",
+          "note": "česky „živit se“, anglicky make a living (dělat živobytí)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "mejk e LIving"
+        },
+        {
+          "id": "newcomer",
+          "en": "newcomer",
+          "cs": "nově příchozí",
+          "sentenceEn": "As a newcomer, she did not know anyone.",
+          "sentenceCs": "Jako nově příchozí neznala nikoho.",
+          "note": "",
+          "noteType": "",
+          "pron": "NJÚkame"
+        }
+      ]
+    },
+    {
+      "id": "t113",
+      "title": "Profesní rozvoj a kariéra",
+      "words": [
+        {
+          "id": "internship",
+          "en": "internship",
+          "cs": "stáž",
+          "sentenceEn": "She did an internship at a design company.",
+          "sentenceCs": "Absolvovala stáž v designérské firmě.",
+          "note": "",
+          "noteType": "",
+          "pron": "INtenšip"
+        },
+        {
+          "id": "ambitious",
+          "en": "ambitious",
+          "cs": "ambiciózní, cílevědomý",
+          "sentenceEn": "He is a very ambitious young lawyer.",
+          "sentenceCs": "Je to velmi ambiciózní mladý právník.",
+          "note": "",
+          "noteType": "",
+          "pron": "emBIšes"
+        },
+        {
+          "id": "resign",
+          "en": "resign",
+          "cs": "vzdát se funkce, podat výpověď",
+          "sentenceEn": "The manager resigned last week.",
+          "sentenceCs": "Manažer minulý týden rezignoval.",
+          "note": "ri-ZAJN, g se nečte",
+          "noteType": "pronunciation",
+          "pron": "riZAJN"
+        },
+        {
+          "id": "apply-for",
+          "en": "apply for",
+          "cs": "ucházet se o, žádat o",
+          "sentenceEn": "I want to apply for that job.",
+          "sentenceCs": "Chci se ucházet o tu práci.",
+          "note": "apply for, neodděluje se: apply for a job",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "ePLAJ fó"
+        },
+        {
+          "id": "gain-experience",
+          "en": "gain experience",
+          "cs": "získat zkušenosti",
+          "sentenceEn": "Students can gain experience in a real office.",
+          "sentenceCs": "Studenti mohou získat zkušenosti v opravdové kanceláři.",
+          "note": "česky „získat zkušenosti“, anglicky gain experience; bez členu",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "gejn ikSPÍriens"
+        },
+        {
+          "id": "brush-up-on",
+          "en": "brush up on",
+          "cs": "oprášit, zlepšit si",
+          "sentenceEn": "I need to brush up on my German.",
+          "sentenceCs": "Musím si oprášit němčinu.",
+          "note": "brush up on, neodděluje se: brush up on your skills; minulý čas brushed up on",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "braš AP on"
+        },
+        {
+          "id": "profession",
+          "en": "profession",
+          "cs": "povolání, profese",
+          "sentenceEn": "Teaching is a rewarding profession.",
+          "sentenceCs": "Učitelství je vděčné povolání.",
+          "note": "pre-FE-šn",
+          "noteType": "pronunciation",
+          "pron": "preFEŠn"
+        },
+        {
+          "id": "vacancy",
+          "en": "vacancy",
+          "cs": "volné místo",
+          "sentenceEn": "The company has a vacancy for a designer.",
+          "sentenceCs": "Firma má volné místo pro designéra.",
+          "note": "",
+          "noteType": "",
+          "pron": "VEJkensi"
+        },
+        {
+          "id": "recruiter",
+          "en": "recruiter",
+          "cs": "náborář",
+          "sentenceEn": "A recruiter called me about the job.",
+          "sentenceCs": "Zavolal mi náborář kvůli té práci.",
+          "note": "",
+          "noteType": "",
+          "pron": "riKRÚte"
+        },
+        {
+          "id": "workshop",
+          "en": "workshop",
+          "cs": "dílna, workshop",
+          "sentenceEn": "I went to a workshop on public speaking.",
+          "sentenceCs": "Šel jsem na workshop o veřejném vystupování.",
+          "note": "",
+          "noteType": "",
+          "pron": "WÉKšop"
+        },
+        {
+          "id": "reference",
+          "en": "reference",
+          "cs": "reference, doporučení",
+          "sentenceEn": "My boss wrote me a good reference.",
+          "sentenceCs": "Šéf mi napsal dobré doporučení.",
+          "note": "reference v práci = doporučující dopis",
+          "noteType": "falseFriend",
+          "pron": "REfrens"
+        },
+        {
+          "id": "achievement",
+          "en": "achievement",
+          "cs": "úspěch, dosažený výsledek",
+          "sentenceEn": "Winning the prize was a great achievement.",
+          "sentenceCs": "Vyhrát cenu byl velký úspěch.",
+          "note": "",
+          "noteType": "",
+          "pron": "eČÍVment"
+        }
+      ]
+    },
+    {
+      "id": "t114",
+      "title": "Zdravotnictví a nemocnice",
+      "words": [
+        {
+          "id": "surgeon",
+          "en": "surgeon",
+          "cs": "chirurg",
+          "sentenceEn": "The surgeon explained the operation to us.",
+          "sentenceCs": "Chirurg nám vysvětlil operaci.",
+          "note": "SÉ-džn",
+          "noteType": "pronunciation",
+          "pron": "SÉdžen"
+        },
+        {
+          "id": "ward",
+          "en": "ward",
+          "cs": "oddělení (nemocnice)",
+          "sentenceEn": "She works on the children's ward.",
+          "sentenceCs": "Pracuje na dětském oddělení.",
+          "note": "wód",
+          "noteType": "pronunciation",
+          "pron": "wód"
+        },
+        {
+          "id": "treatment",
+          "en": "treatment",
+          "cs": "léčba, ošetření",
+          "sentenceEn": "The treatment takes about six weeks.",
+          "sentenceCs": "Léčba trvá asi šest týdnů.",
+          "note": "nepočitatelné, bez -s pro obecnou léčbu",
+          "noteType": "grammar",
+          "pron": "TRÍTment"
+        },
+        {
+          "id": "diagnosis",
+          "en": "diagnosis",
+          "cs": "diagnóza",
+          "sentenceEn": "The diagnosis was a surprise to everyone.",
+          "sentenceCs": "Diagnóza všechny překvapila.",
+          "note": "množné číslo diagnoses; V: daj-eg-NOU-sis",
+          "noteType": "grammar",
+          "pron": "dajegNOUsis"
+        },
+        {
+          "id": "recovery",
+          "en": "recovery",
+          "cs": "zotavení, uzdravení",
+          "sentenceEn": "The recovery after the operation was quick.",
+          "sentenceCs": "Zotavení po operaci bylo rychlé.",
+          "note": "",
+          "noteType": "",
+          "pron": "riKAvri"
+        },
+        {
+          "id": "surgery",
+          "en": "surgery",
+          "cs": "ordinace; chirurgie",
+          "sentenceEn": "I have an appointment at the surgery at nine.",
+          "sentenceCs": "V devět mám schůzku v ordinaci.",
+          "note": "britsky surgery je i ordinace praktického lékaře; operace je operation",
+          "noteType": "falseFriend",
+          "pron": "SÉdžeri"
+        },
+        {
+          "id": "get-over",
+          "en": "get over",
+          "cs": "vzpamatovat se z, uzdravit se z",
+          "sentenceEn": "It took her a month to get over the flu.",
+          "sentenceCs": "Trvalo jí měsíc, než se z chřipky vzpamatovala.",
+          "note": "get over, neodděluje se: get over an illness; minulý čas got over",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "get OUve"
+        },
+        {
+          "id": "pass-out",
+          "en": "pass out",
+          "cs": "omdlít",
+          "sentenceEn": "He passed out in the hot sun.",
+          "sentenceCs": "Na horkém slunci omdlel.",
+          "note": "pass out, neodděluje se (nemá předmět); minulý čas passed out",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "pás AUT"
+        },
+        {
+          "id": "make-an-appointment",
+          "en": "make an appointment",
+          "cs": "objednat se",
+          "sentenceEn": "I would like to make an appointment with Dr Brown.",
+          "sentenceCs": "Rád bych se objednal k doktoru Brownovi.",
+          "note": "česky „objednat se“, anglicky make an appointment (domluvit schůzku)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "mejk en ePOJNTment"
+        },
+        {
+          "id": "painkiller",
+          "en": "painkiller",
+          "cs": "lék proti bolesti",
+          "sentenceEn": "I took a painkiller for my headache.",
+          "sentenceCs": "Vzal jsem si lék proti bolesti hlavy.",
+          "note": "",
+          "noteType": "",
+          "pron": "PEJNkile"
+        },
+        {
+          "id": "vaccine",
+          "en": "vaccine",
+          "cs": "vakcína, očkovací látka",
+          "sentenceEn": "The vaccine protects against the flu.",
+          "sentenceCs": "Vakcína chrání proti chřipce.",
+          "note": "VAK-sín, cc se čte „ks“",
+          "noteType": "pronunciation",
+          "pron": "VEKsín"
+        },
+        {
+          "id": "wheelchair",
+          "en": "wheelchair",
+          "cs": "invalidní vozík",
+          "sentenceEn": "He uses a wheelchair to get around.",
+          "sentenceCs": "K pohybu používá invalidní vozík.",
+          "note": "",
+          "noteType": "",
+          "pron": "WÍLčee"
+        }
+      ]
+    },
+    {
+      "id": "t115",
+      "title": "Vesmír a nové technologie",
+      "words": [
+        {
+          "id": "gadget",
+          "en": "gadget",
+          "cs": "udělátko, technická hračka",
+          "sentenceEn": "He loves new gadgets.",
+          "sentenceCs": "Miluje nové technické vychytávky.",
+          "note": "",
+          "noteType": "",
+          "pron": "GEdžit"
+        },
+        {
+          "id": "satellite",
+          "en": "satellite",
+          "cs": "družice, satelit",
+          "sentenceEn": "The satellite sends photos of the Earth.",
+          "sentenceCs": "Družice posílá fotky Země.",
+          "note": "SE-te-lajt",
+          "noteType": "pronunciation",
+          "pron": "SEtelajt"
+        },
+        {
+          "id": "astronaut",
+          "en": "astronaut",
+          "cs": "astronaut",
+          "sentenceEn": "The astronaut spent six months in space.",
+          "sentenceCs": "Astronaut strávil ve vesmíru šest měsíců.",
+          "note": "",
+          "noteType": "",
+          "pron": "ESTrenót"
+        },
+        {
+          "id": "touchscreen",
+          "en": "touchscreen",
+          "cs": "dotykový displej",
+          "sentenceEn": "The touchscreen of my phone is broken.",
+          "sentenceCs": "Dotykový displej mého telefonu je rozbitý.",
+          "note": "",
+          "noteType": "",
+          "pron": "TAČskrín"
+        },
+        {
+          "id": "orbit",
+          "en": "orbit",
+          "cs": "oběžná dráha, obíhat",
+          "sentenceEn": "The moon is in orbit around the Earth.",
+          "sentenceCs": "Měsíc je na oběžné dráze kolem Země.",
+          "note": "in orbit = na oběžné dráze",
+          "noteType": "grammar",
+          "pron": "Óbit"
+        },
+        {
+          "id": "telescope",
+          "en": "telescope",
+          "cs": "dalekohled, teleskop",
+          "sentenceEn": "We looked at the stars through a telescope.",
+          "sentenceCs": "Dívali jsme se na hvězdy dalekohledem.",
+          "note": "",
+          "noteType": "",
+          "pron": "TELiskoup"
+        },
+        {
+          "id": "invention",
+          "en": "invention",
+          "cs": "vynález",
+          "sentenceEn": "The printing press was a great invention.",
+          "sentenceCs": "Knihtisk byl velký vynález.",
+          "note": "",
+          "noteType": "",
+          "pron": "inVENšn"
+        },
+        {
+          "id": "software",
+          "en": "software",
+          "cs": "software, programové vybavení",
+          "sentenceEn": "You need to update the software.",
+          "sentenceCs": "Musíš aktualizovat software.",
+          "note": "nepočitatelné (some software, ne softwares)",
+          "noteType": "grammar",
+          "pron": "SOFTwee"
+        },
+        {
+          "id": "gravity",
+          "en": "gravity",
+          "cs": "gravitace, tíže",
+          "sentenceEn": "There is no gravity in space.",
+          "sentenceCs": "Ve vesmíru není gravitace.",
+          "note": "",
+          "noteType": "",
+          "pron": "GREVeti"
+        },
+        {
+          "id": "figure-out",
+          "en": "figure out",
+          "cs": "přijít na, vyřešit",
+          "sentenceEn": "Engineers figured out how to fix the problem.",
+          "sentenceCs": "Inženýři přišli na to, jak problém opravit.",
+          "note": "figure out, odděluje se: figure it out; minulý čas figured out",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "FIGe AUT"
+        },
+        {
+          "id": "break-down",
+          "en": "break down",
+          "cs": "porouchat se",
+          "sentenceEn": "The robot broke down during the test.",
+          "sentenceCs": "Robot se během testu porouchal.",
+          "note": "break down, neodděluje se; minulý čas broke down",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "brejk DAUN"
+        },
+        {
+          "id": "lift-off",
+          "en": "lift off",
+          "cs": "odlepit se od země, odstartovat",
+          "sentenceEn": "The rocket lifted off at dawn.",
+          "sentenceCs": "Raketa odstartovala za úsvitu.",
+          "note": "lift off, neodděluje se; odpovídající podstatné jméno je lift-off",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "lift OF"
+        }
+      ]
+    },
+    {
+      "id": "t116",
+      "title": "Vztahy a rozchody",
+      "words": [
+        {
+          "id": "split-up",
+          "en": "split up",
+          "cs": "rozejít se",
+          "sentenceEn": "They split up after five years together.",
+          "sentenceCs": "Po pěti letech spolu se rozešli.",
+          "note": "split up, neodděluje se; minulý čas stejný (split up)",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "split AP"
+        },
+        {
+          "id": "dump",
+          "en": "dump",
+          "cs": "dát někomu kopačky",
+          "sentenceEn": "She dumped him by text message.",
+          "sentenceCs": "Dala mu kopačky přes zprávu.",
+          "note": "",
+          "noteType": "",
+          "pron": "damp"
+        },
+        {
+          "id": "ex",
+          "en": "ex",
+          "cs": "expartner, bývalý",
+          "sentenceEn": "I still see my ex at work.",
+          "sentenceCs": "Svého bývalého pořád vídám v práci.",
+          "note": "",
+          "noteType": "",
+          "pron": "eks"
+        },
+        {
+          "id": "get-engaged",
+          "en": "get engaged",
+          "cs": "zasnoubit se",
+          "sentenceEn": "They got engaged last summer.",
+          "sentenceCs": "Minulé léto se zasnoubili.",
+          "note": "česky „zasnoubit se“, anglicky get engaged (stát se zasnoubeným)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "get inGEJDŽD"
+        },
+        {
+          "id": "commitment",
+          "en": "commitment",
+          "cs": "závazek",
+          "sentenceEn": "He is afraid of commitment.",
+          "sentenceCs": "Bojí se závazku.",
+          "note": "ke-MIT-ment",
+          "noteType": "pronunciation",
+          "pron": "keMITment"
+        },
+        {
+          "id": "flirt",
+          "en": "flirt",
+          "cs": "flirtovat",
+          "sentenceEn": "He likes to flirt with everyone.",
+          "sentenceCs": "Rád flirtuje se všemi.",
+          "note": "",
+          "noteType": "",
+          "pron": "flÉt"
+        },
+        {
+          "id": "affection",
+          "en": "affection",
+          "cs": "náklonnost",
+          "sentenceEn": "She showed her affection with a hug.",
+          "sentenceCs": "Svou náklonnost ukázala objetím.",
+          "note": "e-FEK-šn",
+          "noteType": "pronunciation",
+          "pron": "eFEKšn"
+        },
+        {
+          "id": "betray",
+          "en": "betray",
+          "cs": "zradit",
+          "sentenceEn": "He betrayed my trust.",
+          "sentenceCs": "Zradil mou důvěru.",
+          "note": "",
+          "noteType": "",
+          "pron": "biTREJ"
+        },
+        {
+          "id": "cheat-on",
+          "en": "cheat on",
+          "cs": "podvádět partnera",
+          "sentenceEn": "He cheated on his girlfriend.",
+          "sentenceCs": "Podváděl svou přítelkyni.",
+          "note": "cheat on, neodděluje se; cheat on someone",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "čít ON"
+        },
+        {
+          "id": "soulmate",
+          "en": "soulmate",
+          "cs": "spřízněná duše",
+          "sentenceEn": "She thinks he is her soulmate.",
+          "sentenceCs": "Myslí si, že je její spřízněná duše.",
+          "note": "",
+          "noteType": "",
+          "pron": "SOULmejt"
+        },
+        {
+          "id": "bond",
+          "en": "bond",
+          "cs": "pouto",
+          "sentenceEn": "There is a strong bond between the twins.",
+          "sentenceCs": "Mezi dvojčaty je silné pouto.",
+          "note": "",
+          "noteType": "",
+          "pron": "bond"
+        },
+        {
+          "id": "mutual",
+          "en": "mutual",
+          "cs": "vzájemný",
+          "sentenceEn": "The feeling is mutual.",
+          "sentenceCs": "Ten pocit je vzájemný.",
+          "note": "MJU-čuel",
+          "noteType": "pronunciation",
+          "pron": "MJÚčuel"
+        }
+      ]
+    },
+    {
+      "id": "t117",
+      "title": "Rodina a výchova dětí",
+      "words": [
+        {
+          "id": "parenting",
+          "en": "parenting",
+          "cs": "výchova dětí, rodičovství",
+          "sentenceEn": "Good parenting takes patience.",
+          "sentenceCs": "Dobrá výchova dětí vyžaduje trpělivost.",
+          "note": "",
+          "noteType": "",
+          "pron": "PEErenting"
+        },
+        {
+          "id": "toddler",
+          "en": "toddler",
+          "cs": "batole",
+          "sentenceEn": "The toddler learned to walk last month.",
+          "sentenceCs": "Batole se minulý měsíc naučilo chodit.",
+          "note": "",
+          "noteType": "",
+          "pron": "TODle"
+        },
+        {
+          "id": "sibling",
+          "en": "sibling",
+          "cs": "sourozenec",
+          "sentenceEn": "I have no siblings, only cousins.",
+          "sentenceCs": "Nemám žádné sourozence, jen bratrance a sestřenice.",
+          "note": "obecné slovo pro bratra i sestru",
+          "noteType": "grammar",
+          "pron": "SIBling"
+        },
+        {
+          "id": "spoil",
+          "en": "spoil",
+          "cs": "rozmazlit",
+          "sentenceEn": "Grandparents often spoil their grandchildren.",
+          "sentenceCs": "Prarodiče často rozmazlují svá vnoučata.",
+          "note": "",
+          "noteType": "",
+          "pron": "spojl"
+        },
+        {
+          "id": "discipline",
+          "en": "discipline",
+          "cs": "kázeň",
+          "sentenceEn": "The school is known for strict discipline.",
+          "sentenceCs": "Škola je známá přísnou kázní.",
+          "note": "DI-sip-lin",
+          "noteType": "pronunciation",
+          "pron": "DISiplin"
+        },
+        {
+          "id": "tantrum",
+          "en": "tantrum",
+          "cs": "záchvat vzteku",
+          "sentenceEn": "The little boy had a tantrum in the shop.",
+          "sentenceCs": "Malý chlapec dostal v obchodě záchvat vzteku.",
+          "note": "",
+          "noteType": "",
+          "pron": "TENtrem"
+        },
+        {
+          "id": "babysitter",
+          "en": "babysitter",
+          "cs": "hlídací chůva, hlídač dětí",
+          "sentenceEn": "We asked a babysitter to stay with the kids.",
+          "sentenceCs": "Požádali jsme hlídací chůvu, aby zůstala s dětmi.",
+          "note": "",
+          "noteType": "",
+          "pron": "BEJbisite"
+        },
+        {
+          "id": "adopt",
+          "en": "adopt",
+          "cs": "adoptovat",
+          "sentenceEn": "They adopted a baby girl.",
+          "sentenceCs": "Adoptovali holčičku.",
+          "note": "",
+          "noteType": "",
+          "pron": "eDOPT"
+        },
+        {
+          "id": "grandchild",
+          "en": "grandchild",
+          "cs": "vnouče",
+          "sentenceEn": "She has five grandchildren.",
+          "sentenceCs": "Má pět vnoučat.",
+          "note": "množné číslo grandchildren",
+          "noteType": "grammar",
+          "pron": "GRENčajld"
+        },
+        {
+          "id": "take-after",
+          "en": "take after",
+          "cs": "po někom zdědit povahu",
+          "sentenceEn": "She takes after her mother.",
+          "sentenceCs": "Povahou je po matce.",
+          "note": "take after, neodděluje se; take after someone",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "tejk ÁFte"
+        },
+        {
+          "id": "get-along-with",
+          "en": "get along with",
+          "cs": "vycházet s někým",
+          "sentenceEn": "Do you get along with your brother?",
+          "sentenceCs": "Vycházíš se svým bratrem?",
+          "note": "get along with, neodděluje se",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "get eLONG wídh"
+        },
+        {
+          "id": "set-an-example",
+          "en": "set an example",
+          "cs": "jít příkladem",
+          "sentenceEn": "Parents should set a good example.",
+          "sentenceCs": "Rodiče by měli jít dobrým příkladem.",
+          "note": "česky „jít příkladem“, anglicky set an example (stanovit)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "set en igZÁMpl"
+        }
+      ]
+    },
+    {
+      "id": "t118",
+      "title": "Přátelství a společenský život",
+      "words": [
+        {
+          "id": "acquaintance",
+          "en": "acquaintance",
+          "cs": "známý",
+          "sentenceEn": "He is not a friend, just an acquaintance.",
+          "sentenceCs": "Není to přítel, jen známý.",
+          "note": "e-KVEJN-tns",
+          "noteType": "pronunciation",
+          "pron": "eKWEJNtns"
+        },
+        {
+          "id": "loyal",
+          "en": "loyal",
+          "cs": "loajální, věrný",
+          "sentenceEn": "A loyal friend never leaves you.",
+          "sentenceCs": "Věrný přítel tě nikdy neopustí.",
+          "note": "",
+          "noteType": "",
+          "pron": "LOjel"
+        },
+        {
+          "id": "gossip",
+          "en": "gossip",
+          "cs": "drby",
+          "sentenceEn": "I do not like office gossip.",
+          "sentenceCs": "Nemám rád kancelářské drby.",
+          "note": "nepočitatelné, bez množného čísla",
+          "noteType": "grammar",
+          "pron": "GOsip"
+        },
+        {
+          "id": "reliable",
+          "en": "reliable",
+          "cs": "spolehlivý",
+          "sentenceEn": "She is a reliable friend.",
+          "sentenceCs": "Je to spolehlivá kamarádka.",
+          "note": "",
+          "noteType": "",
+          "pron": "riLAJebl"
+        },
+        {
+          "id": "invite",
+          "en": "invite",
+          "cs": "pozvat",
+          "sentenceEn": "We invited them to dinner.",
+          "sentenceCs": "Pozvali jsme je na večeři.",
+          "note": "in-VAJT (podstatné jméno invitation už znáš)",
+          "noteType": "pronunciation",
+          "pron": "inVAJT"
+        },
+        {
+          "id": "reunion",
+          "en": "reunion",
+          "cs": "setkání po letech",
+          "sentenceEn": "We went to the school reunion.",
+          "sentenceCs": "Šli jsme na setkání spolužáků po letech.",
+          "note": "",
+          "noteType": "",
+          "pron": "rí-JÚnjen"
+        },
+        {
+          "id": "sociable",
+          "en": "sociable",
+          "cs": "společenský",
+          "sentenceEn": "He is a sociable person.",
+          "sentenceCs": "Je to společenský člověk.",
+          "note": "",
+          "noteType": "",
+          "pron": "SOUšebl"
+        },
+        {
+          "id": "introduce",
+          "en": "introduce",
+          "cs": "představit",
+          "sentenceEn": "Let me introduce my sister.",
+          "sentenceCs": "Dovol, abych ti představil svou sestru.",
+          "note": "introduce = představit někoho, ne „introdukovat“",
+          "noteType": "falseFriend",
+          "pron": "intreDJÚS"
+        },
+        {
+          "id": "companion",
+          "en": "companion",
+          "cs": "společník",
+          "sentenceEn": "The dog is her only companion.",
+          "sentenceCs": "Pes je její jediný společník.",
+          "note": "",
+          "noteType": "",
+          "pron": "kemPENjen"
+        },
+        {
+          "id": "catch-up",
+          "en": "catch up",
+          "cs": "popovídat si, dohnat novinky",
+          "sentenceEn": "Let us catch up over coffee.",
+          "sentenceCs": "Pojďme si popovídat u kávy.",
+          "note": "catch up, neodděluje se; catch up with someone",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "keč AP"
+        },
+        {
+          "id": "drop-by",
+          "en": "drop by",
+          "cs": "zastavit se",
+          "sentenceEn": "Drop by if you are near.",
+          "sentenceCs": "Zastav se, když budeš poblíž.",
+          "note": "drop by, neodděluje se",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "drop BAJ"
+        },
+        {
+          "id": "make-friends",
+          "en": "make friends",
+          "cs": "najít si přátele",
+          "sentenceEn": "It is easy to make friends at university.",
+          "sentenceCs": "Na univerzitě je snadné najít si přátele.",
+          "note": "česky „najít si přátele“, anglicky make friends (dělat)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "mejk FRENDZ"
+        }
+      ]
+    },
+    {
+      "id": "t119",
+      "title": "Pocity a nálady (nuance)",
+      "words": [
+        {
+          "id": "delighted",
+          "en": "delighted",
+          "cs": "nadšený, potěšený",
+          "sentenceEn": "We were delighted with the news.",
+          "sentenceCs": "Ze zprávy jsme byli nadšení.",
+          "note": "de-LAJ-tid",
+          "noteType": "pronunciation",
+          "pron": "diLAJtid"
+        },
+        {
+          "id": "furious",
+          "en": "furious",
+          "cs": "rozzuřený",
+          "sentenceEn": "She was furious about the delay.",
+          "sentenceCs": "Kvůli zpoždění byla rozzuřená.",
+          "note": "FJUR-i-es",
+          "noteType": "pronunciation",
+          "pron": "FJUEries"
+        },
+        {
+          "id": "disappointed",
+          "en": "disappointed",
+          "cs": "zklamaný",
+          "sentenceEn": "I was disappointed with the result.",
+          "sentenceCs": "Výsledek mě zklamal.",
+          "note": "",
+          "noteType": "",
+          "pron": "disePOJNTid"
+        },
+        {
+          "id": "relieved",
+          "en": "relieved",
+          "cs": "ulevilo se mi",
+          "sentenceEn": "She felt relieved when it was over.",
+          "sentenceCs": "Ulevilo se jí, když bylo po všem.",
+          "note": "",
+          "noteType": "",
+          "pron": "riLÍVD"
+        },
+        {
+          "id": "gloomy",
+          "en": "gloomy",
+          "cs": "ponurý",
+          "sentenceEn": "It was a gloomy, grey morning.",
+          "sentenceCs": "Bylo ponuré, šedé ráno.",
+          "note": "GLU-mi",
+          "noteType": "pronunciation",
+          "pron": "GLÚmi"
+        },
+        {
+          "id": "irritated",
+          "en": "irritated",
+          "cs": "podrážděný",
+          "sentenceEn": "He got irritated by the noise.",
+          "sentenceCs": "Hluk ho podráždil.",
+          "note": "",
+          "noteType": "",
+          "pron": "IRitejtid"
+        },
+        {
+          "id": "content",
+          "en": "content",
+          "cs": "spokojený",
+          "sentenceEn": "He seems content with his life.",
+          "sentenceCs": "Zdá se spokojený se svým životem.",
+          "note": "důraz na druhou slabiku (kon-TENT); podstatné jméno content = obsah se čte KON-tent",
+          "noteType": "pronunciation",
+          "pron": "kenTENT"
+        },
+        {
+          "id": "grateful",
+          "en": "grateful",
+          "cs": "vděčný",
+          "sentenceEn": "I am grateful for your help.",
+          "sentenceCs": "Jsem vděčný za tvou pomoc.",
+          "note": "",
+          "noteType": "",
+          "pron": "GREJTfl"
+        },
+        {
+          "id": "ashamed",
+          "en": "ashamed",
+          "cs": "zahanbený",
+          "sentenceEn": "She felt ashamed of her behaviour.",
+          "sentenceCs": "Styděla se za své chování.",
+          "note": "",
+          "noteType": "",
+          "pron": "eŠEJMD"
+        },
+        {
+          "id": "lose-your-temper",
+          "en": "lose your temper",
+          "cs": "vybouchnout vzteky",
+          "sentenceEn": "He lost his temper and shouted.",
+          "sentenceCs": "Vybouchl vzteky a začal křičet.",
+          "note": "česky „vybouchnout vzteky“, anglicky lose your temper (ztratit)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "lúz jo TEMpe"
+        },
+        {
+          "id": "get-on-your-nerves",
+          "en": "get on your nerves",
+          "cs": "lézt na nervy",
+          "sentenceEn": "His singing gets on my nerves.",
+          "sentenceCs": "Jeho zpěv mi leze na nervy.",
+          "note": "česky „lézt na nervy“, anglicky get on your nerves (ve množném čísle nerves)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "get on jo NÉVZ"
+        },
+        {
+          "id": "feel-down",
+          "en": "feel down",
+          "cs": "být skleslý",
+          "sentenceEn": "I have been feeling down lately.",
+          "sentenceCs": "V poslední době jsem skleslý.",
+          "note": "feel down (smutný, bez nálady), v češtině „být dole“",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "fíl DAUN"
+        }
+      ]
+    },
+    {
+      "id": "t120",
+      "title": "Povaha a chování",
+      "words": [
+        {
+          "id": "stubborn",
+          "en": "stubborn",
+          "cs": "tvrdohlavý",
+          "sentenceEn": "He is too stubborn to say sorry.",
+          "sentenceCs": "Je příliš tvrdohlavý na to, aby se omluvil.",
+          "note": "",
+          "noteType": "",
+          "pron": "STABen"
+        },
+        {
+          "id": "considerate",
+          "en": "considerate",
+          "cs": "ohleduplný",
+          "sentenceEn": "She is always considerate of others.",
+          "sentenceCs": "Je vždy ohleduplná k ostatním.",
+          "note": "",
+          "noteType": "",
+          "pron": "kenSIDerit"
+        },
+        {
+          "id": "arrogant",
+          "en": "arrogant",
+          "cs": "arogantní, domýšlivý",
+          "sentenceEn": "The manager seemed arrogant.",
+          "sentenceCs": "Šéf působil arogantně.",
+          "note": "",
+          "noteType": "",
+          "pron": "AREgent"
+        },
+        {
+          "id": "modest",
+          "en": "modest",
+          "cs": "skromný",
+          "sentenceEn": "He is modest about his success.",
+          "sentenceCs": "O svém úspěchu je skromný.",
+          "note": "",
+          "noteType": "",
+          "pron": "MODist"
+        },
+        {
+          "id": "reserved",
+          "en": "reserved",
+          "cs": "zdrženlivý",
+          "sentenceEn": "She is quiet and reserved.",
+          "sentenceCs": "Je tichá a zdrženlivá.",
+          "note": "reserved není „rezervovaný“ (to je booked), ale zdrženlivý",
+          "noteType": "falseFriend",
+          "pron": "riZÉVD"
+        },
+        {
+          "id": "outgoing",
+          "en": "outgoing",
+          "cs": "otevřený, společenský",
+          "sentenceEn": "Our new neighbour is very outgoing.",
+          "sentenceCs": "Náš nový soused je velmi otevřený.",
+          "note": "",
+          "noteType": "",
+          "pron": "AUTgouing"
+        },
+        {
+          "id": "impatient",
+          "en": "impatient",
+          "cs": "netrpělivý",
+          "sentenceEn": "Do not be so impatient.",
+          "sentenceCs": "Nebuď tak netrpělivý.",
+          "note": "",
+          "noteType": "",
+          "pron": "imPEJšnt"
+        },
+        {
+          "id": "sensible",
+          "en": "sensible",
+          "cs": "rozumný",
+          "sentenceEn": "It was a sensible decision.",
+          "sentenceCs": "Bylo to rozumné rozhodnutí.",
+          "note": "sensible není „senzibilní“ (to je sensitive)",
+          "noteType": "falseFriend",
+          "pron": "SENsebl"
+        },
+        {
+          "id": "sympathetic",
+          "en": "sympathetic",
+          "cs": "soucitný",
+          "sentenceEn": "She was very sympathetic about my problem.",
+          "sentenceCs": "S mým problémem měla velké pochopení.",
+          "note": "sympathetic = soucitný, ne „sympatický“ (to je nice, likeable)",
+          "noteType": "falseFriend",
+          "pron": "simpeTHETik"
+        },
+        {
+          "id": "make-an-effort",
+          "en": "make an effort",
+          "cs": "vynaložit úsilí",
+          "sentenceEn": "You should make an effort to learn their names.",
+          "sentenceCs": "Měl bys vynaložit úsilí a naučit se jejich jména.",
+          "note": "česky „vynaložit úsilí“, anglicky make an effort (udělat)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "mejk en EFet"
+        },
+        {
+          "id": "keep-your-word",
+          "en": "keep your word",
+          "cs": "dodržet slovo",
+          "sentenceEn": "He always keeps his word.",
+          "sentenceCs": "Vždy dodrží slovo.",
+          "note": "česky „dodržet slovo“, anglicky keep your word (držet)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "kíp jo WÉD"
+        },
+        {
+          "id": "show-off",
+          "en": "show off",
+          "cs": "předvádět se",
+          "sentenceEn": "He likes to show off his new car.",
+          "sentenceCs": "Rád se předvádí s novým autem.",
+          "note": "show off, odděluje se (show it off); jako podstatné jméno show-off",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "šou OF"
+        }
+      ]
+    },
+    {
+      "id": "t121",
+      "title": "Bydlení a stěhování",
+      "words": [
+        {
+          "id": "tenant",
+          "en": "tenant",
+          "cs": "nájemník",
+          "sentenceEn": "The tenant pays the rent every month.",
+          "sentenceCs": "Nájemník platí nájem každý měsíc.",
+          "note": "",
+          "noteType": "",
+          "pron": "TENent"
+        },
+        {
+          "id": "removals",
+          "en": "removals",
+          "cs": "stěhování",
+          "sentenceEn": "We hired a removals company.",
+          "sentenceCs": "Najali jsme stěhovací firmu.",
+          "note": "v tomto významu množné číslo",
+          "noteType": "grammar",
+          "pron": "riMÚVLZ"
+        },
+        {
+          "id": "furnished",
+          "en": "furnished",
+          "cs": "zařízený nábytkem",
+          "sentenceEn": "We rented a furnished flat.",
+          "sentenceCs": "Pronajali jsme si byt zařízený nábytkem.",
+          "note": "",
+          "noteType": "",
+          "pron": "FÉništ"
+        },
+        {
+          "id": "cramped",
+          "en": "cramped",
+          "cs": "stísněný",
+          "sentenceEn": "The room was small and cramped.",
+          "sentenceCs": "Pokoj byl malý a stísněný.",
+          "note": "",
+          "noteType": "",
+          "pron": "krempt"
+        },
+        {
+          "id": "spacious",
+          "en": "spacious",
+          "cs": "prostorný",
+          "sentenceEn": "They live in a spacious house.",
+          "sentenceCs": "Bydlí v prostorném domě.",
+          "note": "SPEJ-šes",
+          "noteType": "pronunciation",
+          "pron": "SPEJšes"
+        },
+        {
+          "id": "renovate",
+          "en": "renovate",
+          "cs": "renovovat",
+          "sentenceEn": "They are renovating the kitchen.",
+          "sentenceCs": "Renovují kuchyň.",
+          "note": "",
+          "noteType": "",
+          "pron": "RENevejt"
+        },
+        {
+          "id": "estate-agent",
+          "en": "estate agent",
+          "cs": "realitní makléř",
+          "sentenceEn": "The estate agent showed us three flats.",
+          "sentenceCs": "Realitní makléř nám ukázal tři byty.",
+          "note": "britsky estate agent, americky realtor",
+          "noteType": "grammar",
+          "pron": "iSTEJT ejdžent"
+        },
+        {
+          "id": "utilities",
+          "en": "utilities",
+          "cs": "energie a služby",
+          "sentenceEn": "The utilities are included in the rent.",
+          "sentenceCs": "Energie jsou v ceně nájmu.",
+          "note": "v tomto významu množné číslo",
+          "noteType": "grammar",
+          "pron": "jÚTIletiz"
+        },
+        {
+          "id": "relocate",
+          "en": "relocate",
+          "cs": "přestěhovat se",
+          "sentenceEn": "The company relocated to Manchester.",
+          "sentenceCs": "Firma se přestěhovala do Manchesteru.",
+          "note": "",
+          "noteType": "",
+          "pron": "rílouKEJT"
+        },
+        {
+          "id": "move-out",
+          "en": "move out",
+          "cs": "vystěhovat se",
+          "sentenceEn": "We must move out by Friday.",
+          "sentenceCs": "Musíme se vystěhovat do pátku.",
+          "note": "move out, neodděluje se",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "múv AUT"
+        },
+        {
+          "id": "pack-up",
+          "en": "pack up",
+          "cs": "sbalit",
+          "sentenceEn": "She packed up her things and left.",
+          "sentenceCs": "Sbalila si věci a odešla.",
+          "note": "pack up, odděluje se (pack the books up)",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "pek AP"
+        },
+        {
+          "id": "sign-a-lease",
+          "en": "sign a lease",
+          "cs": "podepsat nájemní smlouvu",
+          "sentenceEn": "We signed a lease for one year.",
+          "sentenceCs": "Podepsali jsme nájemní smlouvu na jeden rok.",
+          "note": "česky „podepsat smlouvu“, anglicky sign a lease (nájemní)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "sajn e LÍS"
+        }
+      ]
+    },
+    {
+      "id": "t122",
+      "title": "Sousedé a komunita",
+      "words": [
+        {
+          "id": "nuisance",
+          "en": "nuisance",
+          "cs": "obtěžování, otrava",
+          "sentenceEn": "The loud music is a real nuisance.",
+          "sentenceCs": "Hlasitá hudba je opravdová otrava.",
+          "note": "NJU-sns",
+          "noteType": "pronunciation",
+          "pron": "NJÚsns"
+        },
+        {
+          "id": "council",
+          "en": "council",
+          "cs": "obec, městská rada",
+          "sentenceEn": "The council repaired the road.",
+          "sentenceCs": "Obec opravila silnici.",
+          "note": "KAUN-sl",
+          "noteType": "pronunciation",
+          "pron": "KAUNsl"
+        },
+        {
+          "id": "residents",
+          "en": "residents",
+          "cs": "obyvatelé",
+          "sentenceEn": "Residents can park here for free.",
+          "sentenceCs": "Obyvatelé tu mohou parkovat zdarma.",
+          "note": "",
+          "noteType": "",
+          "pron": "REzidents"
+        },
+        {
+          "id": "community-centre",
+          "en": "community centre",
+          "cs": "komunitní centrum",
+          "sentenceEn": "There is a yoga class at the community centre.",
+          "sentenceCs": "V komunitním centru je lekce jógy.",
+          "note": "britsky centre, americky center",
+          "noteType": "grammar",
+          "pron": "keMJÚneti SENte"
+        },
+        {
+          "id": "petition",
+          "en": "petition",
+          "cs": "petice",
+          "sentenceEn": "They signed a petition against the new road.",
+          "sentenceCs": "Podepsali petici proti nové silnici.",
+          "note": "",
+          "noteType": "",
+          "pron": "peTIšn"
+        },
+        {
+          "id": "neighbourly",
+          "en": "neighbourly",
+          "cs": "přátelský k sousedům",
+          "sentenceEn": "He is very neighbourly and often helps us.",
+          "sentenceCs": "Je ke sousedům velmi vstřícný a často nám pomáhá.",
+          "note": "",
+          "noteType": "",
+          "pron": "NEJbeli"
+        },
+        {
+          "id": "favour",
+          "en": "favour",
+          "cs": "laskavost, protislužba",
+          "sentenceEn": "Can you do me a favour?",
+          "sentenceCs": "Můžeš mi prokázat laskavost?",
+          "note": "britsky favour, americky favor",
+          "noteType": "grammar",
+          "pron": "FEJve"
+        },
+        {
+          "id": "litter",
+          "en": "litter",
+          "cs": "odpadky na ulici",
+          "sentenceEn": "There is a lot of litter in the park.",
+          "sentenceCs": "V parku je spousta odpadků.",
+          "note": "nepočitatelné",
+          "noteType": "grammar",
+          "pron": "LIte"
+        },
+        {
+          "id": "disturb",
+          "en": "disturb",
+          "cs": "rušit",
+          "sentenceEn": "Please do not disturb me.",
+          "sentenceCs": "Prosím, nerušte mě.",
+          "note": "",
+          "noteType": "",
+          "pron": "disTÉB"
+        },
+        {
+          "id": "keep-the-noise-down",
+          "en": "keep the noise down",
+          "cs": "ztišit hluk",
+          "sentenceEn": "Can you keep the noise down, please?",
+          "sentenceCs": "Můžete prosím ztišit hluk?",
+          "note": "česky „ztišit“, anglicky keep the noise down (udržovat dole)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "kíp dhe NOJZ DAUN"
+        },
+        {
+          "id": "look-out-for",
+          "en": "look out for",
+          "cs": "dávat pozor na, starat se o",
+          "sentenceEn": "Neighbours should look out for each other.",
+          "sentenceCs": "Sousedé by na sebe měli dávat pozor.",
+          "note": "look out for, neodděluje se; look out for someone",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "luk AUT fó"
+        },
+        {
+          "id": "get-involved-in",
+          "en": "get involved in",
+          "cs": "zapojit se do",
+          "sentenceEn": "I want to get involved in the local project.",
+          "sentenceCs": "Chci se zapojit do místního projektu.",
+          "note": "česky „zapojit se do“, anglicky get involved in",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "get inVOLVD in"
+        }
+      ]
+    },
+    {
+      "id": "t123",
+      "title": "Nakupování, služby a stížnosti",
+      "words": [
+        {
+          "id": "complain",
+          "en": "complain",
+          "cs": "stěžovat si",
+          "sentenceEn": "I want to complain about the service.",
+          "sentenceCs": "Chci si stěžovat na obsluhu.",
+          "note": "complain about + věc; podstatné jméno complaint už znáš",
+          "noteType": "grammar",
+          "pron": "kemPLEJN"
+        },
+        {
+          "id": "compensation",
+          "en": "compensation",
+          "cs": "odškodnění",
+          "sentenceEn": "The airline offered us compensation.",
+          "sentenceCs": "Letecká společnost nám nabídla odškodnění.",
+          "note": "compensation = odškodnění, ne „kompenzace“ ve smyslu vyrovnání",
+          "noteType": "falseFriend",
+          "pron": "kompenSEJšn"
+        },
+        {
+          "id": "warranty",
+          "en": "warranty",
+          "cs": "záruka",
+          "sentenceEn": "The washing machine has a two-year warranty.",
+          "sentenceCs": "Pračka má dvouletou záruku.",
+          "note": "",
+          "noteType": "",
+          "pron": "WOrenti"
+        },
+        {
+          "id": "overcharge",
+          "en": "overcharge",
+          "cs": "naúčtovat příliš mnoho",
+          "sentenceEn": "The shop overcharged me by five pounds.",
+          "sentenceCs": "Obchod mi naúčtoval o pět liber víc.",
+          "note": "",
+          "noteType": "",
+          "pron": "ouveČÁDŽ"
+        },
+        {
+          "id": "customer-service",
+          "en": "customer service",
+          "cs": "zákaznický servis",
+          "sentenceEn": "I called customer service three times.",
+          "sentenceCs": "Třikrát jsem volal na zákaznický servis.",
+          "note": "",
+          "noteType": "",
+          "pron": "KASteme SÉvis"
+        },
+        {
+          "id": "inconvenience",
+          "en": "inconvenience",
+          "cs": "nepříjemnost, potíž",
+          "sentenceEn": "We apologise for any inconvenience.",
+          "sentenceCs": "Omlouváme se za případné nepříjemnosti.",
+          "note": "in-ken-VI-ni-ens",
+          "noteType": "pronunciation",
+          "pron": "inkenVÍNjens"
+        },
+        {
+          "id": "delivery",
+          "en": "delivery",
+          "cs": "doručení",
+          "sentenceEn": "The delivery was two days late.",
+          "sentenceCs": "Doručení mělo dva dny zpoždění.",
+          "note": "",
+          "noteType": "",
+          "pron": "diLIveri"
+        },
+        {
+          "id": "subscription",
+          "en": "subscription",
+          "cs": "předplatné",
+          "sentenceEn": "I cancelled my magazine subscription.",
+          "sentenceCs": "Zrušil jsem si předplatné časopisu.",
+          "note": "",
+          "noteType": "",
+          "pron": "sebSKRIPšn"
+        },
+        {
+          "id": "cancel",
+          "en": "cancel",
+          "cs": "zrušit",
+          "sentenceEn": "Can I cancel my order?",
+          "sentenceCs": "Mohu zrušit objednávku?",
+          "note": "britsky cancelled, americky canceled",
+          "noteType": "grammar",
+          "pron": "KENsl"
+        },
+        {
+          "id": "file-a-complaint",
+          "en": "file a complaint",
+          "cs": "podat stížnost",
+          "sentenceEn": "She filed a complaint with the manager.",
+          "sentenceCs": "Podala stížnost u vedoucího.",
+          "note": "česky „podat stížnost“, anglicky file a complaint",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "fajl e kemPLEJNT"
+        },
+        {
+          "id": "send-back",
+          "en": "send back",
+          "cs": "poslat zpět",
+          "sentenceEn": "I sent the shoes back because they were too small.",
+          "sentenceCs": "Boty jsem poslal zpět, protože byly malé.",
+          "note": "send back, odděluje se (send them back)",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "send BEK"
+        },
+        {
+          "id": "sort-out",
+          "en": "sort out",
+          "cs": "vyřešit, zařídit",
+          "sentenceEn": "Can you sort out the problem for me?",
+          "sentenceCs": "Můžete mi ten problém vyřešit?",
+          "note": "sort out, odděluje se (sort it out)",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "sót AUT"
+        }
+      ]
+    },
+    {
+      "id": "t124",
+      "title": "Jídlo, vaření a stravovací návyky",
+      "words": [
+        {
+          "id": "simmer",
+          "en": "simmer",
+          "cs": "vařit na mírném ohni",
+          "sentenceEn": "Let the soup simmer for twenty minutes.",
+          "sentenceCs": "Nech polévku dvacet minut mírně vařit.",
+          "note": "",
+          "noteType": "",
+          "pron": "SIme"
+        },
+        {
+          "id": "chop",
+          "en": "chop",
+          "cs": "nasekat",
+          "sentenceEn": "Chop the onions finely.",
+          "sentenceCs": "Cibuli nadrobno nasekej.",
+          "note": "",
+          "noteType": "",
+          "pron": "čop"
+        },
+        {
+          "id": "stir",
+          "en": "stir",
+          "cs": "míchat",
+          "sentenceEn": "Stir the sauce slowly.",
+          "sentenceCs": "Omáčku pomalu míchej.",
+          "note": "",
+          "noteType": "",
+          "pron": "stÉ"
+        },
+        {
+          "id": "seasoning",
+          "en": "seasoning",
+          "cs": "koření, ochucení",
+          "sentenceEn": "Add a little seasoning to the soup.",
+          "sentenceCs": "Přidej do polévky trochu koření.",
+          "note": "nepočitatelné",
+          "noteType": "grammar",
+          "pron": "SÍznin"
+        },
+        {
+          "id": "leftovers",
+          "en": "leftovers",
+          "cs": "zbytky jídla",
+          "sentenceEn": "We ate the leftovers for lunch.",
+          "sentenceCs": "Zbytky jídla jsme snědli k obědu.",
+          "note": "vždy množné číslo",
+          "noteType": "grammar",
+          "pron": "LEFTouvez"
+        },
+        {
+          "id": "appetite",
+          "en": "appetite",
+          "cs": "chuť k jídlu",
+          "sentenceEn": "I have lost my appetite.",
+          "sentenceCs": "Ztratil jsem chuť k jídlu.",
+          "note": "A-pe-tajt",
+          "noteType": "pronunciation",
+          "pron": "EPetajt"
+        },
+        {
+          "id": "takeaway",
+          "en": "takeaway",
+          "cs": "jídlo s sebou",
+          "sentenceEn": "Shall we order a takeaway tonight?",
+          "sentenceCs": "Objednáme si dnes večer jídlo s sebou?",
+          "note": "britsky takeaway, americky takeout",
+          "noteType": "grammar",
+          "pron": "TEJKewej"
+        },
+        {
+          "id": "portion",
+          "en": "portion",
+          "cs": "porce",
+          "sentenceEn": "The portions in this restaurant are huge.",
+          "sentenceCs": "Porce v téhle restauraci jsou obrovské.",
+          "note": "",
+          "noteType": "",
+          "pron": "PÓšn"
+        },
+        {
+          "id": "vegan",
+          "en": "vegan",
+          "cs": "vegan",
+          "sentenceEn": "My sister has been vegan for two years.",
+          "sentenceCs": "Moje sestra je dva roky vegan.",
+          "note": "VÍ-gn",
+          "noteType": "pronunciation",
+          "pron": "VÍgn"
+        },
+        {
+          "id": "cut-down-on",
+          "en": "cut down on",
+          "cs": "omezit",
+          "sentenceEn": "I am trying to cut down on sugar.",
+          "sentenceCs": "Snažím se omezit cukr.",
+          "note": "cut down on, neodděluje se; cut down on something",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "kat DAUN on"
+        },
+        {
+          "id": "skip-a-meal",
+          "en": "skip a meal",
+          "cs": "vynechat jídlo",
+          "sentenceEn": "You should not skip a meal.",
+          "sentenceCs": "Neměl bys vynechávat jídlo.",
+          "note": "česky „vynechat jídlo“, anglicky skip a meal (přeskočit)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "skip e MÍL"
+        },
+        {
+          "id": "grab-a-bite",
+          "en": "grab a bite",
+          "cs": "něco rychle sníst",
+          "sentenceEn": "Let us grab a bite before the film.",
+          "sentenceCs": "Pojďme si před filmem něco rychle dát.",
+          "note": "grab a bite = rychle něco sníst (neformální)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "greb e BAJT"
+        }
+      ]
+    },
+    {
+      "id": "t125",
+      "title": "Zdraví, zdravý životní styl a návyky",
+      "words": [
+        {
+          "id": "nutrition",
+          "en": "nutrition",
+          "cs": "výživa",
+          "sentenceEn": "Good nutrition is important for children.",
+          "sentenceCs": "Dobrá výživa je pro děti důležitá.",
+          "note": "",
+          "noteType": "",
+          "pron": "njúTRIšn"
+        },
+        {
+          "id": "addiction",
+          "en": "addiction",
+          "cs": "závislost",
+          "sentenceEn": "He is fighting an addiction to sweets.",
+          "sentenceCs": "Bojuje se závislostí na sladkém.",
+          "note": "",
+          "noteType": "",
+          "pron": "eDIKšn"
+        },
+        {
+          "id": "workout",
+          "en": "workout",
+          "cs": "cvičení, trénink",
+          "sentenceEn": "I do a short workout every morning.",
+          "sentenceCs": "Každé ráno si krátce zacvičím.",
+          "note": "",
+          "noteType": "",
+          "pron": "WÉKaut"
+        },
+        {
+          "id": "fitness",
+          "en": "fitness",
+          "cs": "kondice",
+          "sentenceEn": "Regular walking improves your fitness.",
+          "sentenceCs": "Pravidelná chůze zlepšuje kondici.",
+          "note": "",
+          "noteType": "",
+          "pron": "FITnes"
+        },
+        {
+          "id": "immune",
+          "en": "immune",
+          "cs": "imunní",
+          "sentenceEn": "Some people are immune to the virus.",
+          "sentenceCs": "Někteří lidé jsou vůči viru imunní.",
+          "note": "",
+          "noteType": "",
+          "pron": "iMJÚN"
+        },
+        {
+          "id": "obesity",
+          "en": "obesity",
+          "cs": "obezita",
+          "sentenceEn": "Obesity is a growing problem.",
+          "sentenceCs": "Obezita je rostoucí problém.",
+          "note": "",
+          "noteType": "",
+          "pron": "ouBÍseti"
+        },
+        {
+          "id": "stamina",
+          "en": "stamina",
+          "cs": "výdrž, vytrvalost",
+          "sentenceEn": "Marathon runners need great stamina.",
+          "sentenceCs": "Maratonci potřebují skvělou výdrž.",
+          "note": "",
+          "noteType": "",
+          "pron": "STEmine"
+        },
+        {
+          "id": "sedentary",
+          "en": "sedentary",
+          "cs": "sedavý",
+          "sentenceEn": "A sedentary job can harm your back.",
+          "sentenceCs": "Sedavé zaměstnání může škodit zádům.",
+          "note": "SE-den-tri",
+          "noteType": "pronunciation",
+          "pron": "SEdntri"
+        },
+        {
+          "id": "dehydrated",
+          "en": "dehydrated",
+          "cs": "dehydratovaný",
+          "sentenceEn": "You feel tired when you are dehydrated.",
+          "sentenceCs": "Když jsi dehydratovaný, cítíš se unavený.",
+          "note": "",
+          "noteType": "",
+          "pron": "díhajDREJTid"
+        },
+        {
+          "id": "cut-out",
+          "en": "cut out",
+          "cs": "vynechat z jídelníčku",
+          "sentenceEn": "I cut out sugar completely.",
+          "sentenceCs": "Úplně jsem vynechal cukr.",
+          "note": "cut out, odděluje se (cut it out)",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "kat AUT"
+        },
+        {
+          "id": "stay-in-shape",
+          "en": "stay in shape",
+          "cs": "udržovat se ve formě",
+          "sentenceEn": "He swims to stay in shape.",
+          "sentenceCs": "Plave, aby se udržel ve formě.",
+          "note": "česky „udržovat se ve formě“, anglicky stay in shape",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "stej in ŠEJP"
+        },
+        {
+          "id": "get-a-check-up",
+          "en": "get a check-up",
+          "cs": "jít na prohlídku",
+          "sentenceEn": "You should get a check-up once a year.",
+          "sentenceCs": "Měl bys jít na prohlídku jednou za rok.",
+          "note": "česky „jít na prohlídku“, anglicky get a check-up (dostat)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "get e ČEKap"
+        }
+      ]
+    },
+    {
+      "id": "t126",
+      "title": "Spánek a odpočinek",
+      "words": [
+        {
+          "id": "insomnia",
+          "en": "insomnia",
+          "cs": "nespavost",
+          "sentenceEn": "She suffers from insomnia.",
+          "sentenceCs": "Trpí nespavostí.",
+          "note": "in-SOM-ni-e",
+          "noteType": "pronunciation",
+          "pron": "inSOMnie"
+        },
+        {
+          "id": "nap",
+          "en": "nap",
+          "cs": "zdřímnutí",
+          "sentenceEn": "I had a short nap after lunch.",
+          "sentenceCs": "Po obědě jsem si krátce zdřímnul.",
+          "note": "",
+          "noteType": "",
+          "pron": "nep"
+        },
+        {
+          "id": "yawn",
+          "en": "yawn",
+          "cs": "zívat",
+          "sentenceEn": "He yawned during the lesson.",
+          "sentenceCs": "Při hodině zíval.",
+          "note": "",
+          "noteType": "",
+          "pron": "jón"
+        },
+        {
+          "id": "snore",
+          "en": "snore",
+          "cs": "chrápat",
+          "sentenceEn": "My husband snores every night.",
+          "sentenceCs": "Můj manžel chrápe každou noc.",
+          "note": "",
+          "noteType": "",
+          "pron": "snó"
+        },
+        {
+          "id": "drowsy",
+          "en": "drowsy",
+          "cs": "ospalý",
+          "sentenceEn": "The medicine made me drowsy.",
+          "sentenceCs": "Z léku jsem byl ospalý.",
+          "note": "",
+          "noteType": "",
+          "pron": "DRAUzi"
+        },
+        {
+          "id": "oversleep",
+          "en": "oversleep",
+          "cs": "zaspat",
+          "sentenceEn": "I overslept and missed the bus.",
+          "sentenceCs": "Zaspal jsem a ujel mi autobus.",
+          "note": "nepravidelné: oversleep, overslept, overslept",
+          "noteType": "grammar",
+          "pron": "ouveSLÍP"
+        },
+        {
+          "id": "nightmare",
+          "en": "nightmare",
+          "cs": "noční můra",
+          "sentenceEn": "I had a terrible nightmare.",
+          "sentenceCs": "Měl jsem strašnou noční můru.",
+          "note": "NAJT-mer",
+          "noteType": "pronunciation",
+          "pron": "NAJTmee"
+        },
+        {
+          "id": "refreshed",
+          "en": "refreshed",
+          "cs": "odpočatý",
+          "sentenceEn": "I woke up feeling refreshed.",
+          "sentenceCs": "Probudil jsem se odpočatý.",
+          "note": "",
+          "noteType": "",
+          "pron": "riFREŠT"
+        },
+        {
+          "id": "duvet",
+          "en": "duvet",
+          "cs": "peřina",
+          "sentenceEn": "I need a warmer duvet for winter.",
+          "sentenceCs": "Na zimu potřebuji teplejší peřinu.",
+          "note": "DU-vej; britsky duvet, americky comforter",
+          "noteType": "pronunciation",
+          "pron": "DÚvej"
+        },
+        {
+          "id": "doze-off",
+          "en": "doze off",
+          "cs": "usnout, zdřímnout si",
+          "sentenceEn": "Grandpa dozed off in his chair.",
+          "sentenceCs": "Dědeček si v křesle zdřímnul.",
+          "note": "doze off, neodděluje se",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "douz OF"
+        },
+        {
+          "id": "stay-up",
+          "en": "stay up",
+          "cs": "zůstat vzhůru",
+          "sentenceEn": "We stayed up late to watch the match.",
+          "sentenceCs": "Zůstali jsme dlouho vzhůru, abychom viděli zápas.",
+          "note": "stay up, neodděluje se; stay up late",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "stej AP"
+        },
+        {
+          "id": "fall-asleep",
+          "en": "fall asleep",
+          "cs": "usnout",
+          "sentenceEn": "I fell asleep on the sofa.",
+          "sentenceCs": "Usnul jsem na gauči.",
+          "note": "česky „usnout“, anglicky fall asleep (spadnout do spánku)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "fól eSLÍP"
+        }
+      ]
+    },
+    {
+      "id": "t127",
+      "title": "Sport a kondice",
+      "words": [
+        {
+          "id": "sprint",
+          "en": "sprint",
+          "cs": "sprint",
+          "sentenceEn": "He won the sprint easily.",
+          "sentenceCs": "Sprint snadno vyhrál.",
+          "note": "",
+          "noteType": "",
+          "pron": "sprint"
+        },
+        {
+          "id": "opponent",
+          "en": "opponent",
+          "cs": "soupeř",
+          "sentenceEn": "Our opponent was very strong.",
+          "sentenceCs": "Náš soupeř byl velmi silný.",
+          "note": "",
+          "noteType": "",
+          "pron": "ePOUnent"
+        },
+        {
+          "id": "defeat",
+          "en": "defeat",
+          "cs": "porazit",
+          "sentenceEn": "Our team defeated the champions.",
+          "sentenceCs": "Náš tým porazil mistry.",
+          "note": "de-FÍT",
+          "noteType": "pronunciation",
+          "pron": "diFÍT"
+        },
+        {
+          "id": "champion",
+          "en": "champion",
+          "cs": "mistr",
+          "sentenceEn": "She is the national champion.",
+          "sentenceCs": "Je národní mistryně.",
+          "note": "",
+          "noteType": "",
+          "pron": "ČEMpien"
+        },
+        {
+          "id": "penalty",
+          "en": "penalty",
+          "cs": "penalta",
+          "sentenceEn": "He missed the penalty.",
+          "sentenceCs": "Penaltu neproměnil.",
+          "note": "",
+          "noteType": "",
+          "pron": "PENlti"
+        },
+        {
+          "id": "injured",
+          "en": "injured",
+          "cs": "zraněný",
+          "sentenceEn": "Two players were injured in the match.",
+          "sentenceCs": "V zápase byli dva hráči zranění.",
+          "note": "",
+          "noteType": "",
+          "pron": "INdžed"
+        },
+        {
+          "id": "spectator",
+          "en": "spectator",
+          "cs": "divák",
+          "sentenceEn": "Thousands of spectators watched the race.",
+          "sentenceCs": "Závod sledovaly tisíce diváků.",
+          "note": "",
+          "noteType": "",
+          "pron": "spekTEJte"
+        },
+        {
+          "id": "supporter",
+          "en": "supporter",
+          "cs": "fanoušek, podporovatel",
+          "sentenceEn": "He is a loyal supporter of the club.",
+          "sentenceCs": "Je věrný fanoušek klubu.",
+          "note": "",
+          "noteType": "",
+          "pron": "sePÓte"
+        },
+        {
+          "id": "tackle",
+          "en": "tackle",
+          "cs": "zákrok, atakovat",
+          "sentenceEn": "He made a strong tackle.",
+          "sentenceCs": "Provedl tvrdý zákrok.",
+          "note": "",
+          "noteType": "",
+          "pron": "TEkl"
+        },
+        {
+          "id": "pull-a-muscle",
+          "en": "pull a muscle",
+          "cs": "natáhnout si sval",
+          "sentenceEn": "I pulled a muscle in my leg.",
+          "sentenceCs": "Natáhl jsem si sval v noze.",
+          "note": "česky „natáhnout si sval“, anglicky pull a muscle (zatáhnout)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "pul e MASl"
+        },
+        {
+          "id": "break-a-record",
+          "en": "break a record",
+          "cs": "překonat rekord",
+          "sentenceEn": "She broke the world record.",
+          "sentenceCs": "Překonala světový rekord.",
+          "note": "česky „překonat rekord“, anglicky break a record (rozbít)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "brejk e REkód"
+        },
+        {
+          "id": "cheer-on",
+          "en": "cheer on",
+          "cs": "fandit, povzbuzovat",
+          "sentenceEn": "Thousands of fans cheered the team on.",
+          "sentenceCs": "Tisíce fanoušků tým povzbuzovaly.",
+          "note": "cheer on, odděluje se (cheer them on)",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "číe ON"
+        }
+      ]
+    },
+    {
+      "id": "t128",
+      "title": "Cestování a nečekané situace",
+      "words": [
+        {
+          "id": "breakdown",
+          "en": "breakdown",
+          "cs": "porucha",
+          "sentenceEn": "We had a breakdown on the motorway.",
+          "sentenceCs": "Na dálnici jsme měli poruchu.",
+          "note": "podstatné jméno; sloveso je break down, minulý čas broke down",
+          "noteType": "grammar",
+          "pron": "BREJKdaun"
+        },
+        {
+          "id": "detour",
+          "en": "detour",
+          "cs": "objížďka",
+          "sentenceEn": "We took a detour through the mountains.",
+          "sentenceCs": "Jeli jsme objížďkou přes hory.",
+          "note": "DÍ-tuer",
+          "noteType": "pronunciation",
+          "pron": "DÍtue"
+        },
+        {
+          "id": "stranded",
+          "en": "stranded",
+          "cs": "uvízlý",
+          "sentenceEn": "We were stranded at the airport overnight.",
+          "sentenceCs": "Přes noc jsme uvízli na letišti.",
+          "note": "",
+          "noteType": "",
+          "pron": "STRENdid"
+        },
+        {
+          "id": "itinerary",
+          "en": "itinerary",
+          "cs": "itinerář, plán cesty",
+          "sentenceEn": "Our itinerary includes three cities.",
+          "sentenceCs": "Náš itinerář zahrnuje tři města.",
+          "note": "aj-TI-ne-re-ri",
+          "noteType": "pronunciation",
+          "pron": "ajTINereri"
+        },
+        {
+          "id": "misplace",
+          "en": "misplace",
+          "cs": "založit, zapomenout kam",
+          "sentenceEn": "I misplaced my passport.",
+          "sentenceCs": "Založil jsem někam pas.",
+          "note": "",
+          "noteType": "",
+          "pron": "misPLEJS"
+        },
+        {
+          "id": "stopover",
+          "en": "stopover",
+          "cs": "mezipřistání",
+          "sentenceEn": "We had a two-hour stopover in Dubai.",
+          "sentenceCs": "V Dubaji jsme měli dvouhodinové mezipřistání.",
+          "note": "",
+          "noteType": "",
+          "pron": "STOPouve"
+        },
+        {
+          "id": "booking",
+          "en": "booking",
+          "cs": "rezervace",
+          "sentenceEn": "I made a booking for the hotel.",
+          "sentenceCs": "Rezervoval jsem hotel.",
+          "note": "britsky booking; reservation už znáš",
+          "noteType": "grammar",
+          "pron": "BUking"
+        },
+        {
+          "id": "hitchhike",
+          "en": "hitchhike",
+          "cs": "stopovat",
+          "sentenceEn": "They hitchhiked across Spain.",
+          "sentenceCs": "Stopovali přes celé Španělsko.",
+          "note": "",
+          "noteType": "",
+          "pron": "HIČhajk"
+        },
+        {
+          "id": "overbooked",
+          "en": "overbooked",
+          "cs": "přeprodaný, přeplněný",
+          "sentenceEn": "Our flight was overbooked.",
+          "sentenceCs": "Náš let byl přeprodaný.",
+          "note": "",
+          "noteType": "",
+          "pron": "ouveBUKT"
+        },
+        {
+          "id": "miss-a-connection",
+          "en": "miss a connection",
+          "cs": "zmeškat přípoj",
+          "sentenceEn": "We missed our connection in Paris.",
+          "sentenceCs": "V Paříži jsme zmeškali přípoj.",
+          "note": "česky „zmeškat přípoj“, anglicky miss a connection",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "mis e keNEKšn"
+        },
+        {
+          "id": "run-late",
+          "en": "run late",
+          "cs": "mít zpoždění",
+          "sentenceEn": "I am running late, sorry.",
+          "sentenceCs": "Mám zpoždění, promiň.",
+          "note": "česky „mít zpoždění“, anglicky run late (běžet pozdě)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "ran LEJT"
+        },
+        {
+          "id": "turn-back",
+          "en": "turn back",
+          "cs": "vrátit se",
+          "sentenceEn": "We had to turn back because of the snow.",
+          "sentenceCs": "Kvůli sněhu jsme se museli vrátit.",
+          "note": "turn back, neodděluje se",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "tén BEK"
+        }
+      ]
+    },
+    {
+      "id": "t129",
+      "title": "Doprava a dojíždění",
+      "words": [
+        {
+          "id": "commute",
+          "en": "commute",
+          "cs": "dojíždět",
+          "sentenceEn": "I commute to work by train.",
+          "sentenceCs": "Do práce dojíždím vlakem.",
+          "note": "",
+          "noteType": "",
+          "pron": "keMJÚT"
+        },
+        {
+          "id": "commuter",
+          "en": "commuter",
+          "cs": "dojíždějící",
+          "sentenceEn": "The train was full of commuters.",
+          "sentenceCs": "Vlak byl plný dojíždějících.",
+          "note": "",
+          "noteType": "",
+          "pron": "keMJÚte"
+        },
+        {
+          "id": "rush-hour",
+          "en": "rush hour",
+          "cs": "dopravní špička",
+          "sentenceEn": "Avoid the rush hour if you can.",
+          "sentenceCs": "Dopravní špičce se vyhni, pokud můžeš.",
+          "note": "",
+          "noteType": "",
+          "pron": "RAŠ aue"
+        },
+        {
+          "id": "season-ticket",
+          "en": "season ticket",
+          "cs": "časová jízdenka",
+          "sentenceEn": "I bought a monthly season ticket.",
+          "sentenceCs": "Koupil jsem si měsíční časovou jízdenku.",
+          "note": "",
+          "noteType": "",
+          "pron": "SÍzn TIkit"
+        },
+        {
+          "id": "congestion",
+          "en": "congestion",
+          "cs": "dopravní zácpa",
+          "sentenceEn": "The new tax aims to reduce congestion.",
+          "sentenceCs": "Nový poplatek má omezit dopravní zácpy.",
+          "note": "ken-JES-čn",
+          "noteType": "pronunciation",
+          "pron": "kenDŽESčen"
+        },
+        {
+          "id": "pavement",
+          "en": "pavement",
+          "cs": "chodník",
+          "sentenceEn": "Do not park on the pavement.",
+          "sentenceCs": "Neparkuj na chodníku.",
+          "note": "britsky pavement, americky sidewalk",
+          "noteType": "grammar",
+          "pron": "PEJVment"
+        },
+        {
+          "id": "roadworks",
+          "en": "roadworks",
+          "cs": "práce na silnici",
+          "sentenceEn": "There are roadworks on the high street.",
+          "sentenceCs": "Na hlavní třídě jsou práce na silnici.",
+          "note": "vždy množné číslo",
+          "noteType": "grammar",
+          "pron": "ROUDwéks"
+        },
+        {
+          "id": "toll",
+          "en": "toll",
+          "cs": "mýtné",
+          "sentenceEn": "You have to pay a toll on this bridge.",
+          "sentenceCs": "Na tomto mostě se platí mýtné.",
+          "note": "",
+          "noteType": "",
+          "pron": "toul"
+        },
+        {
+          "id": "diversion",
+          "en": "diversion",
+          "cs": "objížďka",
+          "sentenceEn": "There is a diversion because of the accident.",
+          "sentenceCs": "Kvůli nehodě je tu objížďka.",
+          "note": "diversion je objížďka, ne „diverze“",
+          "noteType": "falseFriend",
+          "pron": "dajVÉšn"
+        },
+        {
+          "id": "miss-the-train",
+          "en": "miss the train",
+          "cs": "ujet vlak",
+          "sentenceEn": "I missed the train by one minute.",
+          "sentenceCs": "Vlak mi ujel o minutu.",
+          "note": "česky „ujel mi vlak“, anglicky miss the train (zmeškat)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "mis dhe TREJN"
+        },
+        {
+          "id": "get-stuck-in-traffic",
+          "en": "get stuck in traffic",
+          "cs": "uvíznout v dopravě",
+          "sentenceEn": "We got stuck in traffic for an hour.",
+          "sentenceCs": "Hodinu jsme uvízli v dopravě.",
+          "note": "get stuck = uvíznout; traffic je nepočitatelné",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "get STAK in TREfik"
+        },
+        {
+          "id": "pull-over",
+          "en": "pull over",
+          "cs": "zastavit u krajnice",
+          "sentenceEn": "The police told him to pull over.",
+          "sentenceCs": "Policie mu nařídila zastavit u krajnice.",
+          "note": "pull over, neodděluje se",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "pul OUve"
+        }
+      ]
+    },
+    {
+      "id": "t130",
+      "title": "Počasí a roční období (idiomy)",
+      "words": [
+        {
+          "id": "drizzle",
+          "en": "drizzle",
+          "cs": "mrholení",
+          "sentenceEn": "There was a light drizzle all morning.",
+          "sentenceCs": "Celé dopoledne mrholilo.",
+          "note": "",
+          "noteType": "",
+          "pron": "DRIzl"
+        },
+        {
+          "id": "downpour",
+          "en": "downpour",
+          "cs": "liják",
+          "sentenceEn": "We were caught in a heavy downpour.",
+          "sentenceCs": "Zastihl nás prudký liják.",
+          "note": "",
+          "noteType": "",
+          "pron": "DAUNpó"
+        },
+        {
+          "id": "breeze",
+          "en": "breeze",
+          "cs": "vánek",
+          "sentenceEn": "A cool breeze came from the sea.",
+          "sentenceCs": "Od moře vál chladný vánek.",
+          "note": "",
+          "noteType": "",
+          "pron": "bríz"
+        },
+        {
+          "id": "humid",
+          "en": "humid",
+          "cs": "vlhký (o vzduchu)",
+          "sentenceEn": "It is hot and humid in July.",
+          "sentenceCs": "V červenci je horko a vlhko.",
+          "note": "HJU-mid",
+          "noteType": "pronunciation",
+          "pron": "HJÚmid"
+        },
+        {
+          "id": "overcast",
+          "en": "overcast",
+          "cs": "zataženo",
+          "sentenceEn": "The sky was overcast all day.",
+          "sentenceCs": "Celý den bylo zataženo.",
+          "note": "",
+          "noteType": "",
+          "pron": "OUvekást"
+        },
+        {
+          "id": "heatwave",
+          "en": "heatwave",
+          "cs": "vlna veder",
+          "sentenceEn": "The heatwave lasted a week.",
+          "sentenceCs": "Vlna veder trvala týden.",
+          "note": "",
+          "noteType": "",
+          "pron": "HÍTwejv"
+        },
+        {
+          "id": "frost",
+          "en": "frost",
+          "cs": "mráz, jinovatka",
+          "sentenceEn": "There was frost on the grass this morning.",
+          "sentenceCs": "Dnes ráno byl na trávě jinovatka.",
+          "note": "",
+          "noteType": "",
+          "pron": "frost"
+        },
+        {
+          "id": "under-the-weather",
+          "en": "under the weather",
+          "cs": "nemocný, mimo",
+          "sentenceEn": "I feel a bit under the weather today.",
+          "sentenceCs": "Dnes se necítím úplně ve své kůži.",
+          "note": "idiom: doslova „pod počasím“, znamená, že se necítíš dobře",
+          "noteType": "",
+          "pron": "ANde dhe WEdhe"
+        },
+        {
+          "id": "raining-cats-and-dogs",
+          "en": "raining cats and dogs",
+          "cs": "lít jako z konve",
+          "sentenceEn": "It was raining cats and dogs.",
+          "sentenceCs": "Lilo jako z konve.",
+          "note": "idiom: doslova „pršet kočky a psy“",
+          "noteType": "",
+          "pron": "REJNing kets en DOGZ"
+        },
+        {
+          "id": "brighten-up",
+          "en": "brighten up",
+          "cs": "vyjasnit se",
+          "sentenceEn": "The weather will brighten up in the afternoon.",
+          "sentenceCs": "Odpoledne se počasí vyjasní.",
+          "note": "brighten up, neodděluje se",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "BRAJTn AP"
+        },
+        {
+          "id": "wrap-up",
+          "en": "wrap up",
+          "cs": "teple se obléct",
+          "sentenceEn": "Wrap up warm, it is freezing outside.",
+          "sentenceCs": "Obleč se teple, venku mrzne.",
+          "note": "wrap up, neodděluje se; často wrap up warm",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "rep AP"
+        },
+        {
+          "id": "catch-a-cold",
+          "en": "catch a cold",
+          "cs": "nachladnout",
+          "sentenceEn": "I caught a cold last week.",
+          "sentenceCs": "Minulý týden jsem nachladl.",
+          "note": "česky „nachladnout“, anglicky catch a cold (chytit)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "keč e KOULD"
+        }
+      ]
+    },
+    {
+      "id": "t131",
+      "title": "Práce, kolegové a pracovní dny",
+      "words": [
+        {
+          "id": "workload",
+          "en": "workload",
+          "cs": "pracovní vytížení",
+          "sentenceEn": "My workload has doubled this year.",
+          "sentenceCs": "Moje pracovní vytížení se letos zdvojnásobilo.",
+          "note": "nepočitatelné, bez množného čísla",
+          "noteType": "grammar",
+          "pron": "WÉKloud"
+        },
+        {
+          "id": "coworker",
+          "en": "coworker",
+          "cs": "pracovní kolega",
+          "sentenceEn": "My coworker is on holiday this week.",
+          "sentenceCs": "Můj kolega má tento týden dovolenou.",
+          "note": "colleague je formálnější, coworker běžnější",
+          "noteType": "grammar",
+          "pron": "kouWÉke"
+        },
+        {
+          "id": "payslip",
+          "en": "payslip",
+          "cs": "výplatní páska",
+          "sentenceEn": "I need my last payslip for the bank.",
+          "sentenceCs": "Pro banku potřebuji poslední výplatní pásku.",
+          "note": "",
+          "noteType": "",
+          "pron": "PEJslip"
+        },
+        {
+          "id": "raise",
+          "en": "raise",
+          "cs": "přidání platu",
+          "sentenceEn": "She asked her boss for a raise.",
+          "sentenceCs": "Požádala šéfa o přidání platu.",
+          "note": "britsky častěji pay rise, americky raise",
+          "noteType": "grammar",
+          "pron": "rejz"
+        },
+        {
+          "id": "probation",
+          "en": "probation",
+          "cs": "zkušební doba",
+          "sentenceEn": "He is still on probation.",
+          "sentenceCs": "Je ještě ve zkušební době.",
+          "note": "pre-BEJ-šn",
+          "noteType": "pronunciation",
+          "pron": "preBEJšn"
+        },
+        {
+          "id": "redundant",
+          "en": "redundant",
+          "cs": "propuštěný z organizačních důvodů",
+          "sentenceEn": "He was made redundant last spring.",
+          "sentenceCs": "Loni na jaře dostal výpověď z organizačních důvodů.",
+          "note": "v práci znamená redundant „nadbytečný“, ne „redundantní“",
+          "noteType": "falseFriend",
+          "pron": "riDANdent"
+        },
+        {
+          "id": "freelance",
+          "en": "freelance",
+          "cs": "na volné noze",
+          "sentenceEn": "She works as a freelance designer.",
+          "sentenceCs": "Pracuje jako grafička na volné noze.",
+          "note": "",
+          "noteType": "",
+          "pron": "FRÍlans"
+        },
+        {
+          "id": "paperwork",
+          "en": "paperwork",
+          "cs": "papírování",
+          "sentenceEn": "There is a lot of paperwork in this job.",
+          "sentenceCs": "V téhle práci je spousta papírování.",
+          "note": "nepočitatelné",
+          "noteType": "grammar",
+          "pron": "PEJpeWÉK"
+        },
+        {
+          "id": "agenda",
+          "en": "agenda",
+          "cs": "program schůzky",
+          "sentenceEn": "Please send me the agenda before the meeting.",
+          "sentenceCs": "Pošli mi prosím program schůzky před jednáním.",
+          "note": "agenda je program jednání, ne „agenda“ ve smyslu úřadování",
+          "noteType": "falseFriend",
+          "pron": "eDŽENde"
+        },
+        {
+          "id": "hand-over",
+          "en": "hand over",
+          "cs": "předat",
+          "sentenceEn": "He handed over the project to his colleague.",
+          "sentenceCs": "Předal projekt kolegovi.",
+          "note": "hand over, odděluje se (hand it over)",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "hend OUve"
+        },
+        {
+          "id": "call-in-sick",
+          "en": "call in sick",
+          "cs": "zavolat, že jsem nemocný",
+          "sentenceEn": "She called in sick on Monday.",
+          "sentenceCs": "V pondělí zavolala, že je nemocná.",
+          "note": "česky „omluvit se z nemoci“, anglicky call in sick (zavolat)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "kól in SIK"
+        },
+        {
+          "id": "get-back-to",
+          "en": "get back to",
+          "cs": "ozvat se zpět",
+          "sentenceEn": "I will get back to you tomorrow.",
+          "sentenceCs": "Zítra se vám ozvu.",
+          "note": "get back to, neodděluje se; get back to someone",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "get BEK tu"
+        }
+      ]
+    },
+    {
+      "id": "t132",
+      "title": "Peníze v běžném životě (rozpočet, dluhy)",
+      "words": [
+        {
+          "id": "overspend",
+          "en": "overspend",
+          "cs": "utratit víc, než mám",
+          "sentenceEn": "We overspent on holiday.",
+          "sentenceCs": "Na dovolené jsme utratili víc, než jsme měli.",
+          "note": "",
+          "noteType": "",
+          "pron": "ouveSPEND"
+        },
+        {
+          "id": "instalment",
+          "en": "instalment",
+          "cs": "splátka",
+          "sentenceEn": "I pay the loan in monthly instalments.",
+          "sentenceCs": "Půjčku splácím v měsíčních splátkách.",
+          "note": "britsky instalment, americky installment; V: in-STOL-ment",
+          "noteType": "grammar",
+          "pron": "inSTÓLment"
+        },
+        {
+          "id": "interest-rate",
+          "en": "interest rate",
+          "cs": "úroková sazba",
+          "sentenceEn": "The bank raised the interest rate again.",
+          "sentenceCs": "Banka znovu zvýšila úrokovou sazbu.",
+          "note": "",
+          "noteType": "",
+          "pron": "INtrest REJT"
+        },
+        {
+          "id": "bankrupt",
+          "en": "bankrupt",
+          "cs": "v úpadku, zkrachovaný",
+          "sentenceEn": "The company went bankrupt last year.",
+          "sentenceCs": "Firma loni zkrachovala.",
+          "note": "",
+          "noteType": "",
+          "pron": "BENKrapt"
+        },
+        {
+          "id": "fee",
+          "en": "fee",
+          "cs": "poplatek",
+          "sentenceEn": "There is a small fee for cash withdrawals.",
+          "sentenceCs": "Za výběr hotovosti se platí malý poplatek.",
+          "note": "",
+          "noteType": "",
+          "pron": "fí"
+        },
+        {
+          "id": "cheque",
+          "en": "cheque",
+          "cs": "šek",
+          "sentenceEn": "I paid by cheque.",
+          "sentenceCs": "Zaplatil jsem šekem.",
+          "note": "britsky cheque, americky check",
+          "noteType": "grammar",
+          "pron": "čék"
+        },
+        {
+          "id": "expenses",
+          "en": "expenses",
+          "cs": "výdaje",
+          "sentenceEn": "Travel expenses are paid by the company.",
+          "sentenceCs": "Cestovní výdaje platí firma.",
+          "note": "v tomto významu množné číslo",
+          "noteType": "grammar",
+          "pron": "ikSPENsiz"
+        },
+        {
+          "id": "frugal",
+          "en": "frugal",
+          "cs": "šetrný",
+          "sentenceEn": "They lead a frugal life.",
+          "sentenceCs": "Žijí šetrným životem.",
+          "note": "FRÚ-gl",
+          "noteType": "pronunciation",
+          "pron": "FRÚgl"
+        },
+        {
+          "id": "overdue",
+          "en": "overdue",
+          "cs": "po splatnosti",
+          "sentenceEn": "The bill is two weeks overdue.",
+          "sentenceCs": "Účet je dva týdny po splatnosti.",
+          "note": "",
+          "noteType": "",
+          "pron": "ouveDJÚ"
+        },
+        {
+          "id": "stick-to-a-budget",
+          "en": "stick to a budget",
+          "cs": "držet se rozpočtu",
+          "sentenceEn": "It is hard to stick to a budget.",
+          "sentenceCs": "Je těžké držet se rozpočtu.",
+          "note": "česky „držet se rozpočtu“, anglicky stick to a budget (přilepit se)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "stik tu e BADžit"
+        },
+        {
+          "id": "chip-in",
+          "en": "chip in",
+          "cs": "přispět",
+          "sentenceEn": "We all chipped in for her present.",
+          "sentenceCs": "Všichni jsme se složili na její dárek.",
+          "note": "chip in, neodděluje se",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "čip IN"
+        },
+        {
+          "id": "get-into-debt",
+          "en": "get into debt",
+          "cs": "zadlužit se",
+          "sentenceEn": "Many students get into debt.",
+          "sentenceCs": "Mnoho studentů se zadluží.",
+          "note": "česky „zadlužit se“, anglicky get into debt (dostat se do dluhu)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "get INtu DET"
+        }
+      ]
+    },
+    {
+      "id": "t133",
+      "title": "Úřady a vyřizování",
+      "words": [
+        {
+          "id": "bureaucracy",
+          "en": "bureaucracy",
+          "cs": "byrokracie",
+          "sentenceEn": "There is too much bureaucracy in this country.",
+          "sentenceCs": "V téhle zemi je příliš mnoho byrokracie.",
+          "note": "bjue-RO-kre-si",
+          "noteType": "pronunciation",
+          "pron": "bjueROkresi"
+        },
+        {
+          "id": "permit",
+          "en": "permit",
+          "cs": "povolení",
+          "sentenceEn": "You need a permit to park here.",
+          "sentenceCs": "K parkování tady potřebuješ povolení.",
+          "note": "podstatné jméno PÉ-mit, sloveso permit = pe-MIT",
+          "noteType": "pronunciation",
+          "pron": "PÉmit"
+        },
+        {
+          "id": "official",
+          "en": "official",
+          "cs": "úředník",
+          "sentenceEn": "An official checked my documents.",
+          "sentenceCs": "Úředník zkontroloval moje doklady.",
+          "note": "jako přídavné jméno official = oficiální",
+          "noteType": "grammar",
+          "pron": "eFIšl"
+        },
+        {
+          "id": "licence",
+          "en": "licence",
+          "cs": "průkaz, povolení",
+          "sentenceEn": "I need to renew my driving licence.",
+          "sentenceCs": "Musím si obnovit řidičský průkaz.",
+          "note": "britsky licence (podstatné jméno), americky license",
+          "noteType": "grammar",
+          "pron": "LAJsns"
+        },
+        {
+          "id": "renew",
+          "en": "renew",
+          "cs": "obnovit",
+          "sentenceEn": "You must renew your passport before it expires.",
+          "sentenceCs": "Musíš si obnovit pas, než mu skončí platnost.",
+          "note": "",
+          "noteType": "",
+          "pron": "riNJÚ"
+        },
+        {
+          "id": "tax-return",
+          "en": "tax return",
+          "cs": "daňové přiznání",
+          "sentenceEn": "I filed my tax return online.",
+          "sentenceCs": "Daňové přiznání jsem podal online.",
+          "note": "",
+          "noteType": "",
+          "pron": "teks riTÉN"
+        },
+        {
+          "id": "proof",
+          "en": "proof",
+          "cs": "doklad, důkaz",
+          "sentenceEn": "Please bring proof of address.",
+          "sentenceCs": "Přines prosím doklad o bydlišti.",
+          "note": "nepočitatelné; sloveso prove už znáš",
+          "noteType": "grammar",
+          "pron": "prúf"
+        },
+        {
+          "id": "registration",
+          "en": "registration",
+          "cs": "registrace",
+          "sentenceEn": "Registration closes on Friday.",
+          "sentenceCs": "Registrace končí v pátek.",
+          "note": "",
+          "noteType": "",
+          "pron": "redžiSTREJšn"
+        },
+        {
+          "id": "benefits",
+          "en": "benefits",
+          "cs": "sociální dávky",
+          "sentenceEn": "She receives housing benefits.",
+          "sentenceCs": "Pobírá dávky na bydlení.",
+          "note": "v tomto významu množné číslo",
+          "noteType": "grammar",
+          "pron": "BENifits"
+        },
+        {
+          "id": "fill-out",
+          "en": "fill out",
+          "cs": "vyplnit",
+          "sentenceEn": "Please fill out this form.",
+          "sentenceCs": "Vyplňte prosím tento formulář.",
+          "note": "fill out, odděluje se (fill it out); britsky častěji fill in",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "fil AUT"
+        },
+        {
+          "id": "submit-an-application",
+          "en": "submit an application",
+          "cs": "podat žádost",
+          "sentenceEn": "I submitted my application on Monday.",
+          "sentenceCs": "Žádost jsem podal v pondělí.",
+          "note": "česky „podat žádost“, anglicky submit an application (odevzdat)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "sebMIT en epliKEJšn"
+        },
+        {
+          "id": "turn-down",
+          "en": "turn down",
+          "cs": "zamítnout, odmítnout",
+          "sentenceEn": "They turned down my request.",
+          "sentenceCs": "Moji žádost zamítli.",
+          "note": "turn down, odděluje se (turn it down)",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "tén DAUN"
+        }
+      ]
+    },
+    {
+      "id": "t134",
+      "title": "Škola, studium a učení",
+      "words": [
+        {
+          "id": "tuition",
+          "en": "tuition",
+          "cs": "výuka, školné",
+          "sentenceEn": "The tuition fees are very high.",
+          "sentenceCs": "Školné je velmi vysoké.",
+          "note": "tuition je výuka nebo školné, ne „tuition“ jako ladění",
+          "noteType": "falseFriend",
+          "pron": "tjúIšn"
+        },
+        {
+          "id": "dissertation",
+          "en": "dissertation",
+          "cs": "závěrečná práce",
+          "sentenceEn": "She is writing her dissertation on climate.",
+          "sentenceCs": "Píše závěrečnou práci o klimatu.",
+          "note": "di-se-TEJ-šn",
+          "noteType": "pronunciation",
+          "pron": "diseTEJšn"
+        },
+        {
+          "id": "plagiarism",
+          "en": "plagiarism",
+          "cs": "plagiátorství",
+          "sentenceEn": "Plagiarism is taken very seriously.",
+          "sentenceCs": "Plagiátorství se bere velmi vážně.",
+          "note": "PLEJ-dže-ri-zm",
+          "noteType": "pronunciation",
+          "pron": "PLEJdžerizm"
+        },
+        {
+          "id": "assignment",
+          "en": "assignment",
+          "cs": "úkol, zadání",
+          "sentenceEn": "The assignment is due on Friday.",
+          "sentenceCs": "Zadání je třeba odevzdat v pátek.",
+          "note": "",
+          "noteType": "",
+          "pron": "eSAJNment"
+        },
+        {
+          "id": "syllabus",
+          "en": "syllabus",
+          "cs": "osnova, sylabus",
+          "sentenceEn": "The syllabus is on the website.",
+          "sentenceCs": "Osnova je na webu.",
+          "note": "SI-le-bes",
+          "noteType": "pronunciation",
+          "pron": "SILebes"
+        },
+        {
+          "id": "seminar",
+          "en": "seminar",
+          "cs": "seminář",
+          "sentenceEn": "Attendance at the seminar is compulsory.",
+          "sentenceCs": "Účast na semináři je povinná.",
+          "note": "",
+          "noteType": "",
+          "pron": "SEmiNÁ"
+        },
+        {
+          "id": "graduate",
+          "en": "graduate",
+          "cs": "absolvovat, absolvent",
+          "sentenceEn": "She graduated in law last year.",
+          "sentenceCs": "Loni absolvovala práva.",
+          "note": "sloveso GRE-džu-ejt, podstatné jméno GRE-džu-et",
+          "noteType": "pronunciation",
+          "pron": "GREDžuejt"
+        },
+        {
+          "id": "attendance",
+          "en": "attendance",
+          "cs": "docházka",
+          "sentenceEn": "Attendance is checked every day.",
+          "sentenceCs": "Docházka se kontroluje každý den.",
+          "note": "",
+          "noteType": "",
+          "pron": "eTENdns"
+        },
+        {
+          "id": "textbook",
+          "en": "textbook",
+          "cs": "učebnice",
+          "sentenceEn": "We use a new textbook this year.",
+          "sentenceCs": "Letos používáme novou učebnici.",
+          "note": "",
+          "noteType": "",
+          "pron": "TEKSTbuk"
+        },
+        {
+          "id": "drop-out",
+          "en": "drop out",
+          "cs": "opustit školu",
+          "sentenceEn": "He dropped out of university after a year.",
+          "sentenceCs": "Po roce opustil univerzitu.",
+          "note": "drop out, neodděluje se; drop out of school",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "drop AUT"
+        },
+        {
+          "id": "pass-an-exam",
+          "en": "pass an exam",
+          "cs": "složit zkoušku",
+          "sentenceEn": "She passed the exam on her first try.",
+          "sentenceCs": "Zkoušku složila na první pokus.",
+          "note": "česky „složit zkoušku“, anglicky pass an exam; pass = uspět, ne „podat“",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "pás en igZEM"
+        },
+        {
+          "id": "cram-for",
+          "en": "cram for",
+          "cs": "bifflovat se na",
+          "sentenceEn": "He is cramming for his exams.",
+          "sentenceCs": "Biflí se na zkoušky.",
+          "note": "cram for, neodděluje se",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "krem fó"
+        }
+      ]
+    },
+    {
+      "id": "t135",
+      "title": "Technologie v každodenním životě",
+      "words": [
+        {
+          "id": "update",
+          "en": "update",
+          "cs": "aktualizace, aktualizovat",
+          "sentenceEn": "The phone needs a software update.",
+          "sentenceCs": "Telefon potřebuje aktualizaci softwaru.",
+          "note": "podstatné jméno AP-dejt, sloveso ap-DEJT",
+          "noteType": "pronunciation",
+          "pron": "APdejt"
+        },
+        {
+          "id": "glitch",
+          "en": "glitch",
+          "cs": "drobná závada",
+          "sentenceEn": "A small glitch stopped the video.",
+          "sentenceCs": "Drobná závada zastavila video.",
+          "note": "",
+          "noteType": "",
+          "pron": "glič"
+        },
+        {
+          "id": "storage",
+          "en": "storage",
+          "cs": "úložiště, místo",
+          "sentenceEn": "I have no storage left on my phone.",
+          "sentenceCs": "V telefonu mi nezbývá místo.",
+          "note": "nepočitatelné",
+          "noteType": "grammar",
+          "pron": "STÓridž"
+        },
+        {
+          "id": "streaming",
+          "en": "streaming",
+          "cs": "streamování",
+          "sentenceEn": "I use streaming instead of the radio.",
+          "sentenceCs": "Místo rádia používám streamování.",
+          "note": "",
+          "noteType": "",
+          "pron": "STRÍming"
+        },
+        {
+          "id": "autocorrect",
+          "en": "autocorrect",
+          "cs": "automatické opravy",
+          "sentenceEn": "Autocorrect changed my word again.",
+          "sentenceCs": "Automatické opravy mi zase změnily slovo.",
+          "note": "",
+          "noteType": "",
+          "pron": "ÓtoukeREKT"
+        },
+        {
+          "id": "bluetooth",
+          "en": "bluetooth",
+          "cs": "bluetooth",
+          "sentenceEn": "Connect the speaker by bluetooth.",
+          "sentenceCs": "Připoj reproduktor přes bluetooth.",
+          "note": "BLÚ-túth",
+          "noteType": "pronunciation",
+          "pron": "BLÚtúth"
+        },
+        {
+          "id": "tutorial",
+          "en": "tutorial",
+          "cs": "návod, výukové video",
+          "sentenceEn": "I watched a tutorial on how to edit photos.",
+          "sentenceCs": "Dívala jsem se na návod, jak upravovat fotky.",
+          "note": "tutorial je návod, ne „tutoriál“ jako učitel",
+          "noteType": "falseFriend",
+          "pron": "tjúTÓriel"
+        },
+        {
+          "id": "reboot",
+          "en": "reboot",
+          "cs": "restartovat",
+          "sentenceEn": "Try to reboot the computer.",
+          "sentenceCs": "Zkus počítač restartovat.",
+          "note": "",
+          "noteType": "",
+          "pron": "ríBÚT"
+        },
+        {
+          "id": "wifi",
+          "en": "wifi",
+          "cs": "wifi",
+          "sentenceEn": "Is there free wifi in the café?",
+          "sentenceCs": "Je v kavárně wifi zdarma?",
+          "note": "WAJ-faj",
+          "noteType": "pronunciation",
+          "pron": "WAJfaj"
+        },
+        {
+          "id": "plug-in",
+          "en": "plug in",
+          "cs": "zapojit do zásuvky",
+          "sentenceEn": "Plug in the charger, please.",
+          "sentenceCs": "Zapoj prosím nabíječku.",
+          "note": "plug in, odděluje se (plug it in)",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "plag IN"
+        },
+        {
+          "id": "switch-on",
+          "en": "switch on",
+          "cs": "zapnout",
+          "sentenceEn": "Switch on the light, please.",
+          "sentenceCs": "Zapni prosím světlo.",
+          "note": "switch on, odděluje se (switch it on)",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "swič ON"
+        },
+        {
+          "id": "go-offline",
+          "en": "go offline",
+          "cs": "odpojit se, být offline",
+          "sentenceEn": "I try to go offline in the evenings.",
+          "sentenceCs": "Večer se snažím odpojit od internetu.",
+          "note": "česky „být offline“, anglicky go offline (stát se)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "gou OFlajn"
+        }
+      ]
+    },
+    {
+      "id": "t136",
+      "title": "Sociální sítě a komunikace",
+      "words": [
+        {
+          "id": "comment",
+          "en": "comment",
+          "cs": "komentář",
+          "sentenceEn": "She wrote a nice comment under my photo.",
+          "sentenceCs": "Pod mou fotku napsala milý komentář.",
+          "note": "",
+          "noteType": "",
+          "pron": "KOment"
+        },
+        {
+          "id": "tag",
+          "en": "tag",
+          "cs": "označit",
+          "sentenceEn": "Please do not tag me in that photo.",
+          "sentenceCs": "Neoznačuj mě prosím na té fotce.",
+          "note": "",
+          "noteType": "",
+          "pron": "teg"
+        },
+        {
+          "id": "caption",
+          "en": "caption",
+          "cs": "popisek",
+          "sentenceEn": "He wrote a funny caption for the picture.",
+          "sentenceCs": "K obrázku napsal vtipný popisek.",
+          "note": "",
+          "noteType": "",
+          "pron": "KEPšn"
+        },
+        {
+          "id": "feed",
+          "en": "feed",
+          "cs": "zeď, kanál příspěvků",
+          "sentenceEn": "My feed is full of cat videos.",
+          "sentenceCs": "Moje zeď je plná videí s kočkami.",
+          "note": "",
+          "noteType": "",
+          "pron": "fíd"
+        },
+        {
+          "id": "spam",
+          "en": "spam",
+          "cs": "spam",
+          "sentenceEn": "I delete spam every day.",
+          "sentenceCs": "Spam mažu každý den.",
+          "note": "nepočitatelné",
+          "noteType": "grammar",
+          "pron": "spem"
+        },
+        {
+          "id": "troll",
+          "en": "troll",
+          "cs": "trol",
+          "sentenceEn": "Do not feed the trolls online.",
+          "sentenceCs": "Online trolům nedávej pozornost.",
+          "note": "",
+          "noteType": "",
+          "pron": "troul"
+        },
+        {
+          "id": "trending",
+          "en": "trending",
+          "cs": "populární, trendy",
+          "sentenceEn": "The song is trending right now.",
+          "sentenceCs": "Ta písnička je teď populární.",
+          "note": "",
+          "noteType": "",
+          "pron": "TRENding"
+        },
+        {
+          "id": "reply",
+          "en": "reply",
+          "cs": "odpovědět",
+          "sentenceEn": "I replied to her message at once.",
+          "sentenceCs": "Na její zprávu jsem hned odpověděl.",
+          "note": "reply to + zpráva nebo osoba",
+          "noteType": "grammar",
+          "pron": "riPLAJ"
+        },
+        {
+          "id": "unfollow",
+          "en": "unfollow",
+          "cs": "přestat sledovat",
+          "sentenceEn": "I unfollowed him because he posted too much.",
+          "sentenceCs": "Přestal jsem ho sledovat, protože psal příliš.",
+          "note": "",
+          "noteType": "",
+          "pron": "anFOlou"
+        },
+        {
+          "id": "post-a-comment",
+          "en": "post a comment",
+          "cs": "přidat komentář",
+          "sentenceEn": "Do not post a comment when you are angry.",
+          "sentenceCs": "Nepřidávej komentář, když jsi naštvaný.",
+          "note": "česky „přidat komentář“, anglicky post a comment (vyvěsit)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "poust e KOment"
+        },
+        {
+          "id": "leave-a-message",
+          "en": "leave a message",
+          "cs": "nechat vzkaz",
+          "sentenceEn": "Please leave a message after the tone.",
+          "sentenceCs": "Nechte prosím vzkaz po zaznění tónu.",
+          "note": "česky „nechat vzkaz“, anglicky leave a message",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "lív e MEsidž"
+        },
+        {
+          "id": "log-out",
+          "en": "log out",
+          "cs": "odhlásit se",
+          "sentenceEn": "Do not forget to log out on a shared computer.",
+          "sentenceCs": "Na sdíleném počítači se nezapomeň odhlásit.",
+          "note": "log out, neodděluje se; opak log in",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "log AUT"
+        }
+      ]
+    },
+    {
+      "id": "t137",
+      "title": "Zprávy, názory a diskuse",
+      "words": [
+        {
+          "id": "debate",
+          "en": "debate",
+          "cs": "debata",
+          "sentenceEn": "There was a heated debate about the new law.",
+          "sentenceCs": "O novém zákonu proběhla vášnivá debata.",
+          "note": "",
+          "noteType": "",
+          "pron": "diBEJT"
+        },
+        {
+          "id": "viewpoint",
+          "en": "viewpoint",
+          "cs": "stanovisko",
+          "sentenceEn": "Try to see it from his viewpoint.",
+          "sentenceCs": "Zkus se na to podívat z jeho hlediska.",
+          "note": "",
+          "noteType": "",
+          "pron": "VJÚpojnt"
+        },
+        {
+          "id": "controversial",
+          "en": "controversial",
+          "cs": "sporný",
+          "sentenceEn": "It is a controversial decision.",
+          "sentenceCs": "Je to sporné rozhodnutí.",
+          "note": "kon-tre-VÉ-šl",
+          "noteType": "pronunciation",
+          "pron": "kontreVÉšl"
+        },
+        {
+          "id": "bias",
+          "en": "bias",
+          "cs": "zaujatost",
+          "sentenceEn": "The report shows a clear bias.",
+          "sentenceCs": "Zpráva ukazuje zřetelnou zaujatost.",
+          "note": "BAJ-es",
+          "noteType": "pronunciation",
+          "pron": "BAJes"
+        },
+        {
+          "id": "rumour",
+          "en": "rumour",
+          "cs": "fáma",
+          "sentenceEn": "There is a rumour that the shop will close.",
+          "sentenceCs": "Říká se, že obchod zavřou.",
+          "note": "britsky rumour, americky rumor",
+          "noteType": "grammar",
+          "pron": "RÚme"
+        },
+        {
+          "id": "argue",
+          "en": "argue",
+          "cs": "hádat se, tvrdit",
+          "sentenceEn": "They argued about politics all evening.",
+          "sentenceCs": "Celý večer se hádali o politice.",
+          "note": "argue je hádat se i tvrdit, ne „argumentovat“",
+          "noteType": "falseFriend",
+          "pron": "ÁGJÚ"
+        },
+        {
+          "id": "convince",
+          "en": "convince",
+          "cs": "přesvědčit",
+          "sentenceEn": "She convinced me to try again.",
+          "sentenceCs": "Přesvědčila mě, abych to zkusil znovu.",
+          "note": "convince someone of something nebo to do something",
+          "noteType": "grammar",
+          "pron": "kenVINS"
+        },
+        {
+          "id": "disagree",
+          "en": "disagree",
+          "cs": "nesouhlasit",
+          "sentenceEn": "I disagree with you on that point.",
+          "sentenceCs": "V tom bodě s tebou nesouhlasím.",
+          "note": "",
+          "noteType": "",
+          "pron": "diseGRÍ"
+        },
+        {
+          "id": "objection",
+          "en": "objection",
+          "cs": "námitka",
+          "sentenceEn": "Does anyone have an objection?",
+          "sentenceCs": "Má někdo námitku?",
+          "note": "",
+          "noteType": "",
+          "pron": "ebDŽEKšn"
+        },
+        {
+          "id": "express-an-opinion",
+          "en": "express an opinion",
+          "cs": "vyjádřit názor",
+          "sentenceEn": "Everyone should be able to express an opinion.",
+          "sentenceCs": "Každý by měl mít možnost vyjádřit názor.",
+          "note": "česky „vyjádřit názor“, anglicky express an opinion",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "ikSPRES en ePINjen"
+        },
+        {
+          "id": "reach-an-agreement",
+          "en": "reach an agreement",
+          "cs": "dosáhnout dohody",
+          "sentenceEn": "After long talks they reached an agreement.",
+          "sentenceCs": "Po dlouhých jednáních dosáhli dohody.",
+          "note": "česky „dosáhnout dohody“, anglicky reach an agreement (dosáhnout)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "ríč en eGRÍment"
+        },
+        {
+          "id": "speak-up",
+          "en": "speak up",
+          "cs": "promluvit nahlas, ozvat se",
+          "sentenceEn": "Speak up if you disagree.",
+          "sentenceCs": "Ozvi se, jestli nesouhlasíš.",
+          "note": "speak up, neodděluje se",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "spík AP"
+        }
+      ]
+    },
+    {
+      "id": "t138",
+      "title": "Volný čas, koníčky a zábava",
+      "words": [
+        {
+          "id": "hobby",
+          "en": "hobby",
+          "cs": "koníček",
+          "sentenceEn": "Photography is my favourite hobby.",
+          "sentenceCs": "Fotografování je můj nejoblíbenější koníček.",
+          "note": "HO-bi",
+          "noteType": "pronunciation",
+          "pron": "HObi"
+        },
+        {
+          "id": "knitting",
+          "en": "knitting",
+          "cs": "pletení",
+          "sentenceEn": "Knitting helps her relax.",
+          "sentenceCs": "Pletení jí pomáhá odpočívat.",
+          "note": "k se nečte (NI-ting)",
+          "noteType": "pronunciation",
+          "pron": "NITing"
+        },
+        {
+          "id": "pottery",
+          "en": "pottery",
+          "cs": "keramika",
+          "sentenceEn": "We took a pottery class together.",
+          "sentenceCs": "Společně jsme chodili na kurz keramiky.",
+          "note": "",
+          "noteType": "",
+          "pron": "POteri"
+        },
+        {
+          "id": "board-game",
+          "en": "board game",
+          "cs": "společenská hra",
+          "sentenceEn": "We play a board game every Friday.",
+          "sentenceCs": "Každý pátek hrajeme společenskou hru.",
+          "note": "",
+          "noteType": "",
+          "pron": "BÓD gejm"
+        },
+        {
+          "id": "collect",
+          "en": "collect",
+          "cs": "sbírat",
+          "sentenceEn": "He collects old stamps.",
+          "sentenceCs": "Sbírá staré známky.",
+          "note": "",
+          "noteType": "",
+          "pron": "keLEKT"
+        },
+        {
+          "id": "amateur",
+          "en": "amateur",
+          "cs": "amatér",
+          "sentenceEn": "She is an amateur photographer.",
+          "sentenceCs": "Je to fotografka amatérka.",
+          "note": "A-me-te",
+          "noteType": "pronunciation",
+          "pron": "EMete"
+        },
+        {
+          "id": "fishing",
+          "en": "fishing",
+          "cs": "rybaření",
+          "sentenceEn": "My uncle goes fishing every weekend.",
+          "sentenceCs": "Strýc chodí na ryby každý víkend.",
+          "note": "go fishing, ne „dělat rybaření“",
+          "noteType": "grammar",
+          "pron": "FIŠing"
+        },
+        {
+          "id": "camping",
+          "en": "camping",
+          "cs": "kempování",
+          "sentenceEn": "We went camping in the mountains.",
+          "sentenceCs": "Jeli jsme kempovat do hor.",
+          "note": "go camping",
+          "noteType": "grammar",
+          "pron": "KEMping"
+        },
+        {
+          "id": "crafts",
+          "en": "crafts",
+          "cs": "rukodělné práce",
+          "sentenceEn": "She enjoys arts and crafts.",
+          "sentenceCs": "Baví ji výtvarné a rukodělné práce.",
+          "note": "v tomto významu množné číslo",
+          "noteType": "grammar",
+          "pron": "kráfts"
+        },
+        {
+          "id": "pass-the-time",
+          "en": "pass the time",
+          "cs": "krátit si čas",
+          "sentenceEn": "We played cards to pass the time.",
+          "sentenceCs": "Hráli jsme karty, abychom si krátili čas.",
+          "note": "česky „krátit si čas“, anglicky pass the time (ubíhat)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "pás dhe TAJM"
+        },
+        {
+          "id": "chill-out",
+          "en": "chill out",
+          "cs": "odpočinout si",
+          "sentenceEn": "I just want to chill out this weekend.",
+          "sentenceCs": "O víkendu si chci jen odpočinout.",
+          "note": "chill out, neodděluje se; neformální",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "číl AUT"
+        },
+        {
+          "id": "hang-around",
+          "en": "hang around",
+          "cs": "poflakovat se",
+          "sentenceEn": "The boys hang around the park after school.",
+          "sentenceCs": "Kluci se po škole poflakují v parku.",
+          "note": "hang around, neodděluje se",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "heng eRAUND"
+        }
+      ]
+    },
+    {
+      "id": "t139",
+      "title": "Film, hudba a knihy",
+      "words": [
+        {
+          "id": "screenplay",
+          "en": "screenplay",
+          "cs": "scénář",
+          "sentenceEn": "He wrote the screenplay for the film.",
+          "sentenceCs": "Napsal scénář k tomu filmu.",
+          "note": "",
+          "noteType": "",
+          "pron": "SKRÍNplej"
+        },
+        {
+          "id": "lyrics",
+          "en": "lyrics",
+          "cs": "text písně",
+          "sentenceEn": "I know all the lyrics by heart.",
+          "sentenceCs": "Znám celý text písně nazpaměť.",
+          "note": "vždy množné číslo",
+          "noteType": "grammar",
+          "pron": "LIriks"
+        },
+        {
+          "id": "chart",
+          "en": "chart",
+          "cs": "hitparáda",
+          "sentenceEn": "The song reached number one in the chart.",
+          "sentenceCs": "Píseň se dostala na první místo v hitparádě.",
+          "note": "v tomto významu the charts",
+          "noteType": "grammar",
+          "pron": "čát"
+        },
+        {
+          "id": "playlist",
+          "en": "playlist",
+          "cs": "seznam skladeb",
+          "sentenceEn": "I made a playlist for the road trip.",
+          "sentenceCs": "Udělal jsem seznam skladeb na cestu.",
+          "note": "",
+          "noteType": "",
+          "pron": "PLEJlist"
+        },
+        {
+          "id": "review",
+          "en": "review",
+          "cs": "recenze",
+          "sentenceEn": "The film got good reviews.",
+          "sentenceCs": "Film dostal dobré recenze.",
+          "note": "ri-VJÚ",
+          "noteType": "pronunciation",
+          "pron": "riVJÚ"
+        },
+        {
+          "id": "paperback",
+          "en": "paperback",
+          "cs": "brožovaná kniha",
+          "sentenceEn": "I prefer paperbacks to hardbacks.",
+          "sentenceCs": "Brožované knihy mám raději než vázané.",
+          "note": "",
+          "noteType": "",
+          "pron": "PEJpebek"
+        },
+        {
+          "id": "fantasy",
+          "en": "fantasy",
+          "cs": "fantasy",
+          "sentenceEn": "She reads a lot of fantasy.",
+          "sentenceCs": "Čte spoustu fantasy.",
+          "note": "FEN-te-si",
+          "noteType": "pronunciation",
+          "pron": "FENtesi"
+        },
+        {
+          "id": "audiobook",
+          "en": "audiobook",
+          "cs": "audiokniha",
+          "sentenceEn": "I listen to audiobooks on the train.",
+          "sentenceCs": "Ve vlaku poslouchám audioknihy.",
+          "note": "",
+          "noteType": "",
+          "pron": "ÓdiouBUK"
+        },
+        {
+          "id": "gig",
+          "en": "gig",
+          "cs": "koncert",
+          "sentenceEn": "We went to a gig on Saturday.",
+          "sentenceCs": "V sobotu jsme šli na koncert.",
+          "note": "neformální, hlavně o menším koncertu",
+          "noteType": "grammar",
+          "pron": "gig"
+        },
+        {
+          "id": "write-a-review",
+          "en": "write a review",
+          "cs": "napsat recenzi",
+          "sentenceEn": "She wrote a review of the new album.",
+          "sentenceCs": "Napsala recenzi na nové album.",
+          "note": "česky „napsat recenzi“, anglicky write a review",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "rajt e riVJÚ"
+        },
+        {
+          "id": "turn-up",
+          "en": "turn up",
+          "cs": "zesílit",
+          "sentenceEn": "Turn up the music, I like this song.",
+          "sentenceCs": "Zesil hudbu, tuhle písničku mám rád.",
+          "note": "turn up, odděluje se (turn it up); opak turn down",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "tén AP"
+        },
+        {
+          "id": "tune-in",
+          "en": "tune in",
+          "cs": "naladit",
+          "sentenceEn": "Millions of people tuned in to watch the final.",
+          "sentenceCs": "Miliony lidí naladily finále.",
+          "note": "tune in, neodděluje se; tune in to a channel",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "tjún IN"
+        }
+      ]
+    },
+    {
+      "id": "t140",
+      "title": "Svátky, tradice a oslavy",
+      "words": [
+        {
+          "id": "anniversary",
+          "en": "anniversary",
+          "cs": "výročí",
+          "sentenceEn": "It is our tenth wedding anniversary.",
+          "sentenceCs": "Je to naše desáté výročí svatby.",
+          "note": "e-ni-VÉ-se-ri",
+          "noteType": "pronunciation",
+          "pron": "eniVÉseri"
+        },
+        {
+          "id": "bride",
+          "en": "bride",
+          "cs": "nevěsta",
+          "sentenceEn": "The bride wore a long white dress.",
+          "sentenceCs": "Nevěsta měla dlouhé bílé šaty.",
+          "note": "",
+          "noteType": "",
+          "pron": "brajd"
+        },
+        {
+          "id": "groom",
+          "en": "groom",
+          "cs": "ženich",
+          "sentenceEn": "The groom was very nervous.",
+          "sentenceCs": "Ženich byl velmi nervózní.",
+          "note": "",
+          "noteType": "",
+          "pron": "grúm"
+        },
+        {
+          "id": "bonfire",
+          "en": "bonfire",
+          "cs": "táborák, oheň",
+          "sentenceEn": "We lit a bonfire on the beach.",
+          "sentenceCs": "Rozdělali jsme na pláži oheň.",
+          "note": "BON-faj-e",
+          "noteType": "pronunciation",
+          "pron": "BONfaje"
+        },
+        {
+          "id": "parade",
+          "en": "parade",
+          "cs": "průvod",
+          "sentenceEn": "The parade goes through the city centre.",
+          "sentenceCs": "Průvod prochází centrem města.",
+          "note": "",
+          "noteType": "",
+          "pron": "peREJD"
+        },
+        {
+          "id": "carol",
+          "en": "carol",
+          "cs": "koleda",
+          "sentenceEn": "Children sing carols at Christmas.",
+          "sentenceCs": "Děti o Vánocích zpívají koledy.",
+          "note": "",
+          "noteType": "",
+          "pron": "KErel"
+        },
+        {
+          "id": "feast",
+          "en": "feast",
+          "cs": "hostina",
+          "sentenceEn": "They prepared a big feast for the guests.",
+          "sentenceCs": "Pro hosty připravili velkou hostinu.",
+          "note": "",
+          "noteType": "",
+          "pron": "físt"
+        },
+        {
+          "id": "lantern",
+          "en": "lantern",
+          "cs": "lucerna",
+          "sentenceEn": "The children carried paper lanterns.",
+          "sentenceCs": "Děti nesly papírové lampiony.",
+          "note": "",
+          "noteType": "",
+          "pron": "LENten"
+        },
+        {
+          "id": "congratulate",
+          "en": "congratulate",
+          "cs": "blahopřát",
+          "sentenceEn": "We congratulated them on their wedding.",
+          "sentenceCs": "Poblahopřáli jsme jim ke svatbě.",
+          "note": "congratulate someone on something; přání congratulations už znáš",
+          "noteType": "grammar",
+          "pron": "kenGREčulejt"
+        },
+        {
+          "id": "throw-a-party",
+          "en": "throw a party",
+          "cs": "uspořádat večírek",
+          "sentenceEn": "They threw a party for her birthday.",
+          "sentenceCs": "Uspořádali pro ni narozeninový večírek.",
+          "note": "česky „uspořádat večírek“, anglicky throw a party (hodit)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "throu e PÁTI"
+        },
+        {
+          "id": "make-a-wish",
+          "en": "make a wish",
+          "cs": "pomyslet si přání",
+          "sentenceEn": "Close your eyes and make a wish.",
+          "sentenceCs": "Zavři oči a pomysli si přání.",
+          "note": "česky „pomyslet si přání“, anglicky make a wish (udělat)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "mejk e WIŠ"
+        },
+        {
+          "id": "show-up",
+          "en": "show up",
+          "cs": "objevit se, přijít",
+          "sentenceEn": "Only half of the guests showed up.",
+          "sentenceCs": "Přišla jen polovina hostů.",
+          "note": "show up, neodděluje se; neformální",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "šou AP"
+        }
+      ]
+    },
+    {
+      "id": "t141",
+      "title": "Příroda, zvířata a životní prostředí",
+      "words": [
+        {
+          "id": "wildlife",
+          "en": "wildlife",
+          "cs": "divoká zvěř, volně žijící zvířata",
+          "sentenceEn": "The island is famous for its wildlife.",
+          "sentenceCs": "Ostrov je známý svou přírodou a zvířaty.",
+          "note": "nepočitatelné",
+          "noteType": "grammar",
+          "pron": "WAJLDlajf"
+        },
+        {
+          "id": "endangered",
+          "en": "endangered",
+          "cs": "ohrožený",
+          "sentenceEn": "The tiger is an endangered species.",
+          "sentenceCs": "Tygr je ohrožený druh.",
+          "note": "in-DEJN-džed",
+          "noteType": "pronunciation",
+          "pron": "inDEJNdžed"
+        },
+        {
+          "id": "habitat",
+          "en": "habitat",
+          "cs": "přirozené prostředí",
+          "sentenceEn": "Forests are the habitat of many animals.",
+          "sentenceCs": "Lesy jsou přirozeným prostředím mnoha zvířat.",
+          "note": "",
+          "noteType": "",
+          "pron": "HEbitet"
+        },
+        {
+          "id": "species",
+          "en": "species",
+          "cs": "druh",
+          "sentenceEn": "There are many species of birds here.",
+          "sentenceCs": "Žije tu mnoho druhů ptáků.",
+          "note": "stejný tvar v jednotném i množném čísle; V: SPÍ-šíz",
+          "noteType": "grammar",
+          "pron": "SPÍšíz"
+        },
+        {
+          "id": "extinct",
+          "en": "extinct",
+          "cs": "vyhynulý",
+          "sentenceEn": "Dinosaurs became extinct millions of years ago.",
+          "sentenceCs": "Dinosauři vyhynuli před miliony let.",
+          "note": "",
+          "noteType": "",
+          "pron": "ikSTINKT"
+        },
+        {
+          "id": "landfill",
+          "en": "landfill",
+          "cs": "skládka",
+          "sentenceEn": "Most of our rubbish goes to landfill.",
+          "sentenceCs": "Většina našeho odpadu končí na skládce.",
+          "note": "",
+          "noteType": "",
+          "pron": "LENDfil"
+        },
+        {
+          "id": "emissions",
+          "en": "emissions",
+          "cs": "emise",
+          "sentenceEn": "We must cut carbon emissions.",
+          "sentenceCs": "Musíme snížit emise uhlíku.",
+          "note": "v tomto významu množné číslo",
+          "noteType": "grammar",
+          "pron": "iMIšnz"
+        },
+        {
+          "id": "predator",
+          "en": "predator",
+          "cs": "predátor, šelma",
+          "sentenceEn": "The wolf is a natural predator.",
+          "sentenceCs": "Vlk je přirozený predátor.",
+          "note": "",
+          "noteType": "",
+          "pron": "PREdete"
+        },
+        {
+          "id": "conservation",
+          "en": "conservation",
+          "cs": "ochrana přírody",
+          "sentenceEn": "She works in wildlife conservation.",
+          "sentenceCs": "Pracuje v ochraně přírody.",
+          "note": "",
+          "noteType": "",
+          "pron": "konseVEJšn"
+        },
+        {
+          "id": "raise-awareness",
+          "en": "raise awareness",
+          "cs": "zvýšit povědomí",
+          "sentenceEn": "The campaign raised awareness of plastic waste.",
+          "sentenceCs": "Kampaň zvýšila povědomí o plastovém odpadu.",
+          "note": "česky „zvýšit povědomí“, anglicky raise awareness (zvednout)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "rejz eWEnes"
+        },
+        {
+          "id": "wipe-out",
+          "en": "wipe out",
+          "cs": "vyhubit",
+          "sentenceEn": "Hunting wiped out the species.",
+          "sentenceCs": "Lov ten druh vyhubil.",
+          "note": "wipe out, odděluje se (wipe them out)",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "wajp AUT"
+        },
+        {
+          "id": "go-green",
+          "en": "go green",
+          "cs": "začít žít ekologicky",
+          "sentenceEn": "More and more companies are going green.",
+          "sentenceCs": "Stále více firem začíná jednat ekologicky.",
+          "note": "go green = přejít na ekologický způsob života; green tu není barva",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "gou GRÍN"
+        }
+      ]
+    },
+    {
+      "id": "t142",
+      "title": "Rozhodování, plány a změny",
+      "words": [
+        {
+          "id": "dilemma",
+          "en": "dilemma",
+          "cs": "dilema",
+          "sentenceEn": "I am in a dilemma about the job.",
+          "sentenceCs": "Mám kvůli té práci dilema.",
+          "note": "daj-LE-me, nebo di-LE-me",
+          "noteType": "pronunciation",
+          "pron": "dajLEme"
+        },
+        {
+          "id": "priority",
+          "en": "priority",
+          "cs": "priorita",
+          "sentenceEn": "Safety is our top priority.",
+          "sentenceCs": "Bezpečnost je naší hlavní prioritou.",
+          "note": "",
+          "noteType": "",
+          "pron": "prajORiti"
+        },
+        {
+          "id": "compromise",
+          "en": "compromise",
+          "cs": "kompromis",
+          "sentenceEn": "We reached a compromise in the end.",
+          "sentenceCs": "Nakonec jsme dosáhli kompromisu.",
+          "note": "KOM-pre-majz",
+          "noteType": "pronunciation",
+          "pron": "KOMpremajz"
+        },
+        {
+          "id": "alternative",
+          "en": "alternative",
+          "cs": "alternativa",
+          "sentenceEn": "Is there an alternative to this plan?",
+          "sentenceCs": "Existuje k tomuhle plánu nějaká alternativa?",
+          "note": "",
+          "noteType": "",
+          "pron": "ólTÉnetiv"
+        },
+        {
+          "id": "consequence",
+          "en": "consequence",
+          "cs": "důsledek",
+          "sentenceEn": "Every decision has consequences.",
+          "sentenceCs": "Každé rozhodnutí má důsledky.",
+          "note": "",
+          "noteType": "",
+          "pron": "KONsikwens"
+        },
+        {
+          "id": "hesitate",
+          "en": "hesitate",
+          "cs": "váhat",
+          "sentenceEn": "Do not hesitate to ask.",
+          "sentenceCs": "Neváhej se zeptat.",
+          "note": "HE-zi-tejt",
+          "noteType": "pronunciation",
+          "pron": "HEzitejt"
+        },
+        {
+          "id": "regret",
+          "en": "regret",
+          "cs": "litovat",
+          "sentenceEn": "I regret not studying harder.",
+          "sentenceCs": "Lituji, že jsem se nesnažil víc.",
+          "note": "regret doing = litovat toho, co jsem udělal",
+          "noteType": "grammar",
+          "pron": "riGRET"
+        },
+        {
+          "id": "adapt",
+          "en": "adapt",
+          "cs": "přizpůsobit se",
+          "sentenceEn": "It takes time to adapt to a new city.",
+          "sentenceCs": "Přizpůsobit se novému městu chce čas.",
+          "note": "adapt to",
+          "noteType": "grammar",
+          "pron": "eDEPT"
+        },
+        {
+          "id": "drawback",
+          "en": "drawback",
+          "cs": "nevýhoda",
+          "sentenceEn": "The only drawback is the price.",
+          "sentenceCs": "Jedinou nevýhodou je cena.",
+          "note": "",
+          "noteType": "",
+          "pron": "DRÓbek"
+        },
+        {
+          "id": "make-a-decision",
+          "en": "make a decision",
+          "cs": "rozhodnout se",
+          "sentenceEn": "You have to make a decision today.",
+          "sentenceCs": "Musíš se rozhodnout ještě dnes.",
+          "note": "česky „rozhodnout se“, anglicky make a decision (udělat)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "mejk e diSIžn"
+        },
+        {
+          "id": "weigh-up",
+          "en": "weigh up",
+          "cs": "zvážit",
+          "sentenceEn": "She weighed up the pros and cons.",
+          "sentenceCs": "Zvážila pro a proti.",
+          "note": "weigh up, odděluje se (weigh them up)",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "wej AP"
+        },
+        {
+          "id": "fall-through",
+          "en": "fall through",
+          "cs": "zhatit se, nevyjít",
+          "sentenceEn": "Our plans fell through at the last minute.",
+          "sentenceCs": "Naše plány na poslední chvíli ztroskotaly.",
+          "note": "fall through, neodděluje se; minulý čas fell through",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "fól THRÚ"
+        }
+      ]
+    },
+    {
+      "id": "t143",
+      "title": "Idiomy a ustálená rčení",
+      "words": [
+        {
+          "id": "a-piece-of-cake",
+          "en": "a piece of cake",
+          "cs": "brnkačka",
+          "sentenceEn": "The exam was a piece of cake.",
+          "sentenceCs": "Zkouška byla brnkačka.",
+          "note": "idiom: doslova „kousek dortu“",
+          "noteType": "",
+          "pron": "e pís ev KEJK"
+        },
+        {
+          "id": "break-a-leg",
+          "en": "break a leg",
+          "cs": "hodně štěstí",
+          "sentenceEn": "Break a leg tonight!",
+          "sentenceCs": "Ať se ti dnes večer daří!",
+          "note": "idiom: doslova „zlom si nohu“, říká se hlavně před vystoupením",
+          "noteType": "",
+          "pron": "brejk e LEG"
+        },
+        {
+          "id": "once-in-a-blue-moon",
+          "en": "once in a blue moon",
+          "cs": "jednou za uherský rok",
+          "sentenceEn": "We see each other once in a blue moon.",
+          "sentenceCs": "Vidíme se jednou za uherský rok.",
+          "note": "idiom: doslova „jednou za modrý měsíc“",
+          "noteType": "",
+          "pron": "wans in e blú MÚN"
+        },
+        {
+          "id": "the-ball-is-in-your-court",
+          "en": "the ball is in your court",
+          "cs": "je to na tobě",
+          "sentenceEn": "I have made my offer, so the ball is in your court.",
+          "sentenceCs": "Nabídku jsem udělal, takže je to na tobě.",
+          "note": "idiom: doslova „míč je na tvé straně kurtu“",
+          "noteType": "",
+          "pron": "dhe BÓL iz in jo KÓT"
+        },
+        {
+          "id": "hit-the-nail-on-the-head",
+          "en": "hit the nail on the head",
+          "cs": "trefit hřebíček na hlavičku",
+          "sentenceEn": "You hit the nail on the head.",
+          "sentenceCs": "Trefil jsi hřebíček na hlavičku.",
+          "note": "idiom: doslova „trefit hřebík na hlavičku“",
+          "noteType": "",
+          "pron": "hit dhe nejl on dhe HED"
+        },
+        {
+          "id": "cost-an-arm-and-a-leg",
+          "en": "cost an arm and a leg",
+          "cs": "stát majlant",
+          "sentenceEn": "That bag cost an arm and a leg.",
+          "sentenceCs": "Ta kabelka stála majlant.",
+          "note": "idiom: doslova „stát ruku a nohu“",
+          "noteType": "",
+          "pron": "kost en ÁM en e LEG"
+        },
+        {
+          "id": "spill-the-beans",
+          "en": "spill the beans",
+          "cs": "vyzradit tajemství",
+          "sentenceEn": "Who spilled the beans about the party?",
+          "sentenceCs": "Kdo vyzradil tajemství o večírku?",
+          "note": "idiom: doslova „vysypat fazole“",
+          "noteType": "",
+          "pron": "spil dhe BÍNZ"
+        },
+        {
+          "id": "bite-the-bullet",
+          "en": "bite the bullet",
+          "cs": "kousnout do kyselého jablka",
+          "sentenceEn": "I decided to bite the bullet and call him.",
+          "sentenceCs": "Rozhodl jsem se kousnout do kyselého jablka a zavolat mu.",
+          "note": "idiom: doslova „kousnout do kulky“",
+          "noteType": "",
+          "pron": "bajt dhe BULit"
+        },
+        {
+          "id": "on-the-same-page",
+          "en": "on the same page",
+          "cs": "na jedné vlně",
+          "sentenceEn": "Let us make sure we are on the same page.",
+          "sentenceCs": "Ujistěme se, že jsme na jedné vlně.",
+          "note": "idiom: doslova „na stejné stránce“",
+          "noteType": "",
+          "pron": "on dhe sejm PEJDŽ"
+        },
+        {
+          "id": "look-forward-to",
+          "en": "look forward to",
+          "cs": "těšit se na",
+          "sentenceEn": "I look forward to seeing you.",
+          "sentenceCs": "Těším se, až tě uvidím.",
+          "note": "look forward to + podstatné jméno nebo slovesné jméno (-ing), ne základní tvar",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "luk FÓwed tu"
+        },
+        {
+          "id": "get-the-hang-of",
+          "en": "get the hang of",
+          "cs": "přijít na to, osvojit si",
+          "sentenceEn": "You will soon get the hang of it.",
+          "sentenceCs": "Brzy na to přijdeš.",
+          "note": "get the hang of = osvojit si dovednost; neformální",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "get dhe HENG ev"
+        },
+        {
+          "id": "keep-up-with",
+          "en": "keep up with",
+          "cs": "držet krok s",
+          "sentenceEn": "It is hard to keep up with technology.",
+          "sentenceCs": "Je těžké držet krok s technologiemi.",
+          "note": "keep up with, neodděluje se",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "kíp AP wídh"
+        }
+      ]
+    },
+    {
+      "id": "t144",
+      "title": "Slovotvorba (předpony a přípony)",
+      "words": [
+        {
+          "id": "unusual",
+          "en": "unusual",
+          "cs": "neobvyklý",
+          "sentenceEn": "It was an unusual idea.",
+          "sentenceCs": "Byl to neobvyklý nápad.",
+          "note": "slovotvorba: předpona un- tvoří opak (usual → unusual)",
+          "noteType": "",
+          "pron": "anJÚžuel"
+        },
+        {
+          "id": "impossible",
+          "en": "impossible",
+          "cs": "nemožný",
+          "sentenceEn": "It is impossible to finish today.",
+          "sentenceCs": "Dnes to není možné dokončit.",
+          "note": "slovotvorba: před p se předpona in- mění na im- (possible → impossible)",
+          "noteType": "",
+          "pron": "imPOsebl"
+        },
+        {
+          "id": "dishonest",
+          "en": "dishonest",
+          "cs": "nepoctivý",
+          "sentenceEn": "The seller was dishonest.",
+          "sentenceCs": "Prodejce byl nepoctivý.",
+          "note": "slovotvorba: předpona dis- tvoří opak (honest → dishonest)",
+          "noteType": "",
+          "pron": "disONist"
+        },
+        {
+          "id": "misread",
+          "en": "misread",
+          "cs": "špatně přečíst",
+          "sentenceEn": "I misread the instructions.",
+          "sentenceCs": "Špatně jsem přečetl návod.",
+          "note": "slovotvorba: předpona mis- = chybně; minulý čas misread, čte se jinak (mis-RED)",
+          "noteType": "",
+          "pron": "misRÍD"
+        },
+        {
+          "id": "rebuild",
+          "en": "rebuild",
+          "cs": "znovu postavit",
+          "sentenceEn": "They rebuilt the bridge after the flood.",
+          "sentenceCs": "Po povodni most znovu postavili.",
+          "note": "slovotvorba: předpona re- = znovu; nepravidelné: rebuilt",
+          "noteType": "",
+          "pron": "ríBILD"
+        },
+        {
+          "id": "underestimate",
+          "en": "underestimate",
+          "cs": "podcenit",
+          "sentenceEn": "Do not underestimate him.",
+          "sentenceCs": "Nepodceňuj ho.",
+          "note": "slovotvorba: předpona under- = příliš málo; opak overestimate",
+          "noteType": "",
+          "pron": "andeREstimejt"
+        },
+        {
+          "id": "unemployment",
+          "en": "unemployment",
+          "cs": "nezaměstnanost",
+          "sentenceEn": "Unemployment is rising in the region.",
+          "sentenceCs": "V regionu roste nezaměstnanost.",
+          "note": "slovotvorba: přípona -ment tvoří podstatná jména ze sloves a jména; G: nepočitatelné",
+          "noteType": "",
+          "pron": "animPLOJment"
+        },
+        {
+          "id": "hopeless",
+          "en": "hopeless",
+          "cs": "beznadějný",
+          "sentenceEn": "The situation looked hopeless.",
+          "sentenceCs": "Situace vypadala beznadějně.",
+          "note": "slovotvorba: přípona -less = bez (hope → hopeless); opak -ful",
+          "noteType": "",
+          "pron": "HOUPles"
+        },
+        {
+          "id": "friendship",
+          "en": "friendship",
+          "cs": "přátelství",
+          "sentenceEn": "Their friendship lasted many years.",
+          "sentenceCs": "Jejich přátelství trvalo mnoho let.",
+          "note": "slovotvorba: přípona -ship tvoří stav nebo vztah (friend → friendship)",
+          "noteType": "",
+          "pron": "FRENDšip"
+        },
+        {
+          "id": "take-for-granted",
+          "en": "take for granted",
+          "cs": "považovat za samozřejmé",
+          "sentenceEn": "We take clean water for granted.",
+          "sentenceCs": "Čistou vodu považujeme za samozřejmost.",
+          "note": "česky „brát jako samozřejmost“, anglicky take for granted",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "tejk fe GRÁNtid"
+        },
+        {
+          "id": "think-over",
+          "en": "think over",
+          "cs": "promyslet",
+          "sentenceEn": "Let me think it over.",
+          "sentenceCs": "Nech mě si to promyslet.",
+          "note": "think over, odděluje se (think it over)",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "think OUve"
+        },
+        {
+          "id": "end-up",
+          "en": "end up",
+          "cs": "skončit (někde, nějak)",
+          "sentenceEn": "We ended up in a small village.",
+          "sentenceCs": "Skončili jsme v malé vesnici.",
+          "note": "end up, neodděluje se; často end up doing",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "end AP"
+        }
+      ]
+    },
+    {
+      "id": "t145",
+      "title": "Spojky a nuance argumentu",
+      "words": [
+        {
+          "id": "whereas",
+          "en": "whereas",
+          "cs": "zatímco",
+          "sentenceEn": "He likes tea, whereas she prefers coffee.",
+          "sentenceCs": "On má rád čaj, zatímco ona dává přednost kávě.",
+          "note": "vyjadřuje protiklad mezi dvěma větami; V: weer-EZ",
+          "noteType": "grammar",
+          "pron": "weeREZ"
+        },
+        {
+          "id": "nevertheless",
+          "en": "nevertheless",
+          "cs": "nicméně",
+          "sentenceEn": "It was raining. Nevertheless, we went out.",
+          "sentenceCs": "Pršelo. Nicméně jsme šli ven.",
+          "note": "ne-ve-dhe-LES",
+          "noteType": "pronunciation",
+          "pron": "nevedhe LES"
+        },
+        {
+          "id": "moreover",
+          "en": "moreover",
+          "cs": "navíc",
+          "sentenceEn": "The flat is cheap. Moreover, it is near the centre.",
+          "sentenceCs": "Byt je levný. Navíc je blízko centra.",
+          "note": "formálnější než also",
+          "noteType": "",
+          "pron": "móROUve"
+        },
+        {
+          "id": "furthermore",
+          "en": "furthermore",
+          "cs": "kromě toho",
+          "sentenceEn": "Furthermore, the results are not reliable.",
+          "sentenceCs": "Kromě toho nejsou výsledky spolehlivé.",
+          "note": "formální, hlavně v psaném textu",
+          "noteType": "",
+          "pron": "fÉdheMÓ"
+        },
+        {
+          "id": "consequently",
+          "en": "consequently",
+          "cs": "v důsledku toho",
+          "sentenceEn": "He missed the train. Consequently, he was late.",
+          "sentenceCs": "Ujel mu vlak. V důsledku toho přišel pozdě.",
+          "note": "",
+          "noteType": "",
+          "pron": "KONsikwentli"
+        },
+        {
+          "id": "meanwhile",
+          "en": "meanwhile",
+          "cs": "mezitím",
+          "sentenceEn": "I cooked dinner. Meanwhile, he set the table.",
+          "sentenceCs": "Vařila jsem večeři. Mezitím on prostíral.",
+          "note": "",
+          "noteType": "",
+          "pron": "MÍNwajl"
+        },
+        {
+          "id": "in-spite-of",
+          "en": "in spite of",
+          "cs": "navzdory",
+          "sentenceEn": "We went out in spite of the rain.",
+          "sentenceCs": "Šli jsme ven navzdory dešti.",
+          "note": "za in spite of následuje podstatné jméno nebo -ing; význam jako despite",
+          "noteType": "grammar",
+          "pron": "in SPAJT ev"
+        },
+        {
+          "id": "provided-that",
+          "en": "provided that",
+          "cs": "pokud, za předpokladu, že",
+          "sentenceEn": "You can go, provided that you finish your work.",
+          "sentenceCs": "Můžeš jít, pokud dokončíš práci.",
+          "note": "formálnější než if",
+          "noteType": "grammar",
+          "pron": "preVAJdid dhet"
+        },
+        {
+          "id": "on-the-contrary",
+          "en": "on the contrary",
+          "cs": "naopak",
+          "sentenceEn": "I am not tired. On the contrary, I feel great.",
+          "sentenceCs": "Nejsem unavený. Naopak se cítím skvěle.",
+          "note": "",
+          "noteType": "",
+          "pron": "on dhe KONtreri"
+        },
+        {
+          "id": "make-a-point",
+          "en": "make a point",
+          "cs": "zdůraznit myšlenku",
+          "sentenceEn": "He made a good point about the budget.",
+          "sentenceCs": "Měl dobrý postřeh k rozpočtu.",
+          "note": "česky „zdůraznit myšlenku“, anglicky make a point (udělat)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "mejk e POJNT"
+        },
+        {
+          "id": "carry-on",
+          "en": "carry on",
+          "cs": "pokračovat",
+          "sentenceEn": "Please carry on with your work.",
+          "sentenceCs": "Pokračujte prosím v práci.",
+          "note": "carry on, neodděluje se; carry on doing",
+          "noteType": "",
+          "kind": "phrasal",
+          "pron": "KEri ON"
+        },
+        {
+          "id": "come-to-a-conclusion",
+          "en": "come to a conclusion",
+          "cs": "dospět k závěru",
+          "sentenceEn": "After a long discussion they came to a conclusion.",
+          "sentenceCs": "Po dlouhé diskusi dospěli k závěru.",
+          "note": "česky „dospět k závěru“, anglicky come to a conclusion (přijít)",
+          "noteType": "",
+          "kind": "collocation",
+          "pron": "kam tu e kenKLÚžn"
         }
       ]
     }

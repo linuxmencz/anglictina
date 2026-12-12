@@ -8,7 +8,7 @@
   };
   // Všechny lekce úrovně (id z ctx.levels) jsou hotové; úroveň, kterou ctx neobsahuje, se nepočítá.
   // level.end je PLNÝ (neoříznutý) konec úrovně: dokud v datech nejsou všechny její lekce
-  // (lessonIds.length < end), úroveň není kompletní a odznak se neuděluje (např. B1 při 55 z 70 lekcí).
+  // (lessonIds.length < end), úroveň není kompletní a odznak se neuděluje (např. B2 při 130 ze 145 lekcí).
   const levelDone = (progress, ctx, levelId) => {
     const level = (ctx.levels || []).find((l) => l.id === levelId);
     if (!level || !Array.isArray(ctx.lessonIds) || ctx.lessonIds.length < level.end) return false;
@@ -32,6 +32,7 @@
     { id: 'level-a1', icon: '🥉', title: 'A1 hotovo', hint: 'Dokonči všechny lekce úrovně A1.', area: 'lekce', test: (p, ctx) => levelDone(p, ctx, 'A1') },
     { id: 'level-a2', icon: '🥈', title: 'A2 hotovo', hint: 'Dokonči všechny lekce úrovně A2.', area: 'lekce', test: (p, ctx) => levelDone(p, ctx, 'A2') },
     { id: 'level-b1', icon: '🥇', title: 'B1 hotovo', hint: 'Dokonči všechny lekce úrovně B1.', area: 'lekce', test: (p, ctx) => levelDone(p, ctx, 'B1') },
+    { id: 'level-b2', icon: '🏆', title: 'B2 hotovo', hint: 'Dokonči všechny lekce úrovně B2.', area: 'lekce', test: (p, ctx) => levelDone(p, ctx, 'B2') },
     {
       id: 'perfect', icon: '🎯', title: 'Bez chyby', hint: 'Dokonči lekci na 100 %.', area: 'přesnost',
       test: (p) => Object.values(p.lessons || {}).some((l) => l && l.done === true && l.best >= 1),
